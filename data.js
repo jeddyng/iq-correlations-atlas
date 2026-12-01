@@ -4,13 +4,13 @@ window.ATLAS_DATA = {
     "edition": "Sixth Edition · Audited & Expanded (2026)",
     "totalDomains": 10,
     "totalSections": 47,
-    "totalFindings": 417,
-    "totalQuantified": 368,
-    "totalDebunked": 17,
-    "totalNew": 83,
-    "totalNewV6": 47,
-    "totalCorrected": 33,
-    "totalReferences": 108,
+    "totalFindings": 420,
+    "totalQuantified": 371,
+    "totalDebunked": 18,
+    "totalNew": 89,
+    "totalNewV6": 53,
+    "totalCorrected": 32,
+    "totalReferences": 117,
     "totalDossiers": 6,
     "totalDebates": 10,
     "totalAuditItems": 17
@@ -1434,14 +1434,15 @@ window.ATLAS_DATA = {
               "num": -0.12
             },
             {
-              "label": "High-dose fluoride (>1.5 mg/L, well above US tap)",
+              "label": "High-dose fluoride exposure in drinking water (2025 NIH meta-analysis)",
               "dir": "neg",
-              "r": "contested at low dose",
+              "r": "-1.63 pts per 1 mg/L (high dose)",
               "bar": 15,
               "tier": "contested",
-              "cite": "NTP Monograph (2024); Choi et al. (2012); Guth et al. (2020)",
-              "tip": "Meta-analyses link high natural groundwater fluoride (>1.5 mg/L) to lower child IQ, while evidence at standard US/Western municipal fluoridation (0.7 mg/L) remains inconclusive/contested.",
-              "num": -0.15
+              "cite": "Taylor et al. (2025, JAMA Pediatrics, 74 studies); NTP Monograph",
+              "tip": "Pooling 74 studies (mostly high-fluoride regions in China, India, Mexico, and Canada), every 1 mg/L rise in urinary fluoride linked to -1.63 IQ points (-1.14 in low-bias studies). Whether low U.S./Western tap-water levels (~0.7 mg/L, well below 1.5 mg/L) have any IQ effect remains fiercely debated and unproven.",
+              "num": -0.15,
+              "status": "v6"
             },
             {
               "label": "High-altitude chronic hypoxia (>3,500m)",
@@ -1491,15 +1492,15 @@ window.ATLAS_DATA = {
               "num": 0.38
             },
             {
-              "label": "Poverty / financial scarcity cognitive load",
+              "label": "Poverty 'mental bandwidth tax': harvest study vs. U.S. payday null",
               "dir": "neg",
-              "r": "≈−13 pts (contested)",
+              "r": "mixed / failed U.S. rep",
               "bar": 25,
               "tier": "contested",
-              "cite": "Mani et al. (2013, Science); Carvalho et al. (2016, AER)",
-              "tip": "Mani et al. reported acute financial stress temporarily reduced functional fluid performance by ~13 IQ points in Indian farmers/mall shoppers; subsequent replications (Carvalho et al., 2016; Shah et al.) found smaller or null effects on pure fluid IQ while confirming attentional tunneling.",
+              "cite": "Mani, Mullainathan et al. (2013, Science) vs. Carvalho et al. (2016, AER)",
+              "tip": "Indian sugarcane farmers scored much better on logic tests right after harvest cash arrived than right before harvest (Mani et al., 2013). However, a large U.S. payday test (Carvalho et al., 2016) found zero cognitive score difference before versus after payday, leaving short-term scarcity bandwidth effects heavily contested.",
               "num": -0.25,
-              "status": "corrected"
+              "status": "v6"
             },
             {
               "label": "Urban green space / nature exposure in childhood",
@@ -2828,6 +2829,23 @@ window.ATLAS_DATA = {
               "cite": "Acton & Schroeder (2001); Melnick et al. (2013, Current Biology)",
               "tip": "Finer sensory discrimination (visual motion suppression, pitch/color thresholds) correlates modestly with IQ, reflecting low-noise cortical signal processing.",
               "num": 0.25
+            }
+          ]
+        },
+        {
+          "title": "Substance Use & Twin-Control Clashes",
+          "accent": "red",
+          "rows": [
+            {
+              "label": "Heavy teen cannabis use & IQ drop: Dunedin (-8 pts) vs. Twin control (0 gap)",
+              "dir": "mix",
+              "r": "-8 pts (Dunedin) vs 0 (twins)",
+              "bar": 32,
+              "tier": "contested",
+              "cite": "Meier et al. (2012, PNAS) vs. Jackson et al. (2016, PNAS, N=3,066 twins)",
+              "tip": "One of the sharpest causal clashes in drug research: Dunedin (2012) found persistent adolescent cannabis dependence predicted an 8-point IQ drop by age 38. Yet a 2016 twin study (3,066 twins) found cannabis-using teens lost no more IQ points than their abstinent co-twins, pointing to shared family background rather than direct neurotoxicity.",
+              "num": -0.15,
+              "status": "v6"
             }
           ]
         }
@@ -4335,14 +4353,15 @@ window.ATLAS_DATA = {
               "num": -0.13
             },
             {
-              "label": "Polygenic scores for education/IQ ↔ fertility",
+              "label": "Modern natural selection on education/IQ DNA (Iceland & UK Biobank)",
               "dir": "neg",
               "r": "small negative selection",
               "bar": 8,
               "tier": "strong",
-              "cite": "Kong et al. (2017, PNAS — Iceland, N=129K); Beauchamp (2016, PNAS)",
-              "tip": "In Iceland and US cohorts, polygenic scores for educational attainment negatively predict lifetime fertility, implying tiny per-decade genotypic shifts (~0.2–0.4 pts/decade) historically dwarfed by environmental Flynn gains.",
-              "num": -0.08
+              "cite": "Kong et al. (2017, PNAS, N=109,120); Hugh-Jones & Abdellaoui (2022, UKB)",
+              "tip": "Large DNA registries in Iceland (109,120 people) and Britain (UK Biobank) show people with higher genetic scores for educational attainment tend to delay parenthood and have slightly fewer children, creating a tiny downward shift per decade (~0.01 SD) driven by career-fertility trade-offs.",
+              "num": -0.08,
+              "status": "v6"
             },
             {
               "label": "Lifetime childlessness in high-IQ women",
@@ -4899,6 +4918,23 @@ window.ATLAS_DATA = {
               "num": 0.35
             }
           ]
+        },
+        {
+          "title": "Video Games, Chess & Screen Time",
+          "accent": "teal",
+          "rows": [
+            {
+              "label": "Playing video games raises children's IQ over 2 years (TV & social media = 0)",
+              "dir": "pos",
+              "r": "+2.5 IQ pts (ABCD N=9,855)",
+              "bar": 28,
+              "tier": "moderate",
+              "cite": "Sauce, Liebherr, Judd & Klingberg (2022, Scientific Reports, N=9,855)",
+              "tip": "Tracking 9,855 American 9-to-10-year-olds for two years while controlling for starting IQ, family income, and cognitive DNA scores, kids who played more video games gained ~2.5 extra IQ points. Watching TV/videos or scrolling social media had neither positive nor negative IQ effects.",
+              "num": 0.17,
+              "status": "v6"
+            }
+          ]
         }
       ]
     },
@@ -5387,6 +5423,17 @@ window.ATLAS_DATA = {
               "tip": "While specific functions (like speech production) lateralize, zero evidence exists that individuals are globally 'left-brained analytical' or 'right-brained creative' thinkers.",
               "num": 0,
               "status": "debunked"
+            },
+            {
+              "label": "School chess clubs boost kids' math & IQ (vanishes against active controls)",
+              "dir": "mix",
+              "r": "placebo / novelty effect",
+              "bar": 20,
+              "tier": "debunked",
+              "cite": "Sala & Gobet (2016, Educ Res Rev, 24 studies; 2017 active-control RCT)",
+              "tip": "Early studies without active controls claimed school chess classes raised math (d=0.38) and IQ (d=0.34). When researchers compared chess against another fun game like checkers or Go (controlling for excitement and teacher attention), the broader math and IQ gains disappeared.",
+              "num": 0,
+              "status": "v6"
             }
           ]
         },
@@ -5806,7 +5853,9 @@ window.ATLAS_DATA = {
         "Der, G., Batty, G. D., & Deary, I. J. (2006). Effect of breast feeding on intelligence in children: Prospective study, sibling pairs analysis, and meta-analysis. BMJ, 333(7575), 945.",
         "Kramer, M. S., et al. (2008). Breastfeeding and child cognitive development: New evidence from a large randomized trial (PROBIT, N=17,046). Archives of General Psychiatry, 65(5), 578-584.",
         "Karavani, E., Zuk, O., Zeevi, D., Carmi, S., et al. (2019). Screening human embryos for polygenic traits has limited utility. Cell, 179(6), 1424-1435.",
-        "Turley, P., Meyer, M. N., Wang, N., Benjamin, D. J., et al. (2021). Problems with using polygenic scores to select embryos. New England Journal of Medicine, 385, 78-86."
+        "Turley, P., Meyer, M. N., Wang, N., Benjamin, D. J., et al. (2021). Problems with using polygenic scores to select embryos. New England Journal of Medicine, 385, 78-86.",
+        "Taylor, K. W., et al. (2025). Fluoride exposure and children's IQ scores: A systematic review and meta-analysis (74 studies). JAMA Pediatrics, 179(3).",
+        "Sauce, B., Liebherr, M., Judd, N., & Klingberg, T. (2022). The impact of digital media on children's intelligence while controlling for genetic differences in cognition and socioeconomic background (ABCD N=9,855). Scientific Reports, 12, 7720."
       ]
     },
     {
@@ -5828,7 +5877,10 @@ window.ATLAS_DATA = {
         "Benge, J. F., & Scullin, M. K. (2025). A meta-analysis of technology use and cognitive aging (N=411,430). Nature Human Behaviour.",
         "Batty, G. D., Gale, C. R., Tynelius, P., Deary, I. J., & Rasmussen, F. (2009). IQ in early adulthood, socioeconomic position, and unintentional injury mortality by specific cause (N=1M Swedish men). American Journal of Epidemiology, 169(5), 606-615.",
         "Freund, P. A., & Kasten, N. (2012). How smart do you think you are? A meta-analysis on the validity of self-estimates of cognitive ability (k=41 studies, 154 effect sizes). Psychological Bulletin, 138(2), 296-321.",
-        "Moutafi, J., Furnham, A., & Paltiel, L. (2004). Why is conscientiousness negatively correlated with intelligence? Personality and Individual Differences, 37(5), 1013-1022."
+        "Moutafi, J., Furnham, A., & Paltiel, L. (2004). Why is conscientiousness negatively correlated with intelligence? Personality and Individual Differences, 37(5), 1013-1022.",
+        "Meier, M. H., Caspi, A., Moffitt, T. E., et al. (2012). Persistent cannabis users show neuropsychological decline from childhood to midlife (Dunedin cohort). PNAS, 109(40), E2657-E2664.",
+        "Jackson, N. J., et al. (2016). Impact of adolescent marijuana use on intelligence: Results from two longitudinal twin studies (N=3,066). PNAS, 113(5), E500-E508.",
+        "Ntolka, E., & Papadatou-Pastou, M. (2018). Right-handers have negligibly higher IQ scores than left-handers: Systematic review and meta-analyses (N=66,108). Neuroscience & Biobehavioral Reviews, 84, 376-393."
       ]
     },
     {
@@ -5853,7 +5905,9 @@ window.ATLAS_DATA = {
         "Murray, C. (2002). IQ and income inequality in a sample of sibling pairs from advantaged family backgrounds. American Economic Review, 92(2), 339-343.",
         "Wai, J. (2013). Investigating America's elite: Cognitive ability, education, and sex differences. Intelligence, 41(4), 203-211.",
         "Macnamara, B. N., Hambrick, D. Z., & Oswald, F. L. (2014). Deliberate practice and performance in music, games, sports, education, and professions: A meta-analysis (88 studies). Psychological Science, 25(8), 1608-1618.",
-        "Kell, H. J., Lubinski, D., & Benbow, C. P. (2013). Who rises to the top? Early indicators (SMPY 40-year top-1% follow-up). Psychological Science, 24(5), 648-659."
+        "Kell, H. J., Lubinski, D., & Benbow, C. P. (2013). Who rises to the top? Early indicators (SMPY 40-year top-1% follow-up). Psychological Science, 24(5), 648-659.",
+        "Mani, A., Mullainathan, S., Shafir, E., & Zhao, J. (2013). Poverty impedes cognitive function. Science, 341(6149), 976-980.",
+        "Carvalho, L. S., Meier, S., & Wang, S. W. (2016). Poverty and economic decision-making: Evidence from changes in financial resources at payday. American Economic Review, 106(2), 260-284."
       ]
     },
     {
@@ -5876,7 +5930,9 @@ window.ATLAS_DATA = {
         "Frisell, T., Pawitan, Y., & Långström, N. (2012). Is the association between general cognitive ability and violent crime caused by family-level confounders? (N=700,514 Swedish men). PLOS ONE, 7(7), e41783.",
         "te Nijenhuis, J., & van der Flier, H. (2013). Is the Flynn effect on g? A meta-analysis. Intelligence, 41(6), 802-807.",
         "Woodley, M. A., te Nijenhuis, J., & Murphy, R. (2013). Were the Victorians cleverer than us? The decline in general intelligence estimated from a meta-analysis of the slowing of simple reaction time. Intelligence, 41(6), 843-850.",
-        "Dodonova, Y. A., & Dodonov, Y. S. (2013). Is there any evidence of historical slowing of reaction time? No, unless we compare apples and oranges. Intelligence, 41(5), 674-687."
+        "Dodonova, Y. A., & Dodonov, Y. S. (2013). Is there any evidence of historical slowing of reaction time? No, unless we compare apples and oranges. Intelligence, 41(5), 674-687.",
+        "Kong, A., et al. (2017). Selection against variants in the genome associated with educational attainment (Iceland N=109,120). PNAS, 114(5), E727-E732.",
+        "Hugh-Jones, D., & Abdellaoui, A. (2022). Human capital mediates natural selection in contemporary humans (UK Biobank). Behavior Genetics, 52, 205-234."
       ]
     },
     {
