@@ -4,14 +4,15 @@ window.ATLAS_DATA = {
     "edition": "Sixth Edition · Audited & Expanded (2026)",
     "totalDomains": 10,
     "totalSections": 47,
-    "totalFindings": 411,
-    "totalQuantified": 363,
-    "totalDebunked": 16,
-    "totalNew": 77,
-    "totalNewV6": 41,
+    "totalFindings": 417,
+    "totalQuantified": 368,
+    "totalDebunked": 17,
+    "totalNew": 83,
+    "totalNewV6": 47,
     "totalCorrected": 33,
-    "totalReferences": 98,
+    "totalReferences": 108,
     "totalDossiers": 6,
+    "totalDebates": 10,
     "totalAuditItems": 17
   },
   "domains": [
@@ -440,50 +441,50 @@ window.ATLAS_DATA = {
           ]
         },
         {
-          "title": "Cellular Microstructure, Connectome & Sensory Inhibition",
+          "title": "Single Neurons, Brain Scans & Sensory Filtering",
           "accent": "teal",
           "rows": [
             {
-              "label": "Living human pyramidal neuron size & action-potential speed",
+              "label": "Bigger, faster-firing individual brain cells in living humans",
               "dir": "pos",
-              "r": "r≈.50 (dendritic)",
+              "r": "r≈.50 (cell size)",
               "bar": 50,
               "tier": "moderate",
               "cite": "Goriounova et al. (2018, eLife, N=46 neurosurgical patients)",
-              "tip": "Direct electrophysiological and morphological measurements of living temporal-cortex pyramidal neurons resected during neurosurgery show higher-IQ patients have larger, more complex dendritic trees and sustain faster action-potential kinetics during repeated high-frequency firing.",
+              "tip": "Testing tiny samples of living brain tissue removed during neurosurgery, researchers found that people with higher IQs have larger brain cells with longer signal-receiving branches that can fire electrical signals faster without tiring out.",
               "num": 0.5,
               "status": "v6"
             },
             {
-              "label": "Resting-state functional connectome prediction of latent g",
+              "label": "Predicting IQ just by scanning a resting brain (fMRI)",
               "dir": "pos",
-              "r": "r=.46 (g) vs .26 (PMAT)",
+              "r": "r=.46 (full IQ) vs .26 (short test)",
               "bar": 46,
               "tier": "strong",
               "cite": "Dubois, Galdi, Paul & Adolphs (2018, Phil Trans R Soc B, HCP N=884)",
-              "tip": "Whole-brain resting-state connectivity across distributed cortical networks explains ~21% of variance in a multi-task psychometric g-factor (r=.457), nearly double the accuracy on a short 24-item matrices test (r=.26), demonstrating how measurement reliability constrains neuroimaging prediction.",
+              "tip": "By mapping how different brain regions sync up while a person simply rests inside an MRI scanner (884 adults), researchers predicted over 20% of the differences in full IQ scores. Predictions were nearly twice as accurate for full multi-task IQ than for a short 24-question puzzle test.",
               "num": 0.46,
               "status": "v6"
             },
             {
-              "label": "Visual motion surround suppression (cortical GABA inhibition)",
+              "label": "Filtering out distracting background motion (visual test)",
               "dir": "pos",
-              "r": "r≈.43 (partial rep)",
+              "r": "r≈.43 (partial replication)",
               "bar": 43,
               "tier": "contested",
               "cite": "Melnick et al. (2013, Current Biology); PLOS ONE (2018) replication",
-              "tip": "Ability to suppress large, high-contrast background motion correlates positively with IQ, linked to GABA-mediated cortical inhibition (Cook et al., 2016). Independent replication confirmed motion suppression at a smaller r=.43 (vs original .71) while static contrast suppression failed to replicate (r=-.09).",
+              "tip": "Higher-IQ people are faster at spotting small moving shapes while ignoring large, distracting background motion. An initial 2013 study claimed a huge r=.71 link; a 2018 replication confirmed the effect at a more modest r=.43 for motion, while a static-image version failed to replicate (r=-.09).",
               "num": 0.43,
               "status": "v6"
             },
             {
-              "label": "NREM fast sleep spindle amplitude (12-15 Hz oscillations)",
+              "label": "Brief brainwave bursts during deep sleep (sleep spindles)",
               "dir": "pos",
-              "r": "r=.18 (slow .11)",
+              "r": "r=.18 (smaller than claimed)",
               "bar": 18,
               "tier": "moderate",
               "cite": "Ujma (2018, Sleep Spindles & Cortical Up States, k=22, N=953)",
-              "tip": "Meta-analysis of 22 studies deflated early small-sample claims (r>.60) to a modest, reliable link between general cognitive ability and fast sleep spindle amplitude (r=.183) and slow spindle amplitude (r=.113), with no consistent global link for spindle density or frequency.",
+              "tip": "Early tiny studies claimed short bursts of brain activity during sleep predicted IQ at r>.60. Pooling 22 studies (953 people) shrank the real link to a modest r=.18 for fast bursts and r=.11 for slow bursts.",
               "num": 0.18,
               "status": "v6"
             }
@@ -641,35 +642,35 @@ window.ATLAS_DATA = {
               "num": 0.3
             },
             {
-              "label": "Geopolitical superforecasting accuracy (Good Judgment Project)",
+              "label": "Predicting world events accurately (Superforecasters)",
               "dir": "pos",
               "r": "r≈.30-.40",
               "bar": 36,
               "tier": "strong",
               "cite": "Mellers, Tetlock et al. (2015, Perspectives on Psychological Science)",
-              "tip": "Fluid reasoning (Raven matrices, Shipley-2) and political knowledge strongly predict geopolitical forecasting accuracy, yet raw IQ is necessary rather than sufficient: probabilistic training, actively open-minded thinking, Fermi decomposition, and frequent belief updates multiply accuracy.",
+              "tip": "In the Good Judgment Project, smarter people were significantly better at predicting elections, wars, and economic shifts. Still, raw IQ was not enough on its own: top forecasters also broke big questions into smaller pieces, stayed open to being wrong, and updated their odds constantly.",
               "num": 0.35,
               "status": "v6"
             },
             {
-              "label": "Fake news truth discernment (even for partisan headlines)",
+              "label": "Spotting fake news headlines, even for your own political side",
               "dir": "pos",
               "r": "r≈.25-.35",
               "bar": 30,
               "tier": "strong",
               "cite": "Pennycook & Rand (2019, Cognition; 2021, Trends in Cognitive Sciences)",
-              "tip": "Higher analytic thinking (CRT) predicts sharper discernment between real and fabricated news headlines even when the falsehood aligns with a reader's own political party, supporting a 'lazy thinking' rather than purely partisan motivated-reasoning account of misinformation.",
+              "tip": "People who stop and think analytically (rather than going with gut instinct) are better at telling real news from fabricated headlines, even when the fake story flatters their own political party. Falling for fake news is often mental laziness rather than pure tribal bias.",
               "num": 0.3,
               "status": "v6"
             },
             {
-              "label": "Updating social impressions after fake news is explicitly retracted",
+              "label": "Changing your mind after fake news is proven false",
               "dir": "pos",
-              "r": "higher IQ rebounds to baseline",
+              "r": "higher IQ rebounds fully",
               "bar": 38,
               "tier": "moderate",
               "cite": "De keersmaecker & Roets (2017, Intelligence, N=390)",
-              "tip": "After participants learned negative claims about a person were fabricated, higher-IQ participants successfully revised their judgments back to control-group baselines, whereas lower-IQ participants retained biased negative impressions even controlling for need for closure and authoritarianism.",
+              "tip": "When people read false negative claims about someone and are later told it was completely made up, higher-IQ people fully reset their opinion back to normal. Lower-IQ participants kept judging the person harshly even after knowing the story was fake.",
               "num": 0.28,
               "status": "v6"
             }
@@ -1047,6 +1048,23 @@ window.ATLAS_DATA = {
               "status": "new"
             }
           ]
+        },
+        {
+          "title": "Polygenic Embryo Screening Limits",
+          "accent": "gold",
+          "rows": [
+            {
+              "label": "Expected IQ gain from genetically screening 5 IVF embryos",
+              "dir": "pos",
+              "r": "+2.5 IQ pts avg (huge spread)",
+              "bar": 26,
+              "tier": "contested",
+              "cite": "Karavani et al. (2019, Cell); Turley et al. (2021, NEJM)",
+              "tip": "Simulations and real-family checks show picking the top-scoring embryo out of 5 using current DNA scores raises expected IQ by only ~2.5 points on average (with massive uncertainty where a 'lower-scoring' sibling often turns out smarter) and carries unintended genetic overlap with autism or anorexia risk.",
+              "num": 0.17,
+              "status": "v6"
+            }
+          ]
         }
       ]
     },
@@ -1295,24 +1313,24 @@ window.ATLAS_DATA = {
           "accent": "teal",
           "rows": [
             {
-              "label": "Everyday digital technology use in adults 50+ & cognitive decline",
+              "label": "Using smartphones & computers after age 50 (refutes 'Digital Dementia')",
               "dir": "pos",
-              "r": "OR=0.42 decline risk",
+              "r": "58% lower decline odds (OR=0.42)",
               "bar": 42,
               "tier": "strong",
               "cite": "Benge & Scullin (2025, Nature Human Behaviour, N=411,430)",
-              "tip": "Meta-analysis across 411,430 older adults (mean baseline age 68.7) directly tested 'digital dementia' against 'technological reserve'. Routine smartphone, computer, and internet use predicted substantially lower cognitive impairment risk and slower decline, contradicting digital-dementia panic.",
+              "tip": "Pooling 411,430 older adults (average age 69), researchers tested whether screens cause 'digital dementia.' They found the exact opposite: regular smartphone, computer, and internet use was linked to much lower rates of cognitive decline and dementia.",
               "num": 0.32,
               "status": "v6"
             },
             {
-              "label": "Intelligence vs. education causal protection against Alzheimer's (MR)",
+              "label": "Does extra schooling prevent Alzheimer's, or is it baseline IQ?",
               "dir": "neg",
-              "r": "OR=0.65 per +1 SD IQ",
+              "r": "35% lower risk per +15 IQ pts",
               "bar": 35,
               "tier": "causal",
               "cite": "Anderson et al. (2020, Int J Epidemiol, IGAP N=54,162, Multivariable MR)",
-              "tip": "In univariable Mendelian randomization, both education (OR=0.63/SD) and intelligence (OR=0.65/SD) lower Alzheimer's odds. In multivariable MR adjusting for both jointly, the direct protective path of schooling attenuates while intelligence retains the primary causal protective signal.",
+              "tip": "Using genetic data from 54,162 people to untangle cause and effect, researchers found that while schooling boosts IQ, the direct protection against Alzheimer's disease runs mostly through higher intelligence itself rather than extra years in school alone.",
               "num": -0.24,
               "status": "v6"
             },
@@ -1328,13 +1346,13 @@ window.ATLAS_DATA = {
               "status": "v6"
             },
             {
-              "label": "Childhood IQ accounts for 68% of late-life cortical thickness <-> IQ link",
+              "label": "Your age-11 IQ explains 68% of brain thickness links at age 73",
               "dir": "pos",
               "r": "68% explained by age-11 IQ",
               "bar": 68,
               "tier": "strong",
               "cite": "Karama, Deary et al. (2014, Molecular Psychiatry, LBC1936 N=588)",
-              "tip": "In 73-year-olds from the Lothian Birth Cohort 1936, over two-thirds (68%) of the association between cortical thickness and old-age cognitive ability was already explained by age-11 childhood IQ, demonstrating lifelong brain-cognition continuity rather than purely late-life sparing.",
+              "tip": "Brain scans of 73-year-olds often show smarter seniors have thicker outer brain layers. Tracking 588 Scots from age 11 to 73 revealed that over two-thirds of that link was already present in childhood, showing lifelong stability rather than just slowing brain shrinkage in old age.",
               "num": 0.44,
               "status": "v6"
             }
@@ -1512,46 +1530,46 @@ window.ATLAS_DATA = {
           "accent": "teal",
           "rows": [
             {
-              "label": "Early childhood IQ intervention fadeout after program exit",
+              "label": "Preschool IQ boosts fade out after the program ends",
               "dir": "mix",
-              "r": "converges toward 0 (39 RCTs)",
+              "r": "fades toward 0 (39 trials)",
               "bar": 28,
               "tier": "causal",
               "cite": "Protzko (2015, Intelligence, 39 RCTs, N=7,584)",
-              "tip": "Meta-analysis of 39 randomized early interventions proves IQ gains systematically fade after programs end because treated children lose their score advantage rather than controls catching up, supporting a reactive-environment model even when non-cognitive adult outcomes (graduation, earnings) persist.",
+              "tip": "Across 39 randomized trials (7,584 children), intensive preschool programs reliably raise IQ while kids are enrolled, but the score advantage fades once the program ends. Treated kids lose the extra points rather than other kids catching up, even though long-term habits and graduation rates often still improve.",
               "num": 0.05,
               "status": "v6"
             },
             {
-              "label": "Cumulative school-year heat exposure without air conditioning",
+              "label": "Hot classrooms without air conditioning reduce learning",
               "dir": "neg",
               "r": "-1% learning per +1°F",
               "bar": 32,
               "tier": "causal",
               "cite": "Park, Goodman, Hurwitz & Smith (2020, AEJ: Economic Policy, N=10M PSAT)",
-              "tip": "Panel analysis of 10 million U.S. students taking repeated PSAT exams shows hot school days causally impair cumulative skill learning, while school air conditioning almost completely offsets the thermal cognitive penalty.",
+              "tip": "Tracking 10 million U.S. students taking repeated PSAT exams, hotter school years measurably lowered how much students learned. Adding school air conditioning wiped out almost the entire heat penalty.",
               "num": -0.18,
               "status": "v6"
             },
             {
-              "label": "Long-term ambient air pollution (PM10, SO2, NO2) exposure",
+              "label": "Long-term air pollution lowers verbal and math scores",
               "dir": "neg",
-              "r": "causal verbal & math drop",
+              "r": "causal drop (worse with age)",
               "bar": 30,
               "tier": "causal",
               "cite": "Zhang, Chen & Zhang (2018, PNAS, China CFPS longitudinal panel)",
-              "tip": "Quasi-experimental longitudinal tracking shows cumulative air pollution degrades both verbal and math test performance, with steepening damage in older adults and stronger verbal losses among men and less-educated groups.",
+              "tip": "Long-term tracking in China shows breathing dirty air (PM10, SO2, NO2) directly lowers verbal and math test performance, with steeper cognitive losses in older adults.",
               "num": -0.16,
               "status": "v6"
             },
             {
-              "label": "Adopted-away full brother raised in higher-SES home (Swedish registry)",
+              "label": "Adopted brother raised in a wealthier, more educated home",
               "dir": "pos",
-              "r": "+4.41 IQ pts (full sibs)",
+              "r": "+4.41 IQ pts (full brothers)",
               "bar": 44,
               "tier": "causal",
               "cite": "Kendler et al. (2015, PNAS, 436 full-sib & 2,341 half-sib pairs)",
-              "tip": "Swedish national cosibling adoption control study comparing biological brothers at military enlistment (ages 18-20): adopted brothers raised in higher-education homes scored +4.41 IQ points above home-reared full brothers (+3.18 pts in half-siblings), gaining +1.71 to +1.94 points per unit of adoptive parental education.",
+              "tip": "Comparing 436 pairs of biological brothers in Sweden where one stayed home and the other was adopted into a more educated family, the adopted brother scored 4.41 IQ points higher at age 18 (and 3.18 points higher across 2,341 half-brother pairs).",
               "num": 0.29,
               "status": "v6"
             }
@@ -1689,6 +1707,23 @@ window.ATLAS_DATA = {
               "num": 0.15
             }
           ]
+        },
+        {
+          "title": "Breastfeeding & Early-Life Causal Clashes",
+          "accent": "gold",
+          "rows": [
+            {
+              "label": "Breastfeeding IQ boost: sibling control (0.5 pts) vs. Belarus RCT (+5.9 pts)",
+              "dir": "mix",
+              "r": "+0.5 (sibs) vs +5.9 (RCT)",
+              "bar": 30,
+              "tier": "contested",
+              "cite": "Der, Batty & Deary (2006, BMJ) vs. Kramer et al. (2008, PROBIT N=17,046)",
+              "tip": "One of medicine's fiercest unresolved IQ debates: when Der et al. controlled for the mother's own IQ and compared siblings, the +4-point breastfeeding advantage vanished to 0.52 points. Yet a massive randomized trial in Belarus promoting exclusive breastfeeding (PROBIT) found +5.9 full-scale IQ points at age 6.5 (with wide uncertainty).",
+              "num": 0.14,
+              "status": "v6"
+            }
+          ]
         }
       ]
     },
@@ -1818,13 +1853,13 @@ window.ATLAS_DATA = {
           "accent": "gold",
           "rows": [
             {
-              "label": "Intelligence Compensation Hypothesis (fluid IQ <-> orderliness)",
+              "label": "Do less rapid thinkers compensate by being more organized?",
               "dir": "neg",
-              "r": "r≈-.10 to -.15 (fluid/order)",
+              "r": "r≈-.10 to -.15 (debated)",
               "bar": 15,
               "tier": "contested",
               "cite": "Moutafi, Furnham & Paltiel (2004, PAID); Rob Henderson synthesis",
-              "tip": "Proposes that lower fluid processing speed nudges individuals to cultivate stricter organization, thoroughness, and methodical habits to compensate, whereas high-IQ individuals can more often coast without rigid structure. Modern large-N meta-analyses show the global Big Five C link is near zero, with small negative effects concentrated in specific orderliness facets and selected samples.",
+              "tip": "This popular theory argues that highly intelligent people can sometimes coast on quick thinking and stay messy, while less cognitively rapid people build strict organization and work ethic to compensate. Big modern reviews find the overall link is tiny and shows up mostly in narrow orderliness traits.",
               "num": -0.12,
               "status": "v6"
             }
@@ -2561,13 +2596,13 @@ window.ATLAS_DATA = {
           "accent": "red",
           "rows": [
             {
-              "label": "Post-COVID-19 cognitive deficit (mild, Long COVID & ICU)",
+              "label": "Memory and reasoning drops after COVID-19 infection",
               "dir": "neg",
-              "r": "-3 / -6 / -9 IQ pts eq.",
+              "r": "-3 mild / -6 Long / -9 ICU pts",
               "bar": 36,
               "tier": "strong",
               "cite": "Hampshire, Elliott et al. (2024, NEJM, REACT cohort N=112,964)",
-              "tip": "Large English community study across eight memory, reasoning, and executive tasks found small persistent deficits after resolved mild COVID-19 (~3 IQ pt equivalent), larger drops with unresolved symptoms >=12 weeks (~6 pts), and ~9 IQ pt deficits following ICU hospitalization.",
+              "tip": "Testing 112,964 adults in England across memory and reasoning tasks found small lasting drops after recovered mild COVID (~3 IQ points), larger drops with persistent Long COVID (~6 points), and ~9-point drops in people who had been hospitalized in intensive care.",
               "num": -0.22,
               "status": "v6"
             }
@@ -3006,24 +3041,24 @@ window.ATLAS_DATA = {
           "accent": "gold",
           "rows": [
             {
-              "label": "Cognitive ability vs. parental SES in U.S. social stratification",
+              "label": "Your own IQ predicts adult success more than your parents' wealth",
               "dir": "pos",
-              "r": "32-35% educ. var; > parental SES",
+              "r": "32-35% of schooling; beats family SES",
               "bar": 58,
               "tier": "strong",
               "cite": "Marks (2022, Intelligence, NLSY79 & NLSY97)",
-              "tip": "Across both 1979 and 1997 U.S. national cohorts, cognitive ability predicts grades, years of education (+1.4 to +1.6 years per SD controlling for parental SES), occupation, and earnings substantially more strongly than parental income or education, with stability across two decades.",
+              "tip": "Across two huge U.S. cohorts (born ~1960 and ~1982), a teenager's cognitive score predicted their adult grades, years of college (+1.5 years per 15 IQ points), job prestige, and income more strongly than how rich or educated their parents were.",
               "num": 0.58,
               "status": "v6"
             },
             {
-              "label": "Multi-trait heritability of age-16 exam achievement (beyond IQ)",
+              "label": "School exam genes aren't just IQ: personality & grit count equally",
               "dir": "pos",
-              "r": "h²=62% GCSE (75% w/ 9 traits)",
+              "r": "62% heritable (half non-IQ)",
               "bar": 56,
               "tier": "strong",
               "cite": "Krapohl, Plomin et al. (2014, PNAS, TEDS N=13,306 twins)",
-              "tip": "UK national GCSE exam achievement is 62% heritable, yet intelligence is not the sole genetic driver: non-cognitive traits (personality, self-efficacy, behavioral regulation, well-being, health) collectively contribute roughly as much heritable variance as IQ, explaining 75% of exam heritability together.",
+              "tip": "In 13,306 UK twins taking national age-16 exams, genes explained 62% of score differences. Surprisingly, non-IQ traits like confidence, behavior, and personality accounted for about half of that genetic advantage.",
               "num": 0.54,
               "status": "v6"
             }
@@ -3383,14 +3418,31 @@ window.ATLAS_DATA = {
           "accent": "gold",
           "rows": [
             {
-              "label": "Top 1% cognitive ability representation among U.S. elites",
+              "label": "America's elites (billionaires, CEOs, judges, senators) skew top-1% IQ",
               "dir": "pos",
-              "r": "strong over-representation",
+              "r": "heavily over-represented",
               "bar": 54,
               "tier": "strong",
               "cite": "Wai (2013, Intelligence; 2014 global elite follow-up)",
-              "tip": "Analyzing educational admissions credentials as standardized ability proxies across Fortune 500 CEOs, billionaires, federal judges, U.S. senators, and House members reveals massive over-representation from the top 1% of the cognitive ability distribution across institutional leadership.",
+              "tip": "Tracking the selective colleges and test scores of Fortune 500 CEOs, billionaires, federal judges, and U.S. senators shows a massive share come from the top 1% of standardized cognitive ability.",
               "num": 0.48,
+              "status": "v6"
+            }
+          ]
+        },
+        {
+          "title": "Practice vs. Raw Talent (The 10,000-Hour Debate)",
+          "accent": "teal",
+          "rows": [
+            {
+              "label": "Deliberate practice explains only 1-26% of top performance",
+              "dir": "pos",
+              "r": "26% games / 21% music / <1% jobs",
+              "bar": 46,
+              "tier": "strong",
+              "cite": "Macnamara, Hambrick & Oswald (2014, Psychological Science, 88 studies)",
+              "tip": "Directly testing Malcolm Gladwell's '10,000-hour rule,' this meta-analysis found structured practice accounts for 26% of skill differences in games, 21% in music, 18% in sports, 4% in school, and under 1% in real-world professions, leaving huge room for IQ, working memory, and starting talent.",
+              "num": 0.42,
               "status": "v6"
             }
           ]
@@ -3596,24 +3648,24 @@ window.ATLAS_DATA = {
           "accent": "gold",
           "rows": [
             {
-              "label": "Risk aversion in experimental lotteries (gains vs. losses)",
+              "label": "Willingness to take calculated financial risks",
               "dir": "neg",
-              "r": "r≈-.10 gains / ~0 losses",
+              "r": "slight + for gains; none for losses",
               "bar": 15,
               "tier": "strong",
               "cite": "Lilleholt (2019, Judgment and Decision Making, meta-analysis)",
-              "tip": "Comprehensive meta-analysis resolves decades of mixed studies: higher cognitive ability shows only a weak negative link with risk aversion in pure gain domains and no reliable association in loss or mixed domains, with decision noise explaining much of the lower-IQ variance.",
+              "tip": "A large meta-analysis settled years of mixed results: smarter people are only slightly more willing to take smart gambles when winning money is on the line, and show no difference from anyone else when facing potential losses.",
               "num": -0.1,
               "status": "v6"
             },
             {
-              "label": "Large-firm CEO cognitive ability (Swedish military cohort)",
+              "label": "How smart are big-company CEOs? (Swedish military tests)",
               "dir": "pos",
               "r": "top 17% median CEO",
               "bar": 44,
               "tier": "strong",
               "cite": "Adams, Keloharju & Knüpfer (2018, Journal of Financial Economics, N>1M)",
-              "tip": "Linking mandatory age-18 military tests for over one million Swedish men to corporate registries shows large-firm CEOs average top 17% cognitive ability and top 5% combined cognitive plus non-cognitive traits, scaling with firm size yet explaining less than a quarter of executive pay premiums.",
+              "tip": "Matching age-18 military IQ scores for over one million Swedish men to corporate records showed large-company CEOs typically sit in the top 17% of IQ (and top 5% when combining IQ with social leadership traits). Still, personal traits explain less than a quarter of huge CEO pay gaps.",
               "num": 0.34,
               "status": "v6"
             }
@@ -4049,13 +4101,13 @@ window.ATLAS_DATA = {
           "accent": "teal",
           "rows": [
             {
-              "label": "Strategic depth (level-k reasoning) in p-beauty contest games",
+              "label": "Thinking several steps ahead of other players (Beauty Contest game)",
               "dir": "pos",
-              "r": "r≈.28-.38 closer to Nash",
+              "r": "r≈.28-.38 deeper strategy",
               "bar": 34,
               "tier": "strong",
               "cite": "Gill & Prowse (2016, Journal of Political Economy)",
-              "tip": "In dominance-solvable p-beauty contests where players guess two-thirds of the group mean, higher-IQ participants start closer to the Nash equilibrium, reason through deeper iterative steps, and converge much faster across repeated rounds.",
+              "tip": "In a famous game where everyone guesses 2/3 of the group's average number, higher-IQ players think more moves ahead about what other players will guess, start closer to the winning answer, and learn much faster across rounds.",
               "num": 0.33,
               "status": "v6"
             }
@@ -4357,13 +4409,13 @@ window.ATLAS_DATA = {
           "accent": "gold",
           "rows": [
             {
-              "label": "Flynn effect gains vs. subtest g-loading (Anti-Jensen Effect)",
+              "label": "Were 20th-century IQ gains 'hollow'? (The Anti-Jensen debate)",
               "dir": "neg",
-              "r": "rho=-.38 (hollow gains debate)",
+              "r": "rho=-.38 (contested)",
               "bar": 38,
               "tier": "contested",
               "cite": "te Nijenhuis & van der Flier (2013, Intelligence, meta-analysis)",
-              "tip": "Method-of-correlated-vectors meta-analysis found generational Flynn score gains correlate negatively (rho=-.38) with subtest g-loadings, suggesting larger gains occurred on narrower acquired or coached skills rather than pure general intelligence, though method critics debate vector artifacts.",
+              "tip": "Average IQ scores rose sharply in the 1900s, yet a major meta-analysis found the biggest gains happened on narrower, school-trained test items rather than deep abstract reasoning, sparking fierce debate over whether humans actually got smarter or just better at taking tests.",
               "num": -0.38,
               "status": "v6"
             }
@@ -4495,13 +4547,13 @@ window.ATLAS_DATA = {
           "accent": "teal",
           "rows": [
             {
-              "label": "Cognitive inflexibility & slower evidence accumulation -> dogmatism",
+              "label": "Mental rigidity predicts political dogmatism far more than demographics",
               "dir": "neg",
-              "r": "4-15x stronger than demographics",
+              "r": "4-15x stronger than age/income",
               "bar": 44,
               "tier": "strong",
               "cite": "Zmigrod, Eisenberg, Bissett, Robbins & Poldrack (2021, Phil Trans R Soc B)",
-              "tip": "Data-driven battery of 37 cognitive tasks and 22 personality scales shows low-level perceptual evidence accumulation, working memory, and task-switching flexibility predict ideological dogmatism and extreme pro-group attitudes 4 to 15 times better than demographic variables alone.",
+              "tip": "Testing people on 37 neutral puzzle and perception tasks showed that rigid, black-and-white thinking predicts ideological dogmatism and extreme partisanship 4 to 15 times better than income, age, or education.",
               "num": -0.32,
               "status": "v6"
             }
@@ -4625,35 +4677,35 @@ window.ATLAS_DATA = {
           "accent": "red",
           "rows": [
             {
-              "label": "Unintentional injury deaths (poisoning, fire, falls, drowning, traffic)",
+              "label": "Fatal accidents (poisoning, fire, falls, drowning, car crashes)",
               "dir": "neg",
-              "r": "HR=2.2x to 5.8x (lowest vs top)",
+              "r": "2.2x to 5.8x higher at low IQ",
               "bar": 48,
               "tier": "strong",
               "cite": "Batty, Deary et al. (2009, Am J Epidemiol, N=1M Swedish men)",
-              "tip": "Across one million Swedish military conscripts followed longitudinally, the lowest IQ category faced sharply higher fatal accident risks than the highest category: poisoning (HR=5.82), fire (4.39), falls (3.17), drowning (3.16), and road traffic injuries (2.17), largely persisting after SES adjustment.",
+              "tip": "Following one million Swedish men for decades, those in the lowest IQ group had dramatically higher risk of dying in everyday accidents than the highest group: 5.8x for poisoning, 4.4x for fires, 3.2x for falls or drowning, and 2.2x for traffic crashes.",
               "num": -0.34,
               "status": "v6"
             },
             {
-              "label": "Homicide victimization risk across early-adult IQ",
+              "label": "Risk of dying as a homicide victim drops sharply with higher IQ",
               "dir": "neg",
-              "r": "HR=0.49 per +1 SD (0.57 adj.)",
+              "r": "51% lower per +15 IQ pts",
               "bar": 44,
               "tier": "strong",
               "cite": "Batty, Deary et al. (2009, British Journal of Psychiatry, N~1M men)",
-              "tip": "Tracking nearly one million Swedish men over two decades showed a steep stepwise protective gradient: each +1 SD advantage in age-18 IQ cut subsequent death by homicide roughly in half (HR=0.49 age-adjusted; HR=0.57 after socioeconomic and baseline health controls).",
+              "tip": "Across nearly one million Swedish men, every +15 IQ points cut the odds of later being killed in a homicide roughly in half (HR=0.49, and still 0.57 after adjusting for family income and health).",
               "num": -0.31,
               "status": "v6"
             },
             {
-              "label": "Violent criminal conviction link attenuated within biological brothers",
+              "label": "IQ and violent crime shrinks sharply when comparing biological brothers",
               "dir": "neg",
-              "r": "attenuated within full brothers",
+              "r": "family background explains much",
               "bar": 34,
               "tier": "causal",
               "cite": "Frisell, Pawitan & Långström (2012, PLOS ONE, N=700,514 Swedish men)",
-              "tip": "Comparing full brothers and half-brothers across 700,514 Swedish men reveals that shared familial confounding (shared genetics and household environment) explains a substantial share of the population-level inverse association between IQ and violent criminal convictions.",
+              "tip": "In 700,514 Swedish men, lower IQ strongly predicted violent crime across the general public. When researchers compared full brothers raised in the same home, the gap shrank substantially, proving shared family upbringing and background play a huge role.",
               "num": -0.18,
               "status": "v6"
             }
@@ -4971,17 +5023,17 @@ window.ATLAS_DATA = {
           ]
         },
         {
-          "title": "Psychometric Structure of AI Models",
+          "title": "Do AI Models Have a General IQ?",
           "accent": "teal",
           "rows": [
             {
-              "label": "Latent factor structure of LLM capabilities (29 models, 27 tasks)",
+              "label": "Do AI models have one general 'IQ' like humans? (No: 3 separate skills)",
               "dir": "mix",
-              "r": "3 distinct AI factors",
+              "r": "3 separate AI skills",
               "bar": 40,
               "tier": "moderate",
               "cite": "Burnell et al. (2023, arXiv / psychometric evaluation of LLMs)",
-              "tip": "Factor analysis across 29 language models and 27 cognitive benchmarks reveals three separable latent dimensions (Reasoning, Comprehension, Core Language Modeling) that scale differently with parameter count and can trade off under instruction tuning.",
+              "tip": "When researchers tested 29 AI language models across 27 mental tasks, AI did not behave like a human with one general IQ. Instead, AI split into three separate skills: Reasoning, Reading Comprehension, and Core Language. Making a model better at following chat instructions sometimes made it slightly worse at raw reasoning.",
               "num": 0,
               "status": "v6"
             }
@@ -5228,28 +5280,38 @@ window.ATLAS_DATA = {
           ]
         },
         {
-          "title": "Structural Theories of g & Ability Differentiation",
+          "title": "What General Intelligence Actually Is",
           "accent": "gold",
           "rows": [
             {
-              "label": "Spearman's Law of Diminishing Returns (SLODR differentiation)",
+              "label": "High-IQ minds are more lopsided and specialized (SLODR)",
               "dir": "neg",
-              "r": "lower g-load at high IQ",
+              "r": "weaker single score at high IQ",
               "bar": 36,
               "tier": "strong",
               "cite": "Blum & Holling (2017, Intelligence, 106 articles, 408 studies)",
-              "tip": "Century-spanning meta-analysis confirms that test intercorrelations and g-loadings systematically decline at higher ability levels: high-IQ individuals exhibit greater cognitive specialization across distinct domains, making a single composite score less complete at the upper tail.",
+              "tip": "Across 408 studies spanning a century, mental test scores correlate less tightly with each other among high-IQ people. In plain terms: at very high IQs, people tend to be spiky specialists (for example, brilliant at math but average at verbal memory), so one overall IQ number tells you less about them.",
               "num": -0.25,
               "status": "v6"
             },
             {
-              "label": "Process Overlap Theory (g as executive bottleneck overlap)",
+              "label": "Why unrelated mental tests correlate (Shared Mental Bottleneck)",
               "dir": "mix",
-              "r": "emergent formative g",
+              "r": "shared attention overlap",
               "bar": 42,
               "tier": "moderate",
               "cite": "Kovacs & Conway (2016, Psychological Inquiry)",
-              "tip": "Explains the positive manifold without positing a single physical brain module: diverse mental tasks correlate because they jointly tap overlapping domain-general executive attention processes (updating, interference control) alongside domain-specific skills.",
+              "tip": "Instead of assuming there is one 'IQ organ' in the brain, Process Overlap Theory explains that math, vocabulary, and logic puzzles all correlate because every complex task shares the same mental bottleneck: holding information in working memory and tuning out distractions.",
+              "status": "v6"
+            },
+            {
+              "label": "Cosma Shalizi's 'g is a statistical myth' critique vs. predictive validity",
+              "dir": "mix",
+              "r": "core statistics debate",
+              "bar": 38,
+              "tier": "contested",
+              "cite": "Shalizi (2007, 'g, a Statistical Myth') vs. Jensen (1998); Carroll (1993)",
+              "tip": "Statistician Cosma Shalizi famously argued that extracting one 'g' number from correlated mental tests does not prove a single 'IQ engine' exists in the brain, since thousands of independent overlapping skills produce the same math. Defenders counter that even as a summary index, g predicts schooling, health, and jobs better than any single subtest.",
               "status": "v6"
             }
           ]
@@ -5410,14 +5472,36 @@ window.ATLAS_DATA = {
               "status": "v6"
             },
             {
-              "label": "Sleep spindles strongly predict IQ (early claims r>.65)",
+              "label": "Claim that sleep brainwaves strongly predict IQ (r>.65)",
               "dir": "mix",
-              "r": "INFLATED (true r=.18)",
+              "r": "overstated (real r=.18)",
               "bar": 22,
               "tier": "contested",
               "cite": "Ujma (2018, Sleep Spindles & Cortical Up States, k=22, N=953)",
-              "tip": "Early small-N polysomnography papers reported r=.60 to .75 between sleep spindles and IQ. Pooling 22 studies shrinks the true association to r=.18 for fast spindle amplitude and r=.11 for slow amplitude, with density near zero.",
+              "tip": "Early small sleep-lab studies claimed sleep brainwaves predicted IQ above r=.65. Pooling 22 studies (953 people) shrank the real effect to a small r=.18.",
               "num": 0.18,
+              "status": "v6"
+            },
+            {
+              "label": "'30-point IQ communication range' (can't talk across a 30-pt gap)",
+              "dir": "mix",
+              "r": "FOLKLORE (no empirical proof)",
+              "bar": 42,
+              "tier": "debunked",
+              "cite": "Towers (1987) misreading Hollingworth (1939); modern critiques",
+              "tip": "One of Reddit's most repeated IQ claims says people more than 30 IQ points apart cannot meaningfully communicate. In reality, Leta Hollingworth only noticed that a child 30+ points smarter than classmates rarely got elected playground leader. Grady Towers turned that into an adult 'communication wall' myth in 1987 with zero supporting data.",
+              "num": 0,
+              "status": "v6"
+            },
+            {
+              "label": "Claim that Victorians were 14 IQ points smarter (reaction time drop)",
+              "dir": "mix",
+              "r": "HARDWARE ARTIFACT (contested)",
+              "bar": 36,
+              "tier": "contested",
+              "cite": "Woodley et al. (2013) vs. Dodonova & Dodonov (2013); Silverman (2013)",
+              "tip": "Woodley et al. claimed modern humans lost ~14 IQ points since 1889 because Francis Galton's Victorian subjects had faster simple reaction times. Critics (including Silverman, who compiled the dataset) showed Galton's mechanical timers picked fastest trials while modern computer keyboards and screens add built-in lag.",
+              "num": 0,
               "status": "v6"
             }
           ]
@@ -5428,59 +5512,59 @@ window.ATLAS_DATA = {
       "id": "comparative",
       "num": "46",
       "domain": "frontiers",
-      "title": "Comparative Intelligence, Evolution & Cross-National Genetics",
-      "qualifier": "Does general intelligence exist beyond humans, and how do national social institutions reshape the heritability of IQ? Comparative ethology and cross-national behavior genetics provide two of the deepest structural tests of g.",
+      "title": "Animal Intelligence, Evolution & How Policy Shapes IQ",
+      "qualifier": "Do animals have general intelligence too, and can national policies like universal schooling erase the IQ drag of poverty? Cross-species tests and international twin studies offer striking answers.",
       "cards": [
         {
           "title": "Cross-Species General Intelligence (Animal g)",
           "accent": "teal",
           "rows": [
             {
-              "label": "Psychometric g-factor in non-human primates, rodents & dogs",
+              "label": "Animals also have a general intelligence factor (primates, mice, dogs)",
               "dir": "pos",
-              "r": "replicated positive manifold",
+              "r": "replicated across species",
               "bar": 44,
               "tier": "strong",
               "cite": "Burkart, Schubiger & van Schaik (2017, Behavioral and Brain Sciences)",
-              "tip": "Across cognitive test batteries in primates, mice, birds, and domestic dogs, performance correlates positively across distinct problem types, confirming that domain-general flexibility (g) predates human language and formal schooling.",
+              "tip": "Just like humans, individual chimps, mice, birds, and pet dogs who score well on one puzzle (like detouring around a barrier) tend to score well on completely different puzzles too. General problem-solving ability evolved long before human schools or language.",
               "num": 0.35,
               "status": "v6"
             },
             {
-              "label": "Cultural Intelligence Hypothesis (social tolerance drives g)",
+              "label": "Why evolution favors general smarts (long childhood + social learning)",
               "dir": "pos",
-              "r": "comparative phylogenetic link",
+              "r": "social species link",
               "bar": 40,
               "tier": "moderate",
               "cite": "Burkart, Schubiger & van Schaik (2017, BBS)",
-              "tip": "Species with protracted childhoods, high social tolerance, and dense social learning develop broader general intelligence across ontogeny, converting flexible general problem solving into specialized ecological skills.",
+              "tip": "Across species, animals that live in tolerant social groups and spend a long childhood learning from parents and peers evolve stronger general intelligence than solitary species that rely mostly on fixed instincts.",
               "status": "v6"
             }
           ]
         },
         {
-          "title": "Macro-Institutions & Gene-Environment Moderation",
+          "title": "How National Safety Nets Change IQ Heritability",
           "accent": "gold",
           "rows": [
             {
-              "label": "Scarr-Rowe Gene x SES interaction in the United States",
+              "label": "Poverty suppresses genetic IQ potential in the United States",
               "dir": "pos",
-              "r": "strong in U.S. samples",
+              "r": "strong U.S. poverty drag",
               "bar": 42,
               "tier": "strong",
               "cite": "Tucker-Drob & Bates (2016, Psychological Science, meta-analysis)",
-              "tip": "In U.S. twin datasets, IQ heritability rises with family socioeconomic status because severe resource deprivation in lower-SES neighborhoods suppresses genetic expression.",
+              "tip": "In U.S. twin studies, genetics explains much less of IQ differences in poor neighborhoods because unstable housing, poor nutrition, and underfunded schools hold kids back from reaching their genetic potential.",
               "num": 0.28,
               "status": "v6"
             },
             {
-              "label": "Scarr-Rowe Gene x SES interaction in Western Europe & Australia",
+              "label": "That poverty suppression disappears in Western Europe & Australia",
               "dir": "mix",
-              "r": "r≈.00 (institutional floor)",
+              "r": "r≈.00 (policy safety net)",
               "bar": 10,
               "tier": "strong",
               "cite": "Tucker-Drob & Bates (2016, Psychological Science, meta-analysis)",
-              "tip": "Striking cross-national divergence: in countries with universal healthcare and standardized public schooling, Gene x SES suppression disappears completely, proving heritability interactions depend directly on public policy.",
+              "tip": "In Western Europe and Australia, IQ heritability is just as high in poor families as rich ones. Universal healthcare and standardized public schooling appear to raise the floor enough that poverty stops capping cognitive development.",
               "num": 0,
               "status": "v6"
             }
@@ -5492,60 +5576,60 @@ window.ATLAS_DATA = {
       "id": "neurodivergence",
       "num": "47",
       "domain": "health",
-      "title": "Neurodivergence, Psychiatric Genetics & Sensory Pleiotropy",
-      "qualifier": "Large-scale genome-wide association studies (GWAS) and national registries reveal surprising genetic paradoxes linking cognitive ability to autism, bipolar disorder, schizophrenia, cardiovascular health, and nearsightedness.",
+      "title": "Autism, Bipolar Risk, DNA & Nearsightedness",
+      "qualifier": "Massive DNA studies and national health registries uncover surprising links between thinking ability, autism, bipolar disorder, blood pressure, and why smarter people wear glasses.",
       "cards": [
         {
           "title": "Psychiatric & Neurodevelopmental Paradoxes",
           "accent": "red",
           "rows": [
             {
-              "label": "Autism polygenic score <-> educational attainment & cognition",
+              "label": "The Autism-IQ genetic paradox (genes overlap positively with schooling)",
               "dir": "pos",
-              "r": "rg=.20 (general population)",
+              "r": "rg=+.20 in general public",
               "bar": 36,
               "tier": "strong",
               "cite": "Grove, Børglum, Daly et al. (2019, Nature Genetics, N=46,350)",
-              "tip": "The 'autism IQ paradox': while rare de novo mutations can cause intellectual disability, common polygenic variants for Autism Spectrum Disorder correlate positively with educational attainment (rg=.199) and general cognition in the broader population.",
+              "tip": "While some rare genetic mutations cause both autism and intellectual disability, the common genetic variants linked to autism in the general population actually correlate positively with higher college attainment and reasoning scores.",
               "num": 0.2,
               "status": "v6"
             },
             {
-              "label": "Exceptional age-16 school achievement -> adult bipolar risk",
+              "label": "Straight-A teens face higher odds of adult bipolar disorder",
               "dir": "pos",
-              "r": "HR≈3.8 (top vs. average)",
+              "r": "~3.8x risk vs average grades",
               "bar": 42,
               "tier": "strong",
               "cite": "MacCabe et al. (2010, British Journal of Psychiatry, N=713,876)",
-              "tip": "Swedish national registry tracking 713,876 students found an unusual bimodal curve: males with exceptional scholastic achievement at age 16 had nearly fourfold higher odds of later bipolar hospitalization, contrasting sharply with schizophrenia's linear negative IQ slope.",
+              "tip": "Tracking 713,876 Swedish students revealed a striking U-shaped pattern: boys with top school grades at age 16 were nearly four times more likely to later be hospitalized for bipolar disorder than average students, the exact opposite of schizophrenia (where higher IQ lowers risk).",
               "num": 0.24,
               "status": "v6"
             }
           ]
         },
         {
-          "title": "Systemic Health & Sensory Pleiotropy (GWAS + MR)",
+          "title": "Shared DNA, Health & Nearsightedness",
           "accent": "teal",
           "rows": [
             {
-              "label": "General cognitive function GWAS (148 loci, 709 genes)",
+              "label": "Shared DNA links intelligence to lower blood pressure & longer life",
               "dir": "pos",
-              "r": "4.3% variance; systemic rg",
+              "r": "148 DNA regions (N=300,486)",
               "bar": 46,
               "tier": "strong",
               "cite": "Davies et al. (2018, Nature Communications, N=300,486)",
-              "tip": "Pooled UK Biobank, COGENT, and CHARGE analysis (ages 16-102) uncovered 148 genome-wide loci showing broad genetic overlap between higher cognition, lower hypertension, longer lifespan, and neurodevelopmental pathways.",
+              "tip": "Scanning DNA from 300,486 adults aged 16 to 102 identified 148 genetic regions tied to thinking ability, showing broad genetic overlap with lower high blood pressure, better eyesight traits, and longer lifespan.",
               "num": 0.21,
               "status": "v6"
             },
             {
-              "label": "Years of schooling causally increase myopia (nearsightedness)",
+              "label": "Why smarter people wear glasses: extra schooling causes nearsightedness",
               "dir": "pos",
-              "r": "-0.27 diopters per yr (MR)",
+              "r": "-0.27 diopters per school year",
               "bar": 38,
               "tier": "causal",
               "cite": "Mountjoy et al. (2018, BMJ, bidirectional Mendelian randomization)",
-              "tip": "Resolving a century-old puzzle of why smarter people wear glasses more often: bidirectional Mendelian randomization proves extended schooling and indoor near-work causally drive myopia, with little reverse causal effect from myopia to education.",
+              "tip": "Using genetics to test direction of cause, researchers proved that spending more years indoors studying causally worsens nearsightedness. Being nearsighted does not make someone stay in school longer.",
               "num": 0.27,
               "status": "v6"
             }
@@ -5694,7 +5778,8 @@ window.ATLAS_DATA = {
         "van der Maas, H. L. J., et al. (2006). A dynamical model of general intelligence: The positive manifold of intelligence by mutualism. Psychological Review, 113(4), 842-861.",
         "Blum, D., & Holling, H. (2017). Spearman's law of diminishing returns: A meta-analysis (106 articles, 408 studies). Intelligence, 65, 60-66.",
         "Gerwig, A., et al. (2021). The relationship between intelligence and divergent thinking: A meta-analytic update (N=34,610). Journal of Intelligence, 9(2), 23.",
-        "Karama, S., Bastin, M. E., Murray, C., Deary, I. J., et al. (2014). Childhood cognitive ability accounts for associations between cognitive ability and brain cortical thickness in old age (LBC1936 N=588). Molecular Psychiatry, 19, 555-559."
+        "Karama, S., Bastin, M. E., Murray, C., Deary, I. J., et al. (2014). Childhood cognitive ability accounts for associations between cognitive ability and brain cortical thickness in old age (LBC1936 N=588). Molecular Psychiatry, 19, 555-559.",
+        "Shalizi, C. R. (2007). g, a statistical myth. Three-Toed Sloth / Carnegie Mellon University methodological critique."
       ]
     },
     {
@@ -5717,7 +5802,11 @@ window.ATLAS_DATA = {
         "Burkart, J. M., Schubiger, M. N., & van Schaik, C. P. (2017). The evolution of general intelligence. Behavioral and Brain Sciences, 40, e195.",
         "Kendler, K. S., Turkheimer, E., Ohlsson, H., Sundquist, J., & Sundquist, K. (2015). Family environment and the malleability of cognitive ability: A Swedish national home-reared and adopted-away cosibling control study. PNAS, 112(15), 4612-4617.",
         "Krapohl, E., Rimfeld, K., Shakeshaft, N. G., Plomin, R., et al. (2014). The high heritability of educational achievement reflects many genetically influenced traits, not just intelligence (TEDS N=13,306). PNAS, 111(42), 15273-15278.",
-        "Ritchie, S. J., Bates, T. C., & Plomin, R. (2015). Does learning to read improve intelligence? A longitudinal multivariate analysis in identical twins from age 7 to 16 (1,890 MZ pairs). Child Development, 86(1), 23-36."
+        "Ritchie, S. J., Bates, T. C., & Plomin, R. (2015). Does learning to read improve intelligence? A longitudinal multivariate analysis in identical twins from age 7 to 16 (1,890 MZ pairs). Child Development, 86(1), 23-36.",
+        "Der, G., Batty, G. D., & Deary, I. J. (2006). Effect of breast feeding on intelligence in children: Prospective study, sibling pairs analysis, and meta-analysis. BMJ, 333(7575), 945.",
+        "Kramer, M. S., et al. (2008). Breastfeeding and child cognitive development: New evidence from a large randomized trial (PROBIT, N=17,046). Archives of General Psychiatry, 65(5), 578-584.",
+        "Karavani, E., Zuk, O., Zeevi, D., Carmi, S., et al. (2019). Screening human embryos for polygenic traits has limited utility. Cell, 179(6), 1424-1435.",
+        "Turley, P., Meyer, M. N., Wang, N., Benjamin, D. J., et al. (2021). Problems with using polygenic scores to select embryos. New England Journal of Medicine, 385, 78-86."
       ]
     },
     {
@@ -5762,7 +5851,9 @@ window.ATLAS_DATA = {
         "Zhang, X., Chen, X., & Zhang, X. (2018). The impact of exposure to air pollution on cognitive performance. PNAS, 115(37), 9193-9197.",
         "Marks, G. N. (2022). Cognitive ability has powerful, widespread and robust effects on social stratification: Evidence from the 1979 and 1997 US National Longitudinal Surveys of Youth. Intelligence, 94, 101686.",
         "Murray, C. (2002). IQ and income inequality in a sample of sibling pairs from advantaged family backgrounds. American Economic Review, 92(2), 339-343.",
-        "Wai, J. (2013). Investigating America's elite: Cognitive ability, education, and sex differences. Intelligence, 41(4), 203-211."
+        "Wai, J. (2013). Investigating America's elite: Cognitive ability, education, and sex differences. Intelligence, 41(4), 203-211.",
+        "Macnamara, B. N., Hambrick, D. Z., & Oswald, F. L. (2014). Deliberate practice and performance in music, games, sports, education, and professions: A meta-analysis (88 studies). Psychological Science, 25(8), 1608-1618.",
+        "Kell, H. J., Lubinski, D., & Benbow, C. P. (2013). Who rises to the top? Early indicators (SMPY 40-year top-1% follow-up). Psychological Science, 24(5), 648-659."
       ]
     },
     {
@@ -5783,7 +5874,9 @@ window.ATLAS_DATA = {
         "Zmigrod, L., Eisenberg, I. W., Bissett, P. G., Robbins, T. W., & Poldrack, R. A. (2021). The cognitive and perceptual correlates of ideological attitudes: A data-driven approach. Philosophical Transactions of the Royal Society B, 376(1822), 20200424.",
         "De keersmaecker, J., & Roets, A. (2017). 'Fake news': Incorrect, but hard to correct. The role of cognitive ability on the impact of false information on social impressions. Intelligence, 65, 107-110.",
         "Frisell, T., Pawitan, Y., & Långström, N. (2012). Is the association between general cognitive ability and violent crime caused by family-level confounders? (N=700,514 Swedish men). PLOS ONE, 7(7), e41783.",
-        "te Nijenhuis, J., & van der Flier, H. (2013). Is the Flynn effect on g? A meta-analysis. Intelligence, 41(6), 802-807."
+        "te Nijenhuis, J., & van der Flier, H. (2013). Is the Flynn effect on g? A meta-analysis. Intelligence, 41(6), 802-807.",
+        "Woodley, M. A., te Nijenhuis, J., & Murphy, R. (2013). Were the Victorians cleverer than us? The decline in general intelligence estimated from a meta-analysis of the slowing of simple reaction time. Intelligence, 41(6), 843-850.",
+        "Dodonova, Y. A., & Dodonov, Y. S. (2013). Is there any evidence of historical slowing of reaction time? No, unless we compare apples and oranges. Intelligence, 41(5), 674-687."
       ]
     },
     {
@@ -5801,41 +5894,42 @@ window.ATLAS_DATA = {
         "Pietschnig, J., Voracek, M., & Formann, A. K. (2010). Mozart effect–Shmozart effect: A meta-analysis. Intelligence, 38(3), 314–323.",
         "Wicherts, J. M., Borsboom, D., & Dolan, C. V. (2010); Sear, R. (2022). Methodological critiques of 'National IQ' datasets. Intelligence / Human Nature.",
         "Erceg, N., Greenberg, S., & Cobeta, B. (2024). What's really true about intelligence and IQ? Empirically testing 40 claims (N=3,691). ClearerThinking.org.",
-        "Burnell, R., et al. (2023). Revealing the structure of language model capabilities (29 LLMs, 27 cognitive tasks). arXiv:2306.10062."
+        "Burnell, R., et al. (2023). Revealing the structure of language model capabilities (29 LLMs, 27 cognitive tasks). arXiv:2306.10062.",
+        "Brown, M. I., Wai, J., & Chabris, C. F. (2021). Can you ever be too smart for your own good? Comparing linear and nonlinear effects of cognitive ability on life outcomes. Perspectives on Psychological Science, 16(6), 1337-1359."
       ]
     }
   ],
   "dossiers": [
     {
       "id": "nature-of-g",
-      "title": "What the general factor of intelligence is actually made of",
-      "domain": "Cognition & Psychometrics",
-      "summary": "For a century, psychometrics debated whether g represents a single biological engine inside the brain or a statistical shadow cast by interacting cognitive systems. Modern network models, process overlap theory, and century-long meta-analyses now converge on a richer structural picture.",
+      "title": "What 'general intelligence' actually is (and why tests correlate)",
+      "domain": "Nature of g",
+      "summary": "Why does someone who is great at vocabulary almost always score above average at math and spatial puzzles too? A century of research has moved past the idea of a single 'IQ organ' toward a much clearer, more realistic picture.",
       "takeaways": [
         {
-          "label": "Positive manifold stability",
-          "value": "Universal across 62+ tasks",
-          "detail": "People who perform above average on one cognitive task reliably score above average on unrelated mental tasks (Spearman, 1904; Carroll, 1993; ClearerThinking, 2024)."
+          "label": "Everything correlates positively",
+          "value": "Seen across 62+ mental tasks",
+          "detail": "Test almost any set of mental skills (memory, logic, vocabulary, speed) and the same people tend to score near the top across the board (Spearman, 1904; ClearerThinking, 2024)."
         },
         {
-          "label": "Mutualism across development",
-          "value": "Reciprocal growth",
-          "detail": "van der Maas et al. (2006) showed that distinct abilities like vocabulary and working memory amplify each other during childhood, generating a positive manifold without any single innate module."
+          "label": "Skills feed each other growing up",
+          "value": "Mutualism model",
+          "detail": "van der Maas et al. (2006) showed that separate skills amplify each other during childhood: better working memory helps you learn words faster, and a bigger vocabulary helps you solve complex puzzles."
         },
         {
-          "label": "Process Overlap Theory",
-          "value": "Executive bottleneck",
-          "detail": "Kovacs and Conway (2016) demonstrated that complex tests correlate because they jointly depend on overlapping domain-general executive attention processes."
+          "label": "One shared attention bottleneck",
+          "value": "Process Overlap Theory",
+          "detail": "Kovacs and Conway (2016) explained that unrelated tests overlap because every hard task hits the same bottleneck: holding pieces in mind while ignoring distractions."
         },
         {
-          "label": "High-IQ specialization (SLODR)",
-          "value": "Lower g-load at upper tail",
-          "detail": "Across 408 studies, Blum and Holling (2017) confirmed Spearman's Law of Diminishing Returns: high-ability individuals show wider gaps between verbal, mathematical, and spatial strengths."
+          "label": "High-IQ minds are more spiky",
+          "value": "More specialized at the top",
+          "detail": "Across 408 studies, Blum and Holling (2017) confirmed that test scores spread further apart at high IQs. Very smart people are often lopsided specialists rather than equally strong at everything."
         }
       ],
       "narrative": [
-        "Early theorists treated general intelligence as a singular mental fuel analogous to clock speed in a processor. Yet two decades of network psychometrics and experimental cognitive science have shown that g behaves far more like an emergent index of interacting capacities than a lone organ in the cortex.",
-        "Under Mutualism (van der Maas et al., 2006) and Process Overlap Theory (Kovacs & Conway, 2016), g captures both developmental feedback loops and shared executive bottlenecks. Simultaneously, Blum and Holling's (2017) meta-analysis of 408 studies confirms that g explains progressively less variance at higher IQ levels, where specialized talents diverge dramatically. Even non-human primates, rodents, and dogs display a replicable positive manifold across problem-solving tasks (Burkart et al., 2017), pointing to deep evolutionary roots in social learning and cognitive flexibility."
+        "Early psychologists imagined general intelligence like a single CPU clock speed powering every thought. Today, network models and cognitive psychology paint a richer picture: 'g' is best understood as a practical summary of interacting systems rather than a single physical lump in the skull.",
+        "Two modern ideas explain why mental tests correlate so reliably. First, skills grow together during childhood through mutual reinforcement (van der Maas et al., 2006). Second, complex tasks all funnel through the same working-memory and attention bottleneck (Kovacs & Conway, 2016). Even chimps, mice, and pet dogs show a mini 'g' factor across unrelated puzzles (Burkart et al., 2017), proving general problem-solving evolved long before human classrooms."
       ],
       "relatedSections": [
         "cognitive",
@@ -5845,107 +5939,108 @@ window.ATLAS_DATA = {
     },
     {
       "id": "brain-to-neuron",
-      "title": "From whole-brain volume to single living human neurons",
-      "domain": "Neuroscience & Connectomics",
-      "summary": "Macroscopic brain size explains only about 6% of IQ variance. Breakthroughs in diffusion imaging, whole-brain functional connectomics, and living human neurosurgical tissue reveal that intelligence tracks neural efficiency, dendritic wiring, and distributed network integration.",
+      "title": "Inside the brain: from head size down to single living cells",
+      "domain": "Brain to neurons",
+      "summary": "Overall brain size explains only about 6% of IQ differences. Newer imaging and rare measurements of living human brain cells show that smart brains are less about sheer bulk and more about lean wiring, faster-firing neurons, and synchronized networks.",
       "takeaways": [
         {
-          "label": "Total MRI brain volume",
-          "value": "r = .24 (N > 8,000)",
-          "detail": "Pietschnig et al. (2015, 2022) established a robust yet modest macro-structural correlation across 148 independent samples."
+          "label": "Total brain size on MRI",
+          "value": "r = .24 (over 8,000 scans)",
+          "detail": "Pietschnig et al. (2015, 2022) showed bigger brains correlate reliably with higher IQ, but the effect is modest and leaves 94% of variance unexplained."
         },
         {
-          "label": "Resting-state functional connectome",
-          "value": "r = .46 on latent g",
-          "detail": "Dubois et al. (2018, HCP N=884) predicted over 20% of g variance from distributed resting connectivity, nearly double single-test matrix accuracy."
+          "label": "Scanning a resting brain",
+          "value": "r = .46 on full IQ",
+          "detail": "Dubois et al. (2018, 884 adults) predicted over 20% of IQ variance just by mapping how distant brain regions sync up while a person lies quietly in an MRI scanner."
         },
         {
-          "label": "Living temporal pyramidal neurons",
-          "value": "Larger trees, faster spikes",
-          "detail": "Goriounova et al. (2018, eLife) recorded living human cortical neurons and found higher-IQ brains combine larger dendritic arbors with faster sustained action-potential kinetics."
+          "label": "Living human brain cells",
+          "value": "Bigger branches, faster spikes",
+          "detail": "Goriounova et al. (2018) measured living temporal-cortex neurons from neurosurgery patients and found higher-IQ brains had larger, faster-firing cells that keep up without tiring out."
         },
         {
-          "label": "BWAS sample-size reality check",
-          "value": "N > 2,000 needed",
-          "detail": "Marek et al. (2022, Nature, N≈50,000) proved small neuroimaging studies massively inflate univariate brain-IQ correlations; reproducible effects require thousands of scans."
+          "label": "Small brain studies exaggerate",
+          "value": "2,000+ scans needed",
+          "detail": "Marek et al. (2022, Nature, ~50,000 scans) proved tiny brain-scan studies wildly inflate brain-IQ correlations; trustworthy results require thousands of people."
         }
       ],
       "narrative": [
-        "The simplistic 'bigger brain equals smarter person' narrative has given way to a multi-scale efficiency architecture. At the macro level, parieto-frontal integration hubs and white-matter myelination accelerate signal routing across distant cortical zones. At the microstructural level, diffusion MRI reveals leaner, less noisy dendritic branching in gray matter (Genç et al., 2018), while direct recordings from living human temporal cortex neurons reveal bigger pyramidal cells capable of sustaining rapid, temporally precise firing without fatigue (Goriounova et al., 2018).",
-        "Crucially, modern replication audits also curbed neuroimaging hype. Marek et al. (2022) showed that univariate brain-wide association studies below N=2,000 systematically overestimate effect sizes. Similarly, sleep-spindle correlations once touted above r=.65 shrank to r=.18 in Ujma's (2018) meta-analysis, and visual surround-suppression links replicated at r=.43 for motion while vanishing for static contrast."
+        "The old assumption that 'bigger brain simply means smarter person' misses most of the biology. High-IQ brains combine stronger highway connections between frontal and parietal regions with surprisingly lean, uncluttered microscopic wiring (Genç et al., 2018), plus bigger individual neurons that fire rapid electrical spikes with high precision (Goriounova et al., 2018).",
+        "Just as important, modern neuroscience learned to distrust tiny sample sizes. Marek et al. (2022) proved small MRI studies routinely publish inflated correlations, sleep-spindle claims above r=.65 shrank to r=.18 in Ujma's (2018) meta-analysis, and Karama et al. (2014) showed 68% of the link between brain thickness and IQ at age 73 was already present back at age 11."
       ],
       "relatedSections": [
         "neuroscience",
+        "aging",
         "sleep"
       ]
     },
     {
       "id": "within-family-genetics",
-      "title": "The within-family revolution in behavioral genetics",
-      "domain": "Genetics & Policy",
-      "summary": "Comparing biological siblings raised inside the same household separates direct genetic transmission from passive parental environment, assortative mating, and population structure. The results rewrite how we read heritability and polygenic scores.",
+      "title": "What sibling and adoption studies reveal about nature vs. nurture",
+      "domain": "Within-family genetics",
+      "summary": "Comparing biological brothers raised in the same home: or split up by adoption: separates DNA from upbringing far better than standard population surveys. The findings challenge both extreme genetic determinism and blank-slate thinking.",
       "takeaways": [
         {
-          "label": "Between-family vs. within-family PGS",
-          "value": "~50% attenuation",
-          "detail": "Howe et al. (2022, Nature Genetics, N=178,000 siblings) and Okbay et al. (2022, N=3M) showed half of educational polygenic prediction reflects indirect family environment and assortative mating."
+          "label": "Sibling DNA comparison",
+          "value": "Cuts PGS power roughly in half",
+          "detail": "Howe et al. (2022, 178,000 siblings) and Okbay et al. (2022, 3M people) showed half of educational DNA scores actually capture family books, schools, and parents choosing similar partners."
         },
         {
-          "label": "Cross-national Scarr-Rowe contrast",
+          "label": "Adopted-away full brothers",
+          "value": "+4.41 IQ points in better homes",
+          "detail": "Kendler et al. (2015, PNAS) tracked Swedish brothers where one was adopted into a more educated family; the adopted brother scored 4.41 IQ points higher at age 18."
+        },
+        {
+          "label": "U.S. vs. Europe poverty effect",
           "value": "Strong in U.S., ~0 in Europe",
-          "detail": "Tucker-Drob and Bates (2016) proved that poverty suppresses cognitive heritability in the U.S. but not in Western Europe or Australia, where welfare and public schooling floors equalize early inputs."
+          "detail": "Tucker-Drob and Bates (2016) proved poverty suppresses genetic IQ expression in the U.S. but not in Western Europe or Australia, where safety nets equalize basic schooling and healthcare."
         },
         {
-          "label": "Autism genetic paradox",
-          "value": "rg = +.20 with cognition",
-          "detail": "Grove et al. (2019, Nature Genetics) showed common polygenic variants for autism correlate positively with educational attainment and cognition, diverging from rare de novo mutations."
-        },
-        {
-          "label": "Cognitive epidemiology pleiotropy",
-          "value": "rg = .35 with longevity",
-          "detail": "Davies et al. (2018, N=300,486) and Hill & Deary (2025) mapped shared genetic architecture linking childhood IQ to lower hypertension, lower Alzheimer's risk, and longer lifespan."
+          "label": "Embryo screening reality check",
+          "value": "~2.5 IQ pts from 5 embryos",
+          "detail": "Karavani et al. (2019, Cell) and Turley et al. (2021, NEJM) showed picking the top DNA-scored IVF embryo yields only small average gains with huge uncertainty and pleiotropy risks."
         }
       ],
       "narrative": [
-        "High heritability is frequently misread as biological immutability. Within-family sibling GWAS (Howe et al., 2022) and cross-national twin meta-analyses (Tucker-Drob & Bates, 2016) dismantle that fallacy from two directions at once.",
-        "First, polygenic scores measured across unrelated populations absorb massive indirect effects: parents pass down not only DNA, but books, neighborhoods, school districts, and partner sorting (assortative mating r≈.40+ for cognitive traits; Horwitz et al., 2023). Comparing full siblings cuts educational polygenic prediction roughly in half. Second, heritability itself responds to public policy. When societies guarantee universal healthcare and equitable schooling, the socioeconomic suppression of cognitive potential documented in U.S. samples disappears."
+        "Saying IQ is highly heritable does NOT mean environment does not matter. Sibling DNA studies (Howe et al., 2022) show that population-wide genetic scores soak up huge amounts of family background, while Sweden's national adoption registry (Kendler et al., 2015) shows moving a child into a better-educated household still adds more than 4 IQ points by age 18.",
+        "Even heritability itself shifts with public policy. In the United States, severe neighborhood poverty caps children's cognitive development; in Western Europe and Australia, universal healthcare and standardized public schools erase that poverty suppression (Tucker-Drob & Bates, 2016)."
       ],
       "relatedSections": [
         "genetics",
         "comparative",
-        "neurodivergence"
+        "environment"
       ]
     },
     {
       "id": "rationality-wealth-paradox",
-      "title": "Why high IQ neither eliminates bias nor guarantees wealth",
-      "domain": "Rationality & Economics",
-      "summary": "Intelligence strongly predicts educational credentials, job complexity, and probabilistic calibration, yet it leaves myside bias untouched and shows a near-zero independent link with accumulated net worth.",
+      "title": "Why being very smart doesn't stop bias or guarantee wealth",
+      "domain": "Bias and wealth",
+      "summary": "High IQ strongly predicts college degrees, complex jobs, and sharp forecasting, yet it leaves tribal bias completely untouched and shows a surprisingly weak link with total household net worth.",
       "takeaways": [
         {
-          "label": "Myside bias immunity",
-          "value": "r ≈ .00",
-          "detail": "Stanovich, West, and Toplak (2013) proved high-IQ reasoners evaluate ideologically favorable evidence with no greater fairness than average scorers."
+          "label": "Tribal 'myside' bias",
+          "value": "r ≈ .00 (no protection)",
+          "detail": "Stanovich, West, and Toplak (2013) proved smarter people judge politically friendly arguments just as unfairly as anyone else: they are simply better at inventing clever excuses."
         },
         {
-          "label": "Fake news discernment",
-          "value": "CRT protects across aisles",
-          "detail": "Pennycook and Rand (2019, 2021) found analytic reflection still helps readers spot outright fabrications even when aligned with their own party."
+          "label": "Spotting fake news",
+          "value": "Analytic thinking helps",
+          "detail": "Pennycook and Rand (2019) and De keersmaecker & Roets (2017) found reflective thinkers still catch outright fabrications better and reset their opinions faster once a rumor is debunked."
         },
         {
-          "label": "Income vs. net worth split",
-          "value": "Income +, Wealth ~0",
-          "detail": "Zagorsky (2007, NLSY79) found IQ boosts annual earnings (+$234 to $616 per point in mid-2000s dollars) yet shows no reliable net advantage in total wealth or insulation from credit distress."
+          "label": "High salary vs. net worth",
+          "value": "Higher pay, similar wealth",
+          "detail": "Zagorsky (2007) found higher-IQ Americans earn larger paychecks yet do not build reliably larger net worths or avoid credit-card trouble, because saving habits and debt discipline matter more."
         },
         {
-          "label": "Superforecasting edge",
-          "value": "IQ + habits + updating",
-          "detail": "Mellers et al. (2015) and Dawson (2025) showed cognitive ability sharply improves calibration only when paired with actively open-minded thinking and iterative updating."
+          "label": "Forecasting & game strategy",
+          "value": "Big edge with good habits",
+          "detail": "Mellers et al. (2015) and Gill & Prowse (2016) showed IQ gives a clear edge in predicting world events and thinking ahead in strategic games when paired with open-minded updating."
         }
       ],
       "narrative": [
-        "One of the most striking findings across the entire atlas is the dissociation between algorithmic computing power and real-world epistemic or financial wisdom. High cognitive ability excels at explicit probabilistic forecasting (Dawson, 2025), iterative game-theoretic reasoning (Gill & Prowse, 2016), and catching implausible fake news headlines when prompted to reflect (Pennycook & Rand, 2019).",
-        "Yet when identity or ego is threatened, high intelligence simply builds more fluent post-hoc rationalizations (myside bias r≈.00). Likewise, earning a high salary does not automatically translate into household wealth (Zagorsky, 2007), and in experimental lotteries higher IQ reduces risk aversion only weakly in gain domains while vanishing entirely for losses (Lilleholt, 2019). Executive pay and long-term flourishing depend heavily on conscientiousness, savings discipline, and relationship warmth."
+        "One of the biggest surprises in intelligence research is how sharply raw computing power separates from wisdom and financial discipline. High IQ genuinely shines when problems have clear rules or real-world scorecards: forecasting elections (Mellers et al., 2015), estimating your own lifespan (Dawson, 2025), or spotting fake news headlines when you pause to reflect (Pennycook & Rand, 2019).",
+        "Yet the moment ego or political identity enters the room, high IQ becomes a lawyer rather than a scientist (myside bias r≈.00). The same split happens with money: smarter workers earn bigger salaries (Marks, 2022), yet spending habits, conscientiousness, and savings discipline determine who actually builds wealth (Zagorsky, 2007)."
       ],
       "relatedSections": [
         "rationality",
@@ -5956,34 +6051,34 @@ window.ATLAS_DATA = {
     },
     {
       "id": "causal-levers-vs-illusions",
-      "title": "Causal levers that actually move IQ versus commercial illusions",
-      "domain": "Causal Evidence & Public Health",
-      "summary": "Separating randomized trials and natural experiments from commercial hype reveals a stark asymmetry: structural education and physical neuroprotection produce durable gains, while commercial brain-training games, music lessons, and digital-dementia scares fail rigorous tests.",
+      "title": "What actually raises or protects IQ versus commercial hype",
+      "domain": "Causal levers",
+      "summary": "Randomized trials draw a sharp line between boring public-health basics that genuinely move IQ and slick commercial products (brain games, Mozart playlists, screen-panic myths) that collapse under strict testing.",
       "takeaways": [
         {
-          "label": "Additional year of schooling",
+          "label": "Extra year of schooling",
           "value": "+1 to +5 IQ points (Causal)",
-          "detail": "Ritchie and Tucker-Drob (2018, N>600,000) synthesized compulsory-schooling reforms and age-cutoff discontinuities, establishing education as the largest proven positive causal lever."
+          "detail": "Ritchie and Tucker-Drob (2018, 600,000+ people) analyzed compulsory-schooling laws and birthday cutoffs, proving formal education is the single biggest reliable booster of IQ."
         },
         {
-          "label": "Neurotoxins, heat & infection",
-          "value": "Preventable lifelong losses",
-          "detail": "Prenatal iodine deficiency (-12 to -15 pts), childhood lead (Reuben et al., 2017), uncooled hot classrooms (Park et al., 2020, N=10M), air pollution (Zhang et al., 2018), and severe COVID-19 (Hampshire et al., 2024, N=113K) measurably erode cognition."
+          "label": "Preventable brain drains",
+          "value": "Lead, iodine, heat, smog, COVID",
+          "detail": "Iodine deficiency (-12 to -15 pts), lead paint/pipes (Reuben et al., 2017), uncooled hot classrooms (Park et al., 2020), air pollution (Zhang et al., 2018), and severe COVID (Hampshire et al., 2024) all cause measurable drops."
         },
         {
-          "label": "Commercial brain training & music",
-          "value": "g ≈ .00 far transfer",
-          "detail": "Sala and Gobet (2019, 2020) and Mosing et al. (2016, 10,500 twins) confirmed zero causal far transfer to general intelligence; practice improves only the practiced task."
+          "label": "Brain-training apps & music",
+          "value": "Zero general IQ boost",
+          "detail": "Sala and Gobet (2019, 2020) and Mosing et al. (2016, 10,500 twins) proved brain games and childhood music lessons improve the practiced skill only, with no spillover to general IQ."
         },
         {
-          "label": "Early-intervention fadeout & digital reserve",
-          "value": "Sustained inputs matter",
-          "detail": "Protzko (2015, 39 RCTs) showed early IQ boosts fade once enrichment ends, while Benge and Scullin (2025, N=411,430) showed active digital tool use in older adults predicts 58% lower cognitive impairment odds."
+          "label": "Older adults using tech",
+          "value": "58% lower decline risk",
+          "detail": "Benge and Scullin (2025, 411,430 adults aged 50+) refuted 'digital dementia': routine smartphone and computer use predicted much slower cognitive decline."
         }
       ],
       "narrative": [
-        "The public market for cognitive enhancement is upside down. Products marketed as shortcuts to raise fluid intelligence, including dual n-back apps, brain-training subscriptions, Mozart playlists, and childhood music classes, collapse to near-zero causal far transfer under active-control randomized trials.",
-        "Meanwhile, unglamorous public-health and institutional levers deliver massive, replicated causal returns: eliminating lead pipes, iodizing salt, air-conditioning classrooms, curbing PM2.5 air pollution, preventing severe viral neuroinflammation, and extending rigorous formal schooling. And late in life, intellectual engagement with modern digital tools builds cognitive reserve rather than causing digital dementia."
+        "The self-improvement market sells shortcuts that almost never transfer to general intelligence. Dual n-back apps, Lumosity-style games, listening to Mozart, and music lessons all fail to raise IQ in properly controlled randomized trials.",
+        "What actually moves the needle are structural investments and protecting the brain from physical harm: keeping kids in strong schools, removing lead, iodizing salt, putting air conditioning in hot classrooms, cleaning up air pollution, and staying mentally active with modern tools well into old age."
       ],
       "relatedSections": [
         "environment",
@@ -5994,38 +6089,364 @@ window.ATLAS_DATA = {
     },
     {
       "id": "ai-jagged-frontier",
-      "title": "Human intelligence inside the jagged frontier of generative AI",
-      "domain": "AI Era & Work",
-      "summary": "Randomized field experiments from 2023 to 2025 show generative AI compresses performance gaps on routine knowledge work while creating treacherous failure zones where cognitive offloading erodes critical vigilance.",
+      "title": "How generative AI reshapes the value of human intelligence",
+      "domain": "AI jagged frontier",
+      "summary": "Randomized workplace trials from 2023 to 2025 reveal a surprising twist: AI lifts novice workers fastest on routine knowledge tasks, yet punishes anyone who stops thinking critically outside AI's reliability zone.",
       "takeaways": [
         {
-          "label": "The jagged technological frontier",
+          "label": "The jagged frontier",
           "value": "+40% inside / -19 pp outside",
-          "detail": "Dell'Acqua et al. (2023, Organization Science) showed consultants using AI excelled on frontier-inside tasks yet blindly accepted wrong outputs outside AI's reliability boundary."
+          "detail": "Dell'Acqua et al. (2023) gave consultants AI: inside AI's sweet spot, work quality jumped 40%. Just outside it, people who blindly trusted polished wrong answers dropped 19 percentage points in accuracy."
         },
         {
-          "label": "Skill compression across workers",
-          "value": "Largest lift for lower baseline",
-          "detail": "Noy and Zhang (2023, Science) and Brynjolfsson et al. (2025) documented that generative AI acts as a floor-raiser, narrowing gaps between novice and expert performers."
+          "label": "AI narrows skill gaps",
+          "value": "Biggest boost for beginners",
+          "detail": "Noy and Zhang (2023, Science) and Brynjolfsson et al. (2025) showed generative AI acts as a floor-raiser, helping lower-baseline writers and support agents catch up to veterans."
         },
         {
-          "label": "Cognitive offloading & crutch risk",
-          "value": "Reduced critical effort",
-          "detail": "Bastani et al. (2024, Wharton), Lee et al. (2025, Microsoft/CMU), and Gerlich (2025) warn that unguided AI assistance lowers independent problem-solving retention when tools are removed."
+          "label": "The AI crutch risk",
+          "value": "Weaker solo retention",
+          "detail": "Bastani et al. (2024, Wharton) and Lee et al. (2025, Microsoft/CMU) found students and workers who lean passively on AI perform worse once the tool is taken away."
         },
         {
-          "label": "Psychometric structure of LLMs",
-          "value": "3 separable AI factors",
-          "detail": "Burnell et al. (2023) factor-analyzed 29 language models across 27 benchmarks, uncovering Reasoning, Comprehension, and Core Language factors that scale unevenly."
+          "label": "AI does not have human 'IQ'",
+          "value": "3 separate AI skills",
+          "detail": "Burnell et al. (2023) tested 29 language models on 27 tasks and found AI splits into Reasoning, Comprehension, and Core Language rather than one unified human-like IQ."
         }
       ],
       "narrative": [
-        "Generative AI reshapes the economic return to human cognitive traits rather than rendering intelligence obsolete. Inside well-bounded drafting, coding, and support tasks, AI compresses productivity disparities by lifting lower-baseline performers fastest (Noy & Zhang, 2023). Outside the frontier, however, human judgment becomes decisive: users who treat model fluency as truth suffer a 19-percentage-point accuracy drop (Dell'Acqua et al., 2023).",
-        "At the collective level, Doshi and Hauser (2024, Science Advances) showed AI boosts individual creative ratings while shrinking the diversity of ideas across a group. Pairing psychometric evaluation of models (Burnell et al., 2023) with human metacognitive verification is emerging as the central cognitive skill of the decade."
+        "Generative AI does not make human intelligence obsolete: it changes which mental habits pay off. On straightforward drafting, coding, and summarization, AI acts like an equalizer that gives the biggest boost to beginners (Noy & Zhang, 2023).",
+        "The real danger is 'cognitive offloading.' Because AI sounds confident even when it hallucinates, users who stop checking its work suffer sharp accuracy drops (Dell'Acqua et al., 2023), while groups using AI converge on blander, less original ideas (Doshi & Hauser, 2024). Spotting subtle errors and knowing where AI breaks down is becoming the defining cognitive edge."
       ],
       "relatedSections": [
         "ai-cognition",
         "occupational",
+        "rationality"
+      ]
+    }
+  ],
+  "debates": [
+    {
+      "id": "g-real-or-math-trick",
+      "shortTitle": "Is IQ real or a math trick?",
+      "question": "Is 'general intelligence' (g) a real thing in your brain, or just a statistical trick?",
+      "where": "Google Scholar, LessWrong, Reddit & Statistics Blogs",
+      "hook": "When someone is good at math, vocabulary, and pattern puzzles, factor analysis spits out one number called 'g'. Statisticians and psychologists have been fighting for a century over whether that number is a real biological engine or a mathematical mirage.",
+      "sideA": {
+        "title": "The Skeptics: 'g is a statistical myth'",
+        "lead": "Cosma Shalizi (2007); Godfrey Thomson (1916)",
+        "points": [
+          "Factor analysis will always spit out a single 'general factor' whenever you feed it positively correlated tests, especially after test makers throw out items that do not correlate.",
+          "You can simulate a brain made of 10,000 completely separate, unrelated micro-skills and factor analysis still falsely reports one dominant 'g'.",
+          "Treating 'g' as one mental fuel is like averaging height, weight, and shoe size and claiming humans possess a magical 'body-bigness fluid'."
+        ],
+        "scholarQuery": "Cosma Shalizi g a statistical myth factor analysis intelligence"
+      },
+      "sideB": {
+        "title": "The Psychometricians: 'g is real and predicts real life'",
+        "lead": "Spearman (1904); Carroll (1993); van der Maas (2006); Kovacs & Conway (2016)",
+        "points": [
+          "Even if 'g' is not one tiny organ, it predicts school grades, job complexity, and lifespan better than any individual subtest, and even shows up in chimps, mice, and dogs.",
+          "Modern theories agree g is emergent: in Mutualism (van der Maas, 2006), skills like reading and memory boost each other as kids grow up.",
+          "In Process Overlap Theory (Kovacs & Conway, 2016), unrelated tests correlate because they all share the same working-memory and attention bottleneck."
+        ],
+        "scholarQuery": "Kovacs Conway 2016 Process Overlap Theory van der Maas 2006 mutualism"
+      },
+      "verdict": "Both sides won half the argument: modern science largely abandoned the idea of a single 'IQ organ' in the brain, yet the general score remains a real, practical summary of shared attention bottlenecks and developmental feedback loops.",
+      "relatedSections": [
+        "cognitive",
+        "meta",
+        "comparative"
+      ]
+    },
+    {
+      "id": "taleb-right-tail",
+      "shortTitle": "Taleb: Does high IQ matter?",
+      "question": "Nassim Taleb vs. IQ researchers: Does IQ stop mattering once you are above average?",
+      "where": "Medium, X/Twitter, Substack & Intelligence Journal",
+      "hook": "In 2019, Nassim Nicholas Taleb went viral calling IQ a 'pseudoscientific swindle' that only detects severe disability on the low end and fails to predict real-world success at the high end. Psychometricians fired back with 40-year datasets.",
+      "sideA": {
+        "title": "Taleb's Critique: 'Left-tail only, useless in real life'",
+        "lead": "Nassim Nicholas Taleb (2019)",
+        "points": [
+          "IQ tests were built to spot struggling kids; scoring 75 clearly predicts major difficulties, but scoring 140 versus 115 tells you almost nothing about real-world wealth or wisdom.",
+          "In 'fat-tailed' real-world careers like startups, investing, and art, luck, grit, and avoiding ruin dwarf test-taking speed.",
+          "Most IQ correlations look straight only because the low end pulls the whole regression line down."
+        ],
+        "scholarQuery": "Nassim Taleb IQ pseudoscientific swindle critique"
+      },
+      "sideB": {
+        "title": "The Empirical Reply: 'The right tail stays strikingly linear'",
+        "lead": "Kell, Lubinski & Benbow (2013); Brown, Wai & Chabris (2021)",
+        "points": [
+          "Tracking gifted kids for 40 years (SMPY), people in the top 0.01% (IQ ~160+) earned far more PhDs, patents, tenured professorships, and high incomes than people in the 'merely' top 1% (IQ ~135).",
+          "Formal nonlinearity tests across large datasets (Brown, Wai & Chabris, 2021) show predictive gains keep climbing smoothly into the right tail for academic, STEM, and creative output.",
+          "Where Taleb IS partly right: for total household net worth (Zagorsky, 2007) and everyday happiness, high IQ shows diminishing or near-zero extra return."
+        ],
+        "scholarQuery": "Brown Wai Chabris 2021 Taleb IQ nonlinearity Lubinski Benbow SMPY"
+      },
+      "verdict": "Taleb's claim that IQ stops working above average is empirically refuted for patents, doctorates, and technical eminence, where differences even inside the top 1% remain huge. However, he hit a real nerve on wealth accumulation and life wisdom, where high IQ offers no free pass.",
+      "relatedSections": [
+        "meta",
+        "income-wealth",
+        "occupational"
+      ]
+    },
+    {
+      "id": "30-point-range",
+      "shortTitle": "30-point communication myth",
+      "question": "Can two people more than 30 IQ points apart actually have a real conversation?",
+      "where": "Reddit (r/cognitiveTesting, r/Gifted), Quora & Mensa Essays",
+      "hook": "One of the internet's favorite lonely-genius tropes claims that a 30-point IQ gap creates an unbreakable communication wall where smarter people sound incomprehensible and average people sound painfully slow.",
+      "sideA": {
+        "title": "The Claim: 'The 30-Point Communication Range'",
+        "lead": "Grady Towers (1987, 'The Outsiders') citing Leta Hollingworth (1939)",
+        "points": [
+          "Two standard deviations (30 IQ points) supposedly separate people into completely different levels of vocabulary, abstraction, and mental speed.",
+          "Widely cited online to explain why very high-IQ adults feel socially alienated or struggle to make friends outside selective circles.",
+          "Claims genuine mutual understanding only works comfortably within plus-or-minus 30 points."
+        ],
+        "scholarQuery": "Leta Hollingworth 30 points leadership Grady Towers The Outsiders"
+      },
+      "sideB": {
+        "title": "The Reality Check: 'Misquoted playground research'",
+        "lead": "Hollingworth's actual 1930s notes; Simonton leadership studies",
+        "points": [
+          "Hollingworth never coined 'communication range' and never claimed adults cannot talk across 30 points. She only observed that a gifted child 30+ points ahead of classmates rarely got elected group leader.",
+          "Real families, lifelong friendships, and marriages routinely span 30+ point IQ gaps with warm humor and deep emotional connection.",
+          "Good communication is driven heavily by empathy, clarity, and shared interests; top scientists like Richard Feynman became famous precisely for explaining hard ideas simply to anyone."
+        ],
+        "scholarQuery": "Simonton intelligence leadership effectiveness curvilinear"
+      },
+      "verdict": "The hard '30-point communication barrier' is internet folklore built on a misread 1930s classroom note. Big cognitive gaps can occasionally affect leadership style or shared hobbies, but they do not prevent real friendship, love, or conversation.",
+      "relatedSections": [
+        "debunked",
+        "social",
+        "giftedness"
+      ]
+    },
+    {
+      "id": "humanity-getting-dumber",
+      "shortTitle": "Are humans getting dumber?",
+      "question": "Are modern humans actually losing IQ points since the Victorian era (or 1975)?",
+      "where": "X/Twitter, Substack, PNAS & Intelligence Journal",
+      "hook": "Throughout the 1900s, IQ scores climbed fast (the Flynn Effect). Then Scandinavian military scores started ticking downward after 1975, and one viral paper claimed Victorians were 14 IQ points smarter than us.",
+      "sideA": {
+        "title": "The Decline Camp: 'Genetic & biological IQ erosion'",
+        "lead": "Woodley, te Nijenhuis & Murphy (2013); Dutton & Lynn",
+        "points": [
+          "Compared 1889 Victorian reaction times collected by Francis Galton to modern studies, claiming slower modern reflexes imply a ~14-point drop in biological IQ.",
+          "Pointed to negative fertility correlations (more educated people having fewer kids) to argue natural selection is pushing average IQ downward.",
+          "Cited post-1975 declines in Norwegian, Danish, and Finnish military enlistment tests as proof the slide is underway."
+        ],
+        "scholarQuery": "Woodley te Nijenhuis Murphy 2013 Victorian reaction time IQ"
+      },
+      "sideB": {
+        "title": "The Environmental & Artifact Camp: 'Hardware lag + changing habits'",
+        "lead": "Bratsberg & Rogeberg (2018, PNAS); Dodonova & Dodonov (2013); Silverman (2013)",
+        "points": [
+          "Critics (including Silverman, who assembled the reaction-time dataset) proved the Victorian '14-point drop' was mostly hardware and method artifacts: Galton recorded fastest trials on mechanical timers while modern computer screens and keyboards add milliseconds of input lag.",
+          "Bratsberg & Rogeberg (2018, PNAS) checked Norwegian military scores inside the same families and found younger brothers scored lower than older brothers, proving the post-1975 dip is environmental (not genetics or immigration).",
+          "U.S. data on 394,378 adults (Dworak et al., 2023) shows mixed trends: verbal and matrix reasoning dipped slightly while 3D spatial reasoning actually rose."
+        ],
+        "scholarQuery": "Bratsberg Rogeberg 2018 PNAS Flynn effect reversal environmental"
+      },
+      "verdict": "The '14-point Victorian IQ crash' does not survive hardware-lag scrutiny. Meanwhile, the real post-1975 dip seen in several rich nations happens between biological brothers in the same home, pointing to environmental shifts like reading habits, schooling changes, and media diets rather than sudden genetic decline.",
+      "relatedSections": [
+        "fertility",
+        "debunked",
+        "environment"
+      ]
+    },
+    {
+      "id": "breastfeeding-clash",
+      "shortTitle": "Breastfeeding: Siblings vs RCT",
+      "question": "Does breastfeeding actually boost a baby's IQ, or is it just smarter moms?",
+      "where": "Medical Twitter, Parenting Substacks, BMJ & JAMA Psychiatry",
+      "hook": "Few topics spark more parent guilt or sharper epidemiological arguments. Observational studies show breastfed kids score ~4 IQ points higher, but two gold-standard causal designs give opposite answers.",
+      "sideA": {
+        "title": "The Sibling Control Camp: 'Almost entirely maternal IQ'",
+        "lead": "Der, Batty & Deary (2006, BMJ); Colen & Ramey (2014)",
+        "points": [
+          "In U.S. national data, smarter and wealthier mothers are far more likely to breastfeed in the first place.",
+          "Once Der, Batty, and Deary controlled for the mother's own IQ and compared siblings within the same family (one breastfed, one formula-fed), the 4-point IQ boost shrank to a statistically insignificant 0.52 points.",
+          "A 2024 UK Biobank study of 335,650 people also failed to replicate the famous FADS2 'breastfeeding smart gene' interaction."
+        ],
+        "scholarQuery": "Der Batty Deary 2006 BMJ breastfeeding intelligence maternal IQ"
+      },
+      "sideB": {
+        "title": "The Randomized Trial Camp: 'A real +5.9 point lift'",
+        "lead": "Kramer et al. (2008, PROBIT cluster RCT, N=17,046 in Belarus)",
+        "points": [
+          "Because randomly assigning hospitals in Belarus to promote exclusive breastfeeding removes mom self-selection, PROBIT is the largest experimental test ever run.",
+          "At age 6.5, kids from breastfeeding-promotion hospitals scored +5.9 points higher on full-scale IQ (+7.5 verbal IQ) and received higher teacher ratings.",
+          "Critics note the trial had wide confidence intervals and pediatricians were not fully blinded, yet the positive signal stayed stubbornly visible."
+        ],
+        "scholarQuery": "Kramer 2008 PROBIT breastfeeding cognitive development 5.9"
+      },
+      "verdict": "One of the most genuinely unresolved causal clashes in developmental science: most of the headline gap in rich countries comes from smarter mothers choosing to breastfeed, yet the largest randomized trial still suggests a real modest benefit (especially in verbal scores) from prolonged exclusive breastfeeding.",
+      "relatedSections": [
+        "nutrition",
+        "debunked"
+      ]
+    },
+    {
+      "id": "ten-thousand-hours",
+      "shortTitle": "10,000 hours vs. raw talent",
+      "question": "Do 10,000 hours of deliberate practice beat raw intelligence?",
+      "where": "Books (Outliers / Peak), Substack, Reddit & Psychological Science",
+      "hook": "Malcolm Gladwell popularized Anders Ericsson's research into the '10,000-hour rule': anyone can become world-class with enough focused practice, and raw IQ barely matters once you train hard.",
+      "sideA": {
+        "title": "The Practice Camp: 'Experts are made, not born'",
+        "lead": "K. Anders Ericsson (1993, 2016); Malcolm Gladwell (2008)",
+        "points": [
+          "In Ericsson's Berlin violin academy study, the best violinists had logged ~10,000 hours of solo practice by age 20 versus ~4,000 for music teachers.",
+          "Argued that general intelligence only helps beginners; at elite levels, domain-specific mental patterns built through structured coaching take over.",
+          "Criticized meta-analyses for lumping casual hobby play in with strict coach-guided 'deliberate practice'."
+        ],
+        "scholarQuery": "Ericsson Krampe Tesch-Romer 1993 deliberate practice"
+      },
+      "sideB": {
+        "title": "The Talent & IQ Camp: 'Practice explains far less than advertised'",
+        "lead": "Macnamara, Hambrick & Oswald (2014, Psych Science); Burgoyne et al. (2016)",
+        "points": [
+          "Pooling 88 studies, Macnamara, Hambrick, and Oswald found deliberate practice explained 26% of performance variance in games, 21% in music, 18% in sports, just 4% in school, and less than 1% in real-world professions.",
+          "Even in chess, players take anywhere from 700 to 11,000+ hours to reach Master rank, with fluid IQ and working memory strongly predicting who rises fastest (especially among youth).",
+          "Even among elite performers with decades of job experience, cognitive ability still predicts job performance without fading away (Hambrick et al., 2024)."
+        ],
+        "scholarQuery": "Macnamara Hambrick Oswald 2014 deliberate practice meta-analysis"
+      },
+      "verdict": "Deliberate practice is essential to reach the top, but it is nowhere near the whole story. Two people putting in the exact same 10,000 hours end up at wildly different skill levels, and starting cognitive ability remains a major multiplier.",
+      "relatedSections": [
+        "occupational",
+        "hobbies-music-games"
+      ]
+    },
+    {
+      "id": "job-validity-war",
+      "shortTitle": "Job performance: .51 vs .22",
+      "question": "How well do IQ tests actually predict job performance: r=.51 or r=.22?",
+      "where": "I-O Psychology Journals, HR Substacks & Hiring Debates",
+      "hook": "For 25 years, every textbook repeated Schmidt & Hunter's (1998) headline that IQ predicts job performance at r=.51, beating interviews and resumes by a mile. In 2022–2024, Paul Sackett's team blew that consensus wide open.",
+      "sideA": {
+        "title": "The Classic Supremacy View: 'r=.51: #1 predictor in hiring'",
+        "lead": "Schmidt & Hunter (1998, Psych Bulletin); Oh, Le & Roth (2023)",
+        "points": [
+          "Raw correlations among current employees look artificially small because companies already screened out the weakest applicants ('range restriction') and manager ratings are noisy.",
+          "Applying full statistical corrections across 85 years of data yielded an operational validity of r=.51 (even higher for complex managerial and technical jobs).",
+          "Critics of Sackett argue dropping range-restriction adjustments for incumbent studies artificially understates how valuable cognitive tests really are."
+        ],
+        "scholarQuery": "Schmidt Hunter 1998 validity utility selection methods personnel psychology"
+      },
+      "sideB": {
+        "title": "The Sackett Revision: 'r=.31 overall, .22 in modern jobs'",
+        "lead": "Sackett, Zhang, Berry & Lievens (2022, 2024, J Applied Psychology)",
+        "points": [
+          "Auditing decades of studies, Sackett's team found earlier meta-analyses over-corrected for range restriction even when true applicant-pool spread was unknown.",
+          "Fixing those assumptions dropped IQ's estimated job validity from .51 to .31: putting structured interviews (~.42) and job-knowledge tests (~.40) ahead of raw IQ tests.",
+          "Looking strictly at 21st-century studies (Sackett et al., 2024), modern job validity averaged just r=.16 raw (.22 corrected), though IQ still stays strongly predictive for complex roles."
+        ],
+        "scholarQuery": "Sackett Zhang Berry Lievens 2022 2024 general cognitive ability job performance"
+      },
+      "verdict": "IQ tests still meaningfully predict who learns a complex job fast, and Sjöberg & Sjöberg (2025) confirmed solid validity in modern Swedish hiring. Still, the era of claiming IQ alone hits r=.51 and crushes structured interviews is over.",
+      "relatedSections": [
+        "occupational"
+      ]
+    },
+    {
+      "id": "embryo-selection-iq",
+      "shortTitle": "Embryo screening for IQ",
+      "question": "Can parents meaningfully raise a child's IQ by genetically screening IVF embryos?",
+      "where": "Substack (Gwern, ACX, Cremieux), Cell & NEJM",
+      "hook": "Biotech startups now offer 'polygenic embryo screening' during IVF, sparking one of the fiercest science-and-ethics debates on Substack and in top medical journals: how many IQ points can you actually gain?",
+      "sideA": {
+        "title": "The Biotech & Quant-Genetics Optimists: 'Real, compounding gains'",
+        "lead": "Substack analyses (Gwern, Hsu, Cremieux); Okbay et al. (2022) 3M GWAS",
+        "points": [
+          "Modern genetic studies on 3 million people (Okbay et al., 2022) capture more predictive DNA signal than 2018-era scores, especially when combining IQ and educational attainment scores.",
+          "If IVF yields 10+ embryos (or future stem-cell egg technologies yield dozens), selecting the top-ranked embryo could push expected gains higher while also screening out disease risk.",
+          "Even a 3-to-5-point average shift across a family is comparable to major public-health interventions."
+        ],
+        "scholarQuery": "Okbay 2022 Nature Genetics polygenic prediction educational attainment 3 million"
+      },
+      "sideB": {
+        "title": "The Medical & Genetic Skeptics: '~2.5 pts, huge noise & side effects'",
+        "lead": "Karavani et al. (2019, Cell); Turley et al. (2021, NEJM); Howe et al. (2022)",
+        "points": [
+          "Choosing the top embryo out of 5 with current IQ scores adds only ~2.5 IQ points on average, and within-family sibling prediction is roughly half as strong as population GWAS suggests (Howe et al., 2022).",
+          "Real sibling tests show the prediction error is huge: the sibling with the highest DNA score often does NOT end up the smartest or tallest in real life.",
+          "Because DNA variants affect multiple traits at once (pleiotropy), selecting hard for high cognitive scores can accidentally raise genetic risk for autism or anorexia."
+        ],
+        "scholarQuery": "Karavani 2019 Cell Turley 2021 NEJM polygenic embryo selection IQ"
+      },
+      "verdict": "With current IVF batch sizes (around 5 embryos), expected IQ gains are small (~2.5 to 4 points) and wrapped in wide statistical uncertainty, plus real trade-offs with correlated psychiatric traits. Health-disease screening is currently on much firmer ground than IQ selection.",
+      "relatedSections": [
+        "genetics",
+        "neurodivergence"
+      ]
+    },
+    {
+      "id": "tortured-genius-myth",
+      "shortTitle": "Are geniuses more anxious?",
+      "question": "Are high-IQ people more anxious and depressed ('tortured genius'), or actually healthier?",
+      "where": "Reddit, Pop-Psychology Blogs, Mensa & European Psychiatry",
+      "hook": "In 2018, a viral study of Mensa members claimed high-IQ people suffer double the anxiety, triple the allergies, and far more mood disorders ('Hyper Brain / Hyper Body'). Then a study 65 times larger tested the same claim.",
+      "sideA": {
+        "title": "The 'Tortured Genius' Claim: 'Hyper Brain / Hyper Body'",
+        "lead": "Karpinski et al. (2018, Intelligence, N=3,715 Mensa volunteers)",
+        "points": [
+          "Surveyed American Mensa members (IQ >=130) and compared their self-reported diagnoses to general U.S. averages.",
+          "Reported dramatically higher rates of mood disorders, anxiety, ADHD, autism, asthma (+108%), and allergies (+213%).",
+          "Proposed that high-IQ brains are chronically hyper-excitable, triggering psychological and immune overreactions."
+        ],
+        "scholarQuery": "Karpinski 2018 High intelligence risk factor psychological physiological overexcitabilities"
+      },
+      "sideB": {
+        "title": "The Population Evidence: 'Lower anxiety & PTSD, one weird bipolar twist'",
+        "lead": "Williams et al. (2023, European Psychiatry, UK Biobank N=252,410); MacCabe (2010)",
+        "points": [
+          "Karpinski's Mensa sample was self-selected volunteers, not a random sample of smart people.",
+          "In 252,410 UK Biobank participants, people with IQ >=130 had 31% LOWER odds of general anxiety, 33% LOWER odds of PTSD, no excess depression or asthma, and only a tiny +13% allergy bump.",
+          "The one real surprise: Swedish registry data (MacCabe et al., 2010, N=713,876) found straight-A 16-year-olds did have elevated adult risk for bipolar disorder specifically (unlike schizophrenia, which drops sharply with IQ)."
+        ],
+        "scholarQuery": "Williams 2023 European Psychiatry High intelligence UK Biobank mental health"
+      },
+      "verdict": "The broad 'tortured genius' stereotype is mostly a sampling illusion: in representative populations, higher IQ protects against anxiety, PTSD, schizophrenia, and premature death. Bipolar disorder at the extreme top of school achievement is the main genuine exception.",
+      "relatedSections": [
+        "health",
+        "neurodivergence",
+        "debunked"
+      ]
+    },
+    {
+      "id": "ai-vs-human-iq",
+      "shortTitle": "Do AI models have an IQ?",
+      "question": "Do AI language models have a single 'IQ' like humans, or something completely different?",
+      "where": "AI Twitter, Substack, Organization Science & Nature Human Behaviour",
+      "hook": "Viral posts love giving ChatGPT or Claude an 'IQ of 130' after running them through Mensa puzzles. Cognitive scientists and randomized workplace trials say AI intelligence has a bizarre, jagged shape unlike any human mind.",
+      "sideA": {
+        "title": "The AI-IQ Optimists: 'Superhuman test scores & reasoning'",
+        "lead": "Webb, Holyoak & Lu (2023, Nature Human Behaviour); benchmark leaderboards",
+        "points": [
+          "Modern LLMs match or beat college students on Raven-style matrix analogies, bar exams, coding competitions, and standardized tests.",
+          "Some broad leaderboard factor analyses find a big general performance factor across AI models that rises steadily with model size and compute.",
+          "In real writing and coding tasks, AI gives huge productivity boosts, lifting lower-baseline workers fastest (Noy & Zhang, 2023, Science)."
+        ],
+        "scholarQuery": "Webb Holyoak Lu 2023 emergent analogical reasoning large language models"
+      },
+      "sideB": {
+        "title": "The Jagged-Frontier Reality: '3 split skills & sudden blind spots'",
+        "lead": "Burnell et al. (2023); Dell'Acqua et al. (2023, Organization Science); Chollet ARC-AGI",
+        "points": [
+          "Testing 29 LLMs on 27 tasks, Burnell et al. (2023) found AI does NOT have one unified human-like IQ; it splits into three separate skills (Reasoning, Comprehension, Core Language) that can even trade off when you tune a model.",
+          "In Dell'Acqua et al.'s (2023) consultant trial, AI boosted quality by +40% inside its comfort zone, yet caused a -19 percentage-point accuracy crash right outside it because users blindly trusted confident mistakes.",
+          "Unlike humans, an AI can solve PhD physics problems while failing simple novel spatial puzzles (ARC-AGI) that an 8-year-old solves in seconds."
+        ],
+        "scholarQuery": "Dell Acqua 2023 jagged technological frontier Burnell 2023 language model capabilities"
+      },
+      "verdict": "Slapping a single human IQ number on an LLM is misleading. AI has a 'jagged' profile: superhuman memory and verbal fluency paired with brittle out-of-distribution reasoning, making human skepticism and verification more valuable than ever.",
+      "relatedSections": [
+        "ai-cognition",
         "rationality"
       ]
     }

@@ -209,6 +209,7 @@
     };
     set("cnt-atlas", ALL_ROWS.length);
     set("cnt-spectrum", ALL_ROWS.filter((r) => typeof r.num === "number").length);
+    set("cnt-debates", (DATA.debates || []).length);
     set("cnt-dossiers", (DATA.dossiers || []).length);
     set("cnt-audit", (DATA.auditLog || []).length);
     set("cnt-refs", DATA.meta.totalReferences);
@@ -638,6 +639,73 @@
   }
 
   // ========================================================================
+  // VIEW 3B: MAJOR IQ DEBATES (SUBSTACK, REDDIT, TWITTER & GOOGLE SCHOLAR)
+  // ========================================================================
+  function renderDebatesView() {
+    const q = state.query.trim().toLowerCase();
+    const rawQ = state.query.trim();
+    const debates = (DATA.debates || []).filter((d) => {
+      if (!q) return true;
+      return JSON.stringify(d).toLowerCase().includes(q);
+    });
+
+    elMatchCount.textContent = `${debates.length} major IQ debates`;
+
+    const itemsHtml = debates
+      .map((d) => {
+        const relatedHtml = (d.relatedSections || [])
+          .map((secId) => {
+            const sec = SECTION_MAP.get(secId);
+            if (!sec) return "";
+            return `<button type="button" class="inline-jump-btn" data-jump-sec="${sec.id}">${escapeHtml(cleanDisplay(sec.title))}</button>`;
+          })
+          .filter(Boolean)
+          .join(" · ");
+
+        return `
+          <article class="debate-item" id="debate-${d.id}">
+            <div class="debate-header">
+              <h3>${highlight(d.question, rawQ)}</h3>
+              <div class="debate-where">Debated across: ${highlight(d.where, rawQ)}</div>
+              <p class="debate-hook">${highlight(d.hook, rawQ)}</p>
+            </div>
+            <div class="debate-sides">
+              <div class="debate-side side-a">
+                <h4>${highlight(d.sideA.title, rawQ)}</h4>
+                <div class="debate-lead">${highlight(d.sideA.lead, rawQ)}</div>
+                <ul class="debate-points">
+                  ${d.sideA.points.map((pt) => `<li>${highlight(pt, rawQ)}</li>`).join("")}
+                </ul>
+                <a class="inline-jump-btn" href="${scholarUrl(d.sideA.scholarQuery)}" target="_blank" rel="noopener">Read papers for this side on Scholar</a>
+              </div>
+              <div class="debate-side side-b">
+                <h4>${highlight(d.sideB.title, rawQ)}</h4>
+                <div class="debate-lead">${highlight(d.sideB.lead, rawQ)}</div>
+                <ul class="debate-points">
+                  ${d.sideB.points.map((pt) => `<li>${highlight(pt, rawQ)}</li>`).join("")}
+                </ul>
+                <a class="inline-jump-btn" href="${scholarUrl(d.sideB.scholarQuery)}" target="_blank" rel="noopener">Read papers for this side on Scholar</a>
+              </div>
+            </div>
+            <div class="debate-verdict">
+              <strong>Where the evidence lands:</strong> ${highlight(d.verdict, rawQ)}
+            </div>
+            ${relatedHtml ? `<div class="dossier-links"><span>Related atlas sections:</span> ${relatedHtml}</div>` : ""}
+          </article>`;
+      })
+      .join("");
+
+    elContent.innerHTML = `
+      <div class="view-header">
+        <div>
+          <h2>Major IQ debates</h2>
+          <p class="view-sub">The fiercest, strangest, and most-argued intelligence debates from Substack, Reddit, X, and academic journals, explained in plain English with both sides' primary evidence.</p>
+        </div>
+      </div>
+      <div class="debate-list">${itemsHtml || '<div class="empty-state"><h3>No debates match your search</h3></div>'}</div>`;
+  }
+
+  // ========================================================================
   // VIEW 4: FACT-CHECK & AUDIT LOG
   // ========================================================================
   function renderAuditView() {
@@ -764,6 +832,7 @@
 
     if (state.view === "atlas") renderAtlasView();
     else if (state.view === "spectrum") renderSpectrumView();
+    else if (state.view === "debates") renderDebatesView();
     else if (state.view === "dossiers") renderDossiersView();
     else if (state.view === "audit") renderAuditView();
     else if (state.view === "refs") renderRefsView();

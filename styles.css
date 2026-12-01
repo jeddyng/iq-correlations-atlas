@@ -1334,6 +1334,101 @@ mark.hl {
 }
 
 /* ==========================================================================
+   VIEW 3B: MAJOR IQ DEBATES (TWO-SIDED EDITORIAL SPLIT)
+   ========================================================================== */
+.debate-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+.debate-item {
+  border-top: 2px solid var(--ink);
+  padding-top: 1.25rem;
+}
+
+.debate-header h3 {
+  font-family: var(--font-serif);
+  font-size: var(--text-heading);
+  font-weight: 600;
+  color: var(--ink);
+  line-height: 1.25;
+}
+
+.debate-where {
+  margin-top: 0.25rem;
+  font-size: var(--text-sm);
+  color: var(--ink-muted);
+}
+
+.debate-hook {
+  margin-top: 0.6rem;
+  font-size: var(--text-body);
+  color: var(--ink-secondary);
+  max-width: 65ch;
+}
+
+.debate-sides {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem 2.5rem;
+  margin-top: 1.15rem;
+  padding: 1.1rem 0;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.debate-side h4 {
+  font-size: var(--text-body);
+  font-weight: 600;
+  color: var(--ink);
+  margin-bottom: 0.2rem;
+}
+
+.debate-side.side-a h4 {
+  color: var(--neg);
+}
+
+.debate-side.side-b h4 {
+  color: var(--pos);
+}
+
+.debate-lead {
+  font-size: var(--text-sm);
+  color: var(--ink-muted);
+  margin-bottom: 0.65rem;
+}
+
+.debate-points {
+  padding-left: 1.15rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  margin-bottom: 0.7rem;
+}
+
+.debate-points li {
+  font-size: var(--text-body);
+  color: var(--ink-secondary);
+  line-height: 1.55;
+}
+
+.debate-verdict {
+  margin-top: 1rem;
+  padding: 0.85rem 1.15rem;
+  background: var(--surface-subtle);
+  border-left: 3px solid var(--accent);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  font-size: var(--text-body);
+  color: var(--ink);
+  max-width: 68ch;
+}
+
+.debate-verdict strong {
+  color: var(--ink);
+}
+
+/* ==========================================================================
    VIEW 4: FACT-CHECK & AUDIT LOG
    ========================================================================== */
 .audit-list {
@@ -1718,6 +1813,7 @@ mark.hl {
   .anecdote-grid,
   .refs-grid,
   .audit-row,
+  .debate-sides,
   .guide-body,
   .footer-grid {
     grid-template-columns: minmax(0, 1fr);
