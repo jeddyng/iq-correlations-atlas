@@ -1,99 +1,71 @@
 # IQ Correlations Atlas
 
-**A comprehensive, interactive reference document cataloging 780+ empirical correlations, associations, and causal relationships with intelligence (IQ / g-factor).**
+**An audited, interactive scientific monograph cataloging 370+ verified empirical correlations, causal natural experiments, behavioral genetics, AI-era cognitive findings, and debunked myths surrounding intelligence (IQ / *g*-factor).**
 
 [**→ View the Live Atlas**](https://jeddyng.github.io/iq-correlations-atlas/)
-
 
 ---
 
 ## ⚠️ Important Disclaimers
 
-**This project was built with AI assistance (Claude, Anthropic) and may contain hallucinated citations, inaccurate effect sizes, or misrepresented findings.** I built this as a personal research tool — not as a peer-reviewed academic resource. If you spot an error, please reach out.
+**Always verify primary papers before formal academic citation.** While v5 underwent a comprehensive scientific fact-check to remove hallucinated citations, failed replications, discredited datasets, and broken tooltips from v4, this remains a personal open-access synthesis — not a peer-reviewed journal article. If you spot an error or new replication, please reach out.
 
-**Correlation ≠ causation** unless explicitly noted. Effect sizes are approximate. Many findings are contested, have small samples, or have failed replication. The atlas includes contested and fringe findings alongside robust ones — tags and tooltips distinguish evidence quality.
+**Correlation ≠ causation** unless explicitly tagged `CAUSAL` (RCTs, natural experiments, within-family sibling designs, or Mendelian randomization). Effect sizes are rounded approximations across meta-analyses and cohort studies.
 
-**This document does not endorse any political, racial, or eugenic interpretation of intelligence research.** It is a catalog of what researchers have found, not a prescription for what those findings mean.
+**This document does not endorse any political, racial, or eugenic interpretation of intelligence research.** It catalogs peer-reviewed empirical evidence — including where widely shared claims have failed replication.
 
 ---
 
-## What Is This?
+## What's New in v5 (2026 Audit & Redesign)
 
-I'm personally fascinated by data, psychometrics, and the question of what intelligence actually predicts in real life. I love seeing whether correlations, associations, and causal claims hold up when you look at the evidence — and whether they match lived experience.
+### 1. Comprehensive Fact-Check & Removal of False / Outdated Claims
+- **Refuted Mensa "Hyper Brain / Hyper Body" mental-illness claims**: Replaced Karpinski et al. (2018) self-selected Mensa survey claims (`+213% allergies`, `+108% asthma`, `2× anxiety`) with **Williams et al. (2023, *European Psychiatry*, UK Biobank N=252,410)** showing high IQ (≥130) has **−31% odds of general anxiety** (`OR=0.69`), **−33% odds of PTSD** (`OR=0.67`), no excess of asthma/depression/bipolar/schizophrenia, and only a modest `+13%` allergy odds (`OR=1.13`).
+- **Fixed hallucinated citation**: Corrected *"Meta-analysis: On average, undergraduate students' intelligence is merely average"* from the misattributed `Wai & Kanaya (2024)` to the real authors **Uttl, Violo & Gibson (2024, *ScienceOpen Research*)**.
+- **Retired discredited "National IQ" datasets**: Replaced uncritical ecological correlations built on Lynn & Vanhanen (2002) (methodologically discredited by **Wicherts et al., 2010** and **Sear, 2022**) with validated international **Harmonized Learning Outcomes across 164 countries (Angrist et al., 2021, *Nature*)**.
+- **Updated failed replications**: Flagged **FADS2 × breastfeeding** (failed in 2024 UK Biobank N=335,650), **baseline pupil size ↔ Gf** (failed 2024–2025 replications), **Kanazawa attractiveness ↔ IQ** (refuted in blinded twin study **Mitchem et al., 2015**), **music lessons & brain training far-transfer** (null in **Sala & Gobet, 2019, 2020** & **Mosing et al., 2016**), **bilingual executive advantage** (null after bias correction in **Lehtonen et al., 2018**), and **Introversion / Perfectionism** myths (**Stanek & Ones, 2023, *PNAS***; **ClearerThinking, 2024**).
+- **Fixed 422 broken/mismatched tooltips & 11 corrupted HTML labels**: Rebuilt the entire dataset cleanly in structured JSON (`data.js`) with 100% bespoke, accurately cited annotations.
 
-This atlas started as a personal reference and grew into something much larger. It covers:
+### 2. Major New Research Added (2022–2026)
+- **§02 Neuroscience, Connectomics & Brain Microstructure**: Lean dendritic wiring (**Genç et al., 2018, *Nature Communications***), P-FIT, Brain-Age, and large-N BWAS standards (**Marek et al., 2022, *Nature***).
+- **§06 Behavioral Genetics, GWAS & Within-Family Designs**: **Savage et al. (2018)**, **Okbay et al. (2022, N=3M)**, **Howe et al. (2022, *Nature Genetics*, N=178K siblings)** within-family attenuation, **Hill & Deary (2025, *Genomic Psychiatry*)** childhood IQ ↔ longevity `rg=.35`, and **Abdellaoui et al. (2025, *PNAS*)** GWAS of lifelong sexlessness.
+- **§41 AI, LLMs & Human Cognitive Augmentation**: **Dell'Acqua et al. (2023, *Organization Science*)** jagged technological frontier (`+40%` quality inside / `−19 pp` accuracy outside), **Noy & Zhang (2023, *Science*)** & **Brynjolfsson et al. (2025)** skill compression, **Lee et al. (2025, Microsoft/CMU)** & **Gerlich (2025)** cognitive offloading, **Doshi & Hauser (2024, *Science Advances*)** collective creativity narrowing, and **Bastani et al. (2024, Wharton)** AI tutoring crutch effect.
+- **2024–2026 Updates Across Existing Domains**: **Dawson (2025, *JPSP*)** lifespan forecasting calibration, **Gignac & Zajenkowski (2025, *Intelligence*)** midlife peak (ages 55–60), **Oberleiter et al. (2024, 2025)** weakening positive manifold, **Dworak et al. (2023, N=394K)** U.S. reverse Flynn patterns, **Sackett et al. (2022, 2024)** / **Sjöberg & Sjöberg (2025)** modern job-performance validity, and **Breit et al. (2024, *Psych Bull*)** 79-year cognitive stability.
 
-- **57 substantive sections** spanning cognitive style, personality, physical correlates, lifestyle, health, social behavior, politics, music, crime, financial behavior, romance, military, consumer behavior, management, food/drink, social dynamics, emotional intelligence, games, sports, university majors, childhood development, aging, creativity, humor, morality, fertility, occupational sorting, and more
-- **780+ unique row entries** — each a documented correlation with intelligence
-- **777 hover tooltips** — hover over any dotted-underline entry to see the source study, sample size, mechanism, and implications
-- **Dark theme, responsive design** — built for reading and exploration
-- **Pure HTML/CSS** — no JavaScript dependencies, no build tools, opens in any browser
+### 3. Editorial Scientific Monograph UI Redesign
+- **4 Interactive Views**: *Atlas Monograph*, *Effect-Size Spectrum* (diverging `−1.0` to `+1.0` interactive forest plot across 324 quantified correlations), *Fact-Check & Audit Log*, and *Verified Bibliography*.
+- **Instant Full-Text Search (`/`) & Multi-Facet Filtering**: Filter live by direction (`+`, `−`, `~`), evidence tier (`Causal`, `Strong`, `Contested`, `Debunked`), and v5 status (`New`, `Fixed`).
+- **Diverging Center-Zero Bars & Zero-Clip Evidence Inspector**: Viewport-clamped hover popovers on desktop + click-to-pin Inspector Drawer with one-click citation copying (mobile-friendly).
+- **Obsidian Monograph (Dark) + Archival Vellum (Light)** theme toggle persisted in `localStorage`.
+- **Zero external build tools or JS frameworks**: Pure modular HTML/CSS/JS (`index.html`, `styles.css`, `data.js`, `app.js`) ready for GitHub Pages.
 
-## Data Sources
+---
 
-The atlas synthesizes findings from:
+## Architecture
 
-- **Academic journals**: PubMed, PMC, PsycINFO, PNAS, JPSP, Intelligence, Psychological Bulletin
-- **Meta-analyses**: Stanek & Ones (2023, 60,690 relations), Onraet (2015, N>84K), Burgoyne (2016), Poropat (2009)
-- **Longitudinal studies**: Dunedin Study (N=1,037, birth→age 52), Harvard Grant Study (85+ years), SMPY, Terman, NLSY
-- **Military datasets**: ASVAB/AFQT, Scandinavian conscript data (Norway, Sweden, Finland, Denmark)
-- **Large-scale surveys**: ClearerThinking.org (N=3,691, 40 claims tested), UK Biobank, GRE/SAT data
-- **Cross-cultural sources**: German-language research (BIS model, DIW/SOEP), Japanese cognitive science, Brazilian university data
-- **Public intellectuals**: Rob Henderson, Steve Stewart-Williams, Satoshi Kanazawa (Savanna-IQ hypothesis)
-- **Informal/crowd-sourced**: Reddit, Twitter/X, Substack discussions
+| File | Role |
+|------|------|
+| `index.html` | Semantic HTML5 monograph shell, masthead, filter controls, and inspector mount points |
+| `styles.css` | Editorial monograph design system (Obsidian dark + Archival Vellum light themes, diverging bars, responsive layout) |
+| `data.js` | Structured, validated dataset of 10 domains, 45 sections, 370+ empirical rows, audit log, and 49 anchor references |
+| `app.js` | Zero-dependency interactive engine (search, multi-facet filtering, forest plot, scrollspy, popover/drawer) |
 
-## How to Read It
-
-| Element | Meaning |
-|---------|---------|
-| 🟢 Green bar (+) | Higher IQ associated with **more** of this trait |
-| 🔴 Red bar (−) | Higher IQ associated with **less** of this trait |
-| 🟡 Gold bar (~) | Mixed, nonlinear, or context-dependent |
-| 🔵 Blue bar | Causal evidence (not just correlation) |
-| 🟣 Purple bar | Qualitative / anecdotal |
-| `STRONG` tag | Robust, well-replicated finding |
-| `CONTESTED` tag | Debated or mixed evidence |
-| `WEAK` tag | Anecdotal or small-sample |
-| `CAUSAL` tag | Causal evidence (RCT, natural experiment, within-family design) |
-| Dotted underline | **Hover for tooltip** with source citation and explanation |
-
-## Highlighted Findings
-
-Some of the most interesting entries:
-
-- **IQ ↔ actively open-minded thinking: r=.43** — the strongest non-task personality correlate (ClearerThinking, N=3,691)
-- **Walking speed at 45 predicted by IQ at age 3** — 12 IQ point gap between slowest and fastest walkers (Dunedin Study)
-- **Spousal IQ correlation: r≈.40-.45** — you marry someone roughly as smart as your sibling
-- **Harvard Grant Study (85 years): warm relationships > IQ for health at 80** — defense mechanisms mattered more than intelligence
-- **Swearing fluency correlates with vocabulary size** — profanity is a verbal skill (Jay & Jay, 2015)
-- **IQ ↔ perfectionism: r≈.00** — myth busted by ClearerThinking
-- **Compassion correlates positively with IQ; politeness correlates negatively** — being kind ≠ being polite (Stanek & Ones, PNAS)
-
-## Technical Details
-
-- **Single HTML file** — ~350KB, no external dependencies
-- **Pure CSS tooltips** — no JavaScript required
-- **CSS custom properties** for theming (dark mode)
-- **Fonts**: DM Sans + DM Mono (loaded from Google Fonts)
-- **Responsive**: works on desktop, tablet, and mobile
-
-For GitHub Pages, enable Pages in your repo settings pointing to the root directory. The HTML file should be named `index.html`.
+---
 
 ## Version History
 
-| Version | Lines | Sections | Tooltips | Key Additions |
-|---------|-------|----------|----------|---------------|
-| v3 | 1,725 | 21 | 0 | Original atlas |
-| v4 | 3,403 | 57 | 777 | +36 sections, tooltip system, university majors, military, consumer, management, policy views, food/drink, social dynamics, emotional intelligence, romance, economics, games expansion, Dunedin Study, Harvard Grant Study, public intellectuals, crowd-sourced findings, Japanese cognitive science, PsyPost 2024-2025, Kaufman 45-dimension personality analysis |
+| Version | Sections | Findings | Key Changes |
+|---------|----------|----------|-------------|
+| v3 | 21 | ~300 | Original static atlas |
+| v4 | 57 | ~769 (with duplicates) | Expanded topics & CSS hover tooltips |
+| **v5** | **45 curated (10 domains)** | **370 audited + 16 essays** | Full scientific fact-check & myth-buster audit, 422 broken tooltips rebuilt, hallucinated/discredited entries removed, +4 major new research domains (Neuroscience, Within-Family GWAS, AI & Cognition, Debunked Myths), interactive Forest Plot & Editorial UI overhaul |
 
 ## Contact
 
 I'm Jedidiah — an SMU student interested in data, psychometrics, and systems thinking.
 
-If you want the HTML file, have corrections, or want to discuss any of the findings:
-
+If you spot an error, have a new replication, or want to discuss any finding:
 Please email me at jedidiahng2002@gmail.com
 
 ## License
 
-This is a personal research compilation. The underlying research belongs to its respective authors and publishers. This document is shared for educational purposes. If you are a researcher whose work is cited here and want a correction or removal, please contact me.
+This is a personal research compilation. The underlying research belongs to its respective authors and publishers. Shared for educational purposes under the MIT License.
