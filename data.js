@@ -1,14 +1,18 @@
-// IQ Correlations Atlas v5 — Verified & Audited Empirical Dataset
+// IQ Correlations Atlas v6 - Verified & Audited Empirical Dataset
 window.ATLAS_DATA = {
   "meta": {
-    "edition": "Fifth Edition · Audited & Expanded (2026)",
+    "edition": "Sixth Edition · Audited & Expanded (2026)",
     "totalDomains": 10,
-    "totalSections": 45,
-    "totalFindings": 370,
-    "totalDebunked": 15,
-    "totalNew": 36,
+    "totalSections": 47,
+    "totalFindings": 411,
+    "totalQuantified": 363,
+    "totalDebunked": 16,
+    "totalNew": 77,
+    "totalNewV6": 41,
     "totalCorrected": 33,
-    "totalReferences": 49
+    "totalReferences": 98,
+    "totalDossiers": 6,
+    "totalAuditItems": 17
   },
   "domains": [
     {
@@ -252,7 +256,7 @@ window.ATLAS_DATA = {
               "tier": "strong",
               "cite": "Stanovich, West & Toplak (2013)",
               "tip": "Higher IQ generates more elaborate arguments in support of prior beliefs without improving even-handedness; raw myside bias is virtually orthogonal to IQ.",
-              "num": 0.0
+              "num": 0
             },
             {
               "label": "Resistance to social conformity pressure",
@@ -434,6 +438,56 @@ window.ATLAS_DATA = {
               "status": "new"
             }
           ]
+        },
+        {
+          "title": "Cellular Microstructure, Connectome & Sensory Inhibition",
+          "accent": "teal",
+          "rows": [
+            {
+              "label": "Living human pyramidal neuron size & action-potential speed",
+              "dir": "pos",
+              "r": "r≈.50 (dendritic)",
+              "bar": 50,
+              "tier": "moderate",
+              "cite": "Goriounova et al. (2018, eLife, N=46 neurosurgical patients)",
+              "tip": "Direct electrophysiological and morphological measurements of living temporal-cortex pyramidal neurons resected during neurosurgery show higher-IQ patients have larger, more complex dendritic trees and sustain faster action-potential kinetics during repeated high-frequency firing.",
+              "num": 0.5,
+              "status": "v6"
+            },
+            {
+              "label": "Resting-state functional connectome prediction of latent g",
+              "dir": "pos",
+              "r": "r=.46 (g) vs .26 (PMAT)",
+              "bar": 46,
+              "tier": "strong",
+              "cite": "Dubois, Galdi, Paul & Adolphs (2018, Phil Trans R Soc B, HCP N=884)",
+              "tip": "Whole-brain resting-state connectivity across distributed cortical networks explains ~21% of variance in a multi-task psychometric g-factor (r=.457), nearly double the accuracy on a short 24-item matrices test (r=.26), demonstrating how measurement reliability constrains neuroimaging prediction.",
+              "num": 0.46,
+              "status": "v6"
+            },
+            {
+              "label": "Visual motion surround suppression (cortical GABA inhibition)",
+              "dir": "pos",
+              "r": "r≈.43 (partial rep)",
+              "bar": 43,
+              "tier": "contested",
+              "cite": "Melnick et al. (2013, Current Biology); PLOS ONE (2018) replication",
+              "tip": "Ability to suppress large, high-contrast background motion correlates positively with IQ, linked to GABA-mediated cortical inhibition (Cook et al., 2016). Independent replication confirmed motion suppression at a smaller r=.43 (vs original .71) while static contrast suppression failed to replicate (r=-.09).",
+              "num": 0.43,
+              "status": "v6"
+            },
+            {
+              "label": "NREM fast sleep spindle amplitude (12-15 Hz oscillations)",
+              "dir": "pos",
+              "r": "r=.18 (slow .11)",
+              "bar": 18,
+              "tier": "moderate",
+              "cite": "Ujma (2018, Sleep Spindles & Cortical Up States, k=22, N=953)",
+              "tip": "Meta-analysis of 22 studies deflated early small-sample claims (r>.60) to a modest, reliable link between general cognitive ability and fast sleep spindle amplitude (r=.183) and slow spindle amplitude (r=.113), with no consistent global link for spindle density or frequency.",
+              "num": 0.18,
+              "status": "v6"
+            }
+          ]
         }
       ]
     },
@@ -467,7 +521,7 @@ window.ATLAS_DATA = {
               "tier": "strong",
               "cite": "Stanovich, West & Toplak (2013, Current Directions)",
               "tip": "Tendency to evaluate evidence and generate arguments favoring one's pre-existing beliefs shows virtually zero correlation with IQ. High IQ builds better arguments for one's side, not fairer evaluations.",
-              "num": 0.0
+              "num": 0
             },
             {
               "label": "Bias blind spot (seeing others' bias, not own)",
@@ -585,6 +639,39 @@ window.ATLAS_DATA = {
               "cite": "Bruine de Bruin et al. (2007); Dawson (2025)",
               "tip": "Better alignment between stated confidence and actual accuracy, plus more proportional valuation across orders of magnitude rather than flat emotional scope insensitivity.",
               "num": 0.3
+            },
+            {
+              "label": "Geopolitical superforecasting accuracy (Good Judgment Project)",
+              "dir": "pos",
+              "r": "r≈.30-.40",
+              "bar": 36,
+              "tier": "strong",
+              "cite": "Mellers, Tetlock et al. (2015, Perspectives on Psychological Science)",
+              "tip": "Fluid reasoning (Raven matrices, Shipley-2) and political knowledge strongly predict geopolitical forecasting accuracy, yet raw IQ is necessary rather than sufficient: probabilistic training, actively open-minded thinking, Fermi decomposition, and frequent belief updates multiply accuracy.",
+              "num": 0.35,
+              "status": "v6"
+            },
+            {
+              "label": "Fake news truth discernment (even for partisan headlines)",
+              "dir": "pos",
+              "r": "r≈.25-.35",
+              "bar": 30,
+              "tier": "strong",
+              "cite": "Pennycook & Rand (2019, Cognition; 2021, Trends in Cognitive Sciences)",
+              "tip": "Higher analytic thinking (CRT) predicts sharper discernment between real and fabricated news headlines even when the falsehood aligns with a reader's own political party, supporting a 'lazy thinking' rather than purely partisan motivated-reasoning account of misinformation.",
+              "num": 0.3,
+              "status": "v6"
+            },
+            {
+              "label": "Updating social impressions after fake news is explicitly retracted",
+              "dir": "pos",
+              "r": "higher IQ rebounds to baseline",
+              "bar": 38,
+              "tier": "moderate",
+              "cite": "De keersmaecker & Roets (2017, Intelligence, N=390)",
+              "tip": "After participants learned negative claims about a person were fabricated, higher-IQ participants successfully revised their judgments back to control-group baselines, whereas lower-IQ participants retained biased negative impressions even controlling for need for closure and authoritarianism.",
+              "num": 0.28,
+              "status": "v6"
             }
           ]
         }
@@ -715,7 +802,7 @@ window.ATLAS_DATA = {
               "tier": "moderate",
               "cite": "Ruch & Hehl (1998)",
               "tip": "Simple incongruity-absent physical slapstick shows essentially zero correlation with psychometric intelligence.",
-              "num": 0.0
+              "num": 0
             }
           ]
         }
@@ -1169,7 +1256,7 @@ window.ATLAS_DATA = {
               "tier": "strong",
               "cite": "Stern (2012); Brayne et al. (2010)",
               "tip": "Crucial null: high IQ does NOT prevent Alzheimer's plaques or tangles from accumulating—it buffers clinical symptoms until pathology overwhelms compensation.",
-              "num": 0.0
+              "num": 0
             },
             {
               "label": "Steeper post-diagnosis decline cliff (paradox)",
@@ -1200,6 +1287,56 @@ window.ATLAS_DATA = {
               "cite": "Baltes & Staudinger (2000)",
               "tip": "Fluid and crystallized intelligence correlate ~.30 with life-pragmatic wisdom: cognitive capacity is helpful, but life experience and openness are equally essential.",
               "num": 0.3
+            }
+          ]
+        },
+        {
+          "title": "Cognitive Reserve, Technology & Dementia Pathways",
+          "accent": "teal",
+          "rows": [
+            {
+              "label": "Everyday digital technology use in adults 50+ & cognitive decline",
+              "dir": "pos",
+              "r": "OR=0.42 decline risk",
+              "bar": 42,
+              "tier": "strong",
+              "cite": "Benge & Scullin (2025, Nature Human Behaviour, N=411,430)",
+              "tip": "Meta-analysis across 411,430 older adults (mean baseline age 68.7) directly tested 'digital dementia' against 'technological reserve'. Routine smartphone, computer, and internet use predicted substantially lower cognitive impairment risk and slower decline, contradicting digital-dementia panic.",
+              "num": 0.32,
+              "status": "v6"
+            },
+            {
+              "label": "Intelligence vs. education causal protection against Alzheimer's (MR)",
+              "dir": "neg",
+              "r": "OR=0.65 per +1 SD IQ",
+              "bar": 35,
+              "tier": "causal",
+              "cite": "Anderson et al. (2020, Int J Epidemiol, IGAP N=54,162, Multivariable MR)",
+              "tip": "In univariable Mendelian randomization, both education (OR=0.63/SD) and intelligence (OR=0.65/SD) lower Alzheimer's odds. In multivariable MR adjusting for both jointly, the direct protective path of schooling attenuates while intelligence retains the primary causal protective signal.",
+              "num": -0.24,
+              "status": "v6"
+            },
+            {
+              "label": "Lifetime cognitive rank stability from age 11 to age 77 & age 90",
+              "dir": "pos",
+              "r": "r=.73 (77) / .67 (90)",
+              "bar": 70,
+              "tier": "strong",
+              "cite": "Deary et al. (2000, Intelligence; 2013, Psychological Science, LBC1921)",
+              "tip": "Follow-ups of the 1932 Scottish Mental Survey show childhood Moray House Test scores at age 11 correlate r=.63 uncorrected (.73 range-corrected) at age 77 and r=.54 uncorrected (.67 range-corrected) at age 90, accounting for roughly half the variance in late-life ability.",
+              "num": 0.7,
+              "status": "v6"
+            },
+            {
+              "label": "Childhood IQ accounts for 68% of late-life cortical thickness <-> IQ link",
+              "dir": "pos",
+              "r": "68% explained by age-11 IQ",
+              "bar": 68,
+              "tier": "strong",
+              "cite": "Karama, Deary et al. (2014, Molecular Psychiatry, LBC1936 N=588)",
+              "tip": "In 73-year-olds from the Lothian Birth Cohort 1936, over two-thirds (68%) of the association between cortical thickness and old-age cognitive ability was already explained by age-11 childhood IQ, demonstrating lifelong brain-cognition continuity rather than purely late-life sparing.",
+              "num": 0.44,
+              "status": "v6"
             }
           ]
         }
@@ -1369,6 +1506,56 @@ window.ATLAS_DATA = {
               "status": "new"
             }
           ]
+        },
+        {
+          "title": "Interventions, Physical Climate & Early-Life Policy",
+          "accent": "teal",
+          "rows": [
+            {
+              "label": "Early childhood IQ intervention fadeout after program exit",
+              "dir": "mix",
+              "r": "converges toward 0 (39 RCTs)",
+              "bar": 28,
+              "tier": "causal",
+              "cite": "Protzko (2015, Intelligence, 39 RCTs, N=7,584)",
+              "tip": "Meta-analysis of 39 randomized early interventions proves IQ gains systematically fade after programs end because treated children lose their score advantage rather than controls catching up, supporting a reactive-environment model even when non-cognitive adult outcomes (graduation, earnings) persist.",
+              "num": 0.05,
+              "status": "v6"
+            },
+            {
+              "label": "Cumulative school-year heat exposure without air conditioning",
+              "dir": "neg",
+              "r": "-1% learning per +1°F",
+              "bar": 32,
+              "tier": "causal",
+              "cite": "Park, Goodman, Hurwitz & Smith (2020, AEJ: Economic Policy, N=10M PSAT)",
+              "tip": "Panel analysis of 10 million U.S. students taking repeated PSAT exams shows hot school days causally impair cumulative skill learning, while school air conditioning almost completely offsets the thermal cognitive penalty.",
+              "num": -0.18,
+              "status": "v6"
+            },
+            {
+              "label": "Long-term ambient air pollution (PM10, SO2, NO2) exposure",
+              "dir": "neg",
+              "r": "causal verbal & math drop",
+              "bar": 30,
+              "tier": "causal",
+              "cite": "Zhang, Chen & Zhang (2018, PNAS, China CFPS longitudinal panel)",
+              "tip": "Quasi-experimental longitudinal tracking shows cumulative air pollution degrades both verbal and math test performance, with steepening damage in older adults and stronger verbal losses among men and less-educated groups.",
+              "num": -0.16,
+              "status": "v6"
+            },
+            {
+              "label": "Adopted-away full brother raised in higher-SES home (Swedish registry)",
+              "dir": "pos",
+              "r": "+4.41 IQ pts (full sibs)",
+              "bar": 44,
+              "tier": "causal",
+              "cite": "Kendler et al. (2015, PNAS, 436 full-sib & 2,341 half-sib pairs)",
+              "tip": "Swedish national cosibling adoption control study comparing biological brothers at military enlistment (ages 18-20): adopted brothers raised in higher-education homes scored +4.41 IQ points above home-reared full brothers (+3.18 pts in half-siblings), gaining +1.71 to +1.94 points per unit of adoptive parental education.",
+              "num": 0.29,
+              "status": "v6"
+            }
+          ]
         }
       ]
     },
@@ -1478,7 +1665,7 @@ window.ATLAS_DATA = {
               "tier": "debunked",
               "cite": "Caspi et al. (2007, PNAS) vs. UK Biobank (2024, N=335,650)",
               "tip": "Classic candidate gene-environment claim failed to replicate in Steer (2010), Hartwig (2019), and a 2024 UK Biobank study of 335,650 people—likely a population-stratification artifact.",
-              "num": 0.0,
+              "num": 0,
               "status": "debunked"
             },
             {
@@ -1612,7 +1799,7 @@ window.ATLAS_DATA = {
               "tier": "strong",
               "cite": "Erceg et al. (2024, ClearerThinking, N=3,691); Stricker et al.",
               "tip": "Contrary to the 'perfectionist genius' trope, overall perfectionism shows virtually zero correlation with IQ (adaptive high standards show at most tiny positive links; maladaptive self-criticism tracks neuroticism, not IQ).",
-              "num": 0.0,
+              "num": 0,
               "status": "corrected"
             },
             {
@@ -1623,6 +1810,23 @@ window.ATLAS_DATA = {
               "tier": "weak",
               "cite": "Charlton (2006, Medical Hypotheses)",
               "tip": "Hypothesis that high-IQ adults retain juvenile plasticity, playfulness, and openness to novel domains longer into adulthood."
+            }
+          ]
+        },
+        {
+          "title": "Compensatory Dynamics Between Traits & Intelligence",
+          "accent": "gold",
+          "rows": [
+            {
+              "label": "Intelligence Compensation Hypothesis (fluid IQ <-> orderliness)",
+              "dir": "neg",
+              "r": "r≈-.10 to -.15 (fluid/order)",
+              "bar": 15,
+              "tier": "contested",
+              "cite": "Moutafi, Furnham & Paltiel (2004, PAID); Rob Henderson synthesis",
+              "tip": "Proposes that lower fluid processing speed nudges individuals to cultivate stricter organization, thoroughness, and methodical habits to compensate, whereas high-IQ individuals can more often coast without rigid structure. Modern large-N meta-analyses show the global Big Five C link is near zero, with small negative effects concentrated in specific orderliness facets and selected samples.",
+              "num": -0.12,
+              "status": "v6"
             }
           ]
         }
@@ -1697,7 +1901,7 @@ window.ATLAS_DATA = {
               "tier": "strong",
               "cite": "Anglim et al. (2022); Stanek & Ones (2023)",
               "tip": "Moral integrity, sincerity, and greed avoidance are orthogonal to psychometric IQ—intelligence does not automatically confer virtue.",
-              "num": 0.0
+              "num": 0
             }
           ]
         },
@@ -1818,7 +2022,7 @@ window.ATLAS_DATA = {
               "tier": "strong",
               "cite": "2025 cognitive neuroscience review; Gauvrit & Ramus",
               "tip": "Feeling others' emotional distress automatically does NOT rise with IQ—high-IQ individuals can model what you think without being flooded by what you feel.",
-              "num": 0.0,
+              "num": 0,
               "status": "new"
             }
           ]
@@ -2282,7 +2486,7 @@ window.ATLAS_DATA = {
               "tier": "debunked",
               "cite": "Williams et al. (2023, European Psychiatry)",
               "tip": "Refutes Karpinski et al. (2018) Mensa claims of +108% asthma and +84% autoimmune disease; unselected high-IQ cohorts show no elevated asthma rate.",
-              "num": 0.0,
+              "num": 0,
               "status": "debunked"
             }
           ]
@@ -2349,6 +2553,23 @@ window.ATLAS_DATA = {
               "tier": "contested",
               "cite": "MacCabe et al. (2010, Br J Psychiatry); Williams et al. (2023)",
               "tip": "Swedish conscript data showed elevated bipolar risk at both lowest and highest verbal/academic grades, while UK Biobank (Williams 2023) found no overall excess of bipolar disorder in IQ≥130."
+            }
+          ]
+        },
+        {
+          "title": "Infectious Neurocognition & Clinical Trajectories",
+          "accent": "red",
+          "rows": [
+            {
+              "label": "Post-COVID-19 cognitive deficit (mild, Long COVID & ICU)",
+              "dir": "neg",
+              "r": "-3 / -6 / -9 IQ pts eq.",
+              "bar": 36,
+              "tier": "strong",
+              "cite": "Hampshire, Elliott et al. (2024, NEJM, REACT cohort N=112,964)",
+              "tip": "Large English community study across eight memory, reasoning, and executive tasks found small persistent deficits after resolved mild COVID-19 (~3 IQ pt equivalent), larger drops with unresolved symptoms >=12 weeks (~6 pts), and ~9 IQ pt deficits following ICU hospitalization.",
+              "num": -0.22,
+              "status": "v6"
             }
           ]
         }
@@ -2779,6 +3000,34 @@ window.ATLAS_DATA = {
               "num": -0.32
             }
           ]
+        },
+        {
+          "title": "Stratification, Multi-Trait Heritability & Social Mobility",
+          "accent": "gold",
+          "rows": [
+            {
+              "label": "Cognitive ability vs. parental SES in U.S. social stratification",
+              "dir": "pos",
+              "r": "32-35% educ. var; > parental SES",
+              "bar": 58,
+              "tier": "strong",
+              "cite": "Marks (2022, Intelligence, NLSY79 & NLSY97)",
+              "tip": "Across both 1979 and 1997 U.S. national cohorts, cognitive ability predicts grades, years of education (+1.4 to +1.6 years per SD controlling for parental SES), occupation, and earnings substantially more strongly than parental income or education, with stability across two decades.",
+              "num": 0.58,
+              "status": "v6"
+            },
+            {
+              "label": "Multi-trait heritability of age-16 exam achievement (beyond IQ)",
+              "dir": "pos",
+              "r": "h²=62% GCSE (75% w/ 9 traits)",
+              "bar": 56,
+              "tier": "strong",
+              "cite": "Krapohl, Plomin et al. (2014, PNAS, TEDS N=13,306 twins)",
+              "tip": "UK national GCSE exam achievement is 62% heritable, yet intelligence is not the sole genetic driver: non-cognitive traits (personality, self-efficacy, behavioral regulation, well-being, health) collectively contribute roughly as much heritable variance as IQ, explaining 75% of exam heritability together.",
+              "num": 0.54,
+              "status": "v6"
+            }
+          ]
         }
       ]
     },
@@ -2975,7 +3224,7 @@ window.ATLAS_DATA = {
               "tier": "strong",
               "cite": "Pässler et al. (2015)",
               "tip": "Near-zero overall correlation with g; tracks Extraversion, dominance, and risk appetite.",
-              "num": 0.0
+              "num": 0
             },
             {
               "label": "Conventional (clerical, data entry, rigid structure)",
@@ -3126,6 +3375,23 @@ window.ATLAS_DATA = {
               "tier": "strong",
               "cite": "Hauser (2002, WLS); ClearerThinking (2024)",
               "tip": "Crucial reality check: the top 25% of workers in manual/service jobs outscore the bottom 25% of physicians and professors—job title is a noisy proxy for individual IQ."
+            }
+          ]
+        },
+        {
+          "title": "Elite Selection & Executive Representation",
+          "accent": "gold",
+          "rows": [
+            {
+              "label": "Top 1% cognitive ability representation among U.S. elites",
+              "dir": "pos",
+              "r": "strong over-representation",
+              "bar": 54,
+              "tier": "strong",
+              "cite": "Wai (2013, Intelligence; 2014 global elite follow-up)",
+              "tip": "Analyzing educational admissions credentials as standardized ability proxies across Fortune 500 CEOs, billionaires, federal judges, U.S. senators, and House members reveals massive over-representation from the top 1% of the cognitive ability distribution across institutional leadership.",
+              "num": 0.48,
+              "status": "v6"
             }
           ]
         }
@@ -3322,6 +3588,34 @@ window.ATLAS_DATA = {
               "tier": "contested",
               "cite": "Hartog et al. (2010); Levine & Rubinstein (2017, QJE)",
               "tip": "Incorporated business founders score well above average in both cognitive ability and youthful rule-breaking/risk-taking—while extreme-tail IQ (140+) disproportionately sorts into academia and specialist roles rather than founding companies."
+            }
+          ]
+        },
+        {
+          "title": "Risk Preferences, Executive Selection & Markets",
+          "accent": "gold",
+          "rows": [
+            {
+              "label": "Risk aversion in experimental lotteries (gains vs. losses)",
+              "dir": "neg",
+              "r": "r≈-.10 gains / ~0 losses",
+              "bar": 15,
+              "tier": "strong",
+              "cite": "Lilleholt (2019, Judgment and Decision Making, meta-analysis)",
+              "tip": "Comprehensive meta-analysis resolves decades of mixed studies: higher cognitive ability shows only a weak negative link with risk aversion in pure gain domains and no reliable association in loss or mixed domains, with decision noise explaining much of the lower-IQ variance.",
+              "num": -0.1,
+              "status": "v6"
+            },
+            {
+              "label": "Large-firm CEO cognitive ability (Swedish military cohort)",
+              "dir": "pos",
+              "r": "top 17% median CEO",
+              "bar": 44,
+              "tier": "strong",
+              "cite": "Adams, Keloharju & Knüpfer (2018, Journal of Financial Economics, N>1M)",
+              "tip": "Linking mandatory age-18 military tests for over one million Swedish men to corporate registries shows large-firm CEOs average top 17% cognitive ability and top 5% combined cognitive plus non-cognitive traits, scaling with firm size yet explaining less than a quarter of executive pay premiums.",
+              "num": 0.34,
+              "status": "v6"
             }
           ]
         }
@@ -3749,6 +4043,23 @@ window.ATLAS_DATA = {
               "num": 0.02
             }
           ]
+        },
+        {
+          "title": "Strategic Depth & Iterative Game Theory",
+          "accent": "teal",
+          "rows": [
+            {
+              "label": "Strategic depth (level-k reasoning) in p-beauty contest games",
+              "dir": "pos",
+              "r": "r≈.28-.38 closer to Nash",
+              "bar": 34,
+              "tier": "strong",
+              "cite": "Gill & Prowse (2016, Journal of Political Economy)",
+              "tip": "In dominance-solvable p-beauty contests where players guess two-thirds of the group mean, higher-IQ participants start closer to the Nash equilibrium, reason through deeper iterative steps, and converge much faster across repeated rounds.",
+              "num": 0.33,
+              "status": "v6"
+            }
+          ]
         }
       ]
     },
@@ -4040,6 +4351,23 @@ window.ATLAS_DATA = {
               "status": "new"
             }
           ]
+        },
+        {
+          "title": "Structure of Secular Gains (Flynn & Jensen Effects)",
+          "accent": "gold",
+          "rows": [
+            {
+              "label": "Flynn effect gains vs. subtest g-loading (Anti-Jensen Effect)",
+              "dir": "neg",
+              "r": "rho=-.38 (hollow gains debate)",
+              "bar": 38,
+              "tier": "contested",
+              "cite": "te Nijenhuis & van der Flier (2013, Intelligence, meta-analysis)",
+              "tip": "Method-of-correlated-vectors meta-analysis found generational Flynn score gains correlate negatively (rho=-.38) with subtest g-loadings, suggesting larger gains occurred on narrower acquired or coached skills rather than pure general intelligence, though method critics debate vector artifacts.",
+              "num": -0.38,
+              "status": "v6"
+            }
+          ]
         }
       ]
     },
@@ -4161,6 +4489,23 @@ window.ATLAS_DATA = {
               "tip": "While high-IQ individuals show less traditional racial/ethnic prejudice, studies find they still show comparable ideological prejudice toward conservative or 'unenlightened' outgroups."
             }
           ]
+        },
+        {
+          "title": "Cognitive Flexibility, Dogmatism & Political Neuroscience",
+          "accent": "teal",
+          "rows": [
+            {
+              "label": "Cognitive inflexibility & slower evidence accumulation -> dogmatism",
+              "dir": "neg",
+              "r": "4-15x stronger than demographics",
+              "bar": 44,
+              "tier": "strong",
+              "cite": "Zmigrod, Eisenberg, Bissett, Robbins & Poldrack (2021, Phil Trans R Soc B)",
+              "tip": "Data-driven battery of 37 cognitive tasks and 22 personality scales shows low-level perceptual evidence accumulation, working memory, and task-switching flexibility predict ideological dogmatism and extreme pro-group attitudes 4 to 15 times better than demographic variables alone.",
+              "num": -0.32,
+              "status": "v6"
+            }
+          ]
         }
       ]
     },
@@ -4203,7 +4548,7 @@ window.ATLAS_DATA = {
               "tier": "strong",
               "cite": "O'Boyle et al. (2013, Intelligence meta-analysis, N>18,000)",
               "tip": "Despite the 'Hannibal Lecter evil genius' Hollywood trope, meta-analyses find virtually ZERO correlation between psychopathy or Machiavellianism and IQ (slightly negative for impulsive antisocial facets).",
-              "num": 0.0
+              "num": 0
             },
             {
               "label": "Charitable giving (controlling for income)",
@@ -4272,6 +4617,45 @@ window.ATLAS_DATA = {
               "cite": "Charrow & Charrow (1979); Lieberman & Sales (1997)",
               "tip": "Dense legalese creates large comprehension disparities across juror cognitive levels, directly impacting trial fairness.",
               "num": 0.4
+            }
+          ]
+        },
+        {
+          "title": "External Mortality, Safety & Within-Family Crime Controls",
+          "accent": "red",
+          "rows": [
+            {
+              "label": "Unintentional injury deaths (poisoning, fire, falls, drowning, traffic)",
+              "dir": "neg",
+              "r": "HR=2.2x to 5.8x (lowest vs top)",
+              "bar": 48,
+              "tier": "strong",
+              "cite": "Batty, Deary et al. (2009, Am J Epidemiol, N=1M Swedish men)",
+              "tip": "Across one million Swedish military conscripts followed longitudinally, the lowest IQ category faced sharply higher fatal accident risks than the highest category: poisoning (HR=5.82), fire (4.39), falls (3.17), drowning (3.16), and road traffic injuries (2.17), largely persisting after SES adjustment.",
+              "num": -0.34,
+              "status": "v6"
+            },
+            {
+              "label": "Homicide victimization risk across early-adult IQ",
+              "dir": "neg",
+              "r": "HR=0.49 per +1 SD (0.57 adj.)",
+              "bar": 44,
+              "tier": "strong",
+              "cite": "Batty, Deary et al. (2009, British Journal of Psychiatry, N~1M men)",
+              "tip": "Tracking nearly one million Swedish men over two decades showed a steep stepwise protective gradient: each +1 SD advantage in age-18 IQ cut subsequent death by homicide roughly in half (HR=0.49 age-adjusted; HR=0.57 after socioeconomic and baseline health controls).",
+              "num": -0.31,
+              "status": "v6"
+            },
+            {
+              "label": "Violent criminal conviction link attenuated within biological brothers",
+              "dir": "neg",
+              "r": "attenuated within full brothers",
+              "bar": 34,
+              "tier": "causal",
+              "cite": "Frisell, Pawitan & Långström (2012, PLOS ONE, N=700,514 Swedish men)",
+              "tip": "Comparing full brothers and half-brothers across 700,514 Swedish men reveals that shared familial confounding (shared genetics and household environment) explains a substantial share of the population-level inverse association between IQ and violent criminal convictions.",
+              "num": -0.18,
+              "status": "v6"
             }
           ]
         }
@@ -4585,6 +4969,23 @@ window.ATLAS_DATA = {
               "status": "new"
             }
           ]
+        },
+        {
+          "title": "Psychometric Structure of AI Models",
+          "accent": "teal",
+          "rows": [
+            {
+              "label": "Latent factor structure of LLM capabilities (29 models, 27 tasks)",
+              "dir": "mix",
+              "r": "3 distinct AI factors",
+              "bar": 40,
+              "tier": "moderate",
+              "cite": "Burnell et al. (2023, arXiv / psychometric evaluation of LLMs)",
+              "tip": "Factor analysis across 29 language models and 27 cognitive benchmarks reveals three separable latent dimensions (Reasoning, Comprehension, Core Language Modeling) that scale differently with parameter count and can trade off under instruction tuning.",
+              "num": 0,
+              "status": "v6"
+            }
+          ]
         }
       ]
     },
@@ -4825,6 +5226,33 @@ window.ATLAS_DATA = {
               "tip": "IQ shapes learning speed, but conscientiousness, stable social norms, warm relationships, and institutional scaffolding powerfully determine real-world flourishing."
             }
           ]
+        },
+        {
+          "title": "Structural Theories of g & Ability Differentiation",
+          "accent": "gold",
+          "rows": [
+            {
+              "label": "Spearman's Law of Diminishing Returns (SLODR differentiation)",
+              "dir": "neg",
+              "r": "lower g-load at high IQ",
+              "bar": 36,
+              "tier": "strong",
+              "cite": "Blum & Holling (2017, Intelligence, 106 articles, 408 studies)",
+              "tip": "Century-spanning meta-analysis confirms that test intercorrelations and g-loadings systematically decline at higher ability levels: high-IQ individuals exhibit greater cognitive specialization across distinct domains, making a single composite score less complete at the upper tail.",
+              "num": -0.25,
+              "status": "v6"
+            },
+            {
+              "label": "Process Overlap Theory (g as executive bottleneck overlap)",
+              "dir": "mix",
+              "r": "emergent formative g",
+              "bar": 42,
+              "tier": "moderate",
+              "cite": "Kovacs & Conway (2016, Psychological Inquiry)",
+              "tip": "Explains the positive manifold without positing a single physical brain module: diverse mental tasks correlate because they jointly tap overlapping domain-general executive attention processes (updating, interference control) alongside domain-specific skills.",
+              "status": "v6"
+            }
+          ]
         }
       ]
     },
@@ -4851,7 +5279,7 @@ window.ATLAS_DATA = {
               "tier": "debunked",
               "cite": "Sala & Gobet (2019); Melby-Lervåg et al. (2016, Dev Psych)",
               "tip": "Second-order meta-analyses prove commercial brain games and n-back working-memory drills improve ONLY the trained task—zero reliable far-transfer to general intelligence.",
-              "num": 0.0,
+              "num": 0,
               "status": "debunked"
             },
             {
@@ -4862,7 +5290,7 @@ window.ATLAS_DATA = {
               "tier": "debunked",
               "cite": "Pietschnig, Voracek & Formann (2010, Intelligence — 'Shmozart Effect')",
               "tip": "Meta-analysis of 40 studies (N>3,000) proved listening to Mozart produces no specific IQ boost; tiny transient spatial bumps vanish when matched for arousal/enjoyment (even Blur or Stephen King stories matched Mozart!).",
-              "num": 0.0,
+              "num": 0,
               "status": "debunked"
             },
             {
@@ -4873,7 +5301,7 @@ window.ATLAS_DATA = {
               "tier": "debunked",
               "cite": "Sala & Gobet (2020, Memory & Cognition); Mosing et al. (2016, 10.5K twins)",
               "tip": "When randomized trials include active controls (e.g., art/drama), music training yields zero causal IQ gain; observational musician advantages reflect genetic & family confounding.",
-              "num": 0.0,
+              "num": 0,
               "status": "debunked"
             },
             {
@@ -4884,7 +5312,7 @@ window.ATLAS_DATA = {
               "tier": "debunked",
               "cite": "Lehtonen et al. (2018, Psych Bull, 152 studies); Lowe et al. (2021, Psych Sci)",
               "tip": "Correcting for publication bias collapses the famous 'bilingual executive advantage' to near zero across both children and adults—bilingualism is wonderful for communication, not a secret g-booster.",
-              "num": 0.0,
+              "num": 0,
               "status": "debunked"
             },
             {
@@ -4895,7 +5323,7 @@ window.ATLAS_DATA = {
               "tier": "debunked",
               "cite": "Nielsen et al. (2013, PLOS ONE, N=1,011 brain scans)",
               "tip": "While specific functions (like speech production) lateralize, zero evidence exists that individuals are globally 'left-brained analytical' or 'right-brained creative' thinkers.",
-              "num": 0.0,
+              "num": 0,
               "status": "debunked"
             }
           ]
@@ -4912,7 +5340,7 @@ window.ATLAS_DATA = {
               "tier": "debunked",
               "cite": "Williams et al. (2023, European Psychiatry, N=252,410) vs. Karpinski (2018)",
               "tip": "Unselected IQ≥130 UK Biobank adults had 31% LOWER anxiety, 33% LOWER PTSD, NO excess asthma/depression/bipolar, and only +13% allergy odds—Karpinski's Mensa survey suffered severe self-selection bias.",
-              "num": 0.0,
+              "num": 0,
               "status": "debunked"
             },
             {
@@ -4923,7 +5351,7 @@ window.ATLAS_DATA = {
               "tier": "debunked",
               "cite": "Mitchem et al. (2015, Evol Hum Behav) vs. Kanazawa (2011)",
               "tip": "Large genetically informative twin study using blinded independent photo judges found ZERO phenotypic, genetic, or environmental correlation; Kanazawa's NCDS ratings were contaminated by teachers/interviewers knowing subjects' intelligence.",
-              "num": 0.0,
+              "num": 0,
               "status": "debunked"
             },
             {
@@ -4934,7 +5362,7 @@ window.ATLAS_DATA = {
               "tier": "debunked",
               "cite": "UK Biobank (2024, N=335,650); Hartwig et al. (2019) vs. Caspi (2007)",
               "tip": "Failed to replicate in 335,650 UK Biobank adults and multiple consortium meta-analyses; classic candidate gene-by-environment false positive.",
-              "num": 0.0,
+              "num": 0,
               "status": "debunked"
             },
             {
@@ -4945,7 +5373,7 @@ window.ATLAS_DATA = {
               "tier": "debunked",
               "cite": "Unsworth et al. (2024, PMC11086595); PMC12325416 (2025)",
               "tip": "Large preregistered replications in both children and adults find no reliable correlation between resting baseline pupil diameter and fluid intelligence.",
-              "num": 0.0,
+              "num": 0,
               "status": "debunked"
             },
             {
@@ -4956,7 +5384,7 @@ window.ATLAS_DATA = {
               "tier": "debunked",
               "cite": "Stanek & Ones (2023, PNAS); ClearerThinking (2024, N=3,691)",
               "tip": "Introversion does NOT correlate positively with IQ (Extraversion's Activity facet is positive; Sociability is ~0), and perfectionism correlates r≈.00 with IQ.",
-              "num": 0.0,
+              "num": 0,
               "status": "debunked"
             },
             {
@@ -4967,8 +5395,159 @@ window.ATLAS_DATA = {
               "tier": "debunked",
               "cite": "Wicherts et al. (2010, Intelligence); Sear (2022)",
               "tip": "Systematically biased and unrepresentative country samples make Lynn's national IQ dataset scientifically invalid; use validated Harmonized Learning Outcomes (Angrist et al., 2021, Nature) instead.",
-              "num": 0.0,
+              "num": 0,
               "status": "debunked"
+            },
+            {
+              "label": "'Digital Dementia' in older adults from smartphones & computers",
+              "dir": "mix",
+              "r": "REFUTED (OR=0.42)",
+              "bar": 45,
+              "tier": "debunked",
+              "cite": "Benge & Scullin (2025, Nature Human Behaviour, N=411,430)",
+              "tip": "Contrary to widespread warnings that digital devices rot aging brains, meta-analysis of 411,430 adults aged 50+ shows everyday technology use predicts significantly lower rates of cognitive impairment and slower cognitive decline over time.",
+              "num": 0,
+              "status": "v6"
+            },
+            {
+              "label": "Sleep spindles strongly predict IQ (early claims r>.65)",
+              "dir": "mix",
+              "r": "INFLATED (true r=.18)",
+              "bar": 22,
+              "tier": "contested",
+              "cite": "Ujma (2018, Sleep Spindles & Cortical Up States, k=22, N=953)",
+              "tip": "Early small-N polysomnography papers reported r=.60 to .75 between sleep spindles and IQ. Pooling 22 studies shrinks the true association to r=.18 for fast spindle amplitude and r=.11 for slow amplitude, with density near zero.",
+              "num": 0.18,
+              "status": "v6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "comparative",
+      "num": "46",
+      "domain": "frontiers",
+      "title": "Comparative Intelligence, Evolution & Cross-National Genetics",
+      "qualifier": "Does general intelligence exist beyond humans, and how do national social institutions reshape the heritability of IQ? Comparative ethology and cross-national behavior genetics provide two of the deepest structural tests of g.",
+      "cards": [
+        {
+          "title": "Cross-Species General Intelligence (Animal g)",
+          "accent": "teal",
+          "rows": [
+            {
+              "label": "Psychometric g-factor in non-human primates, rodents & dogs",
+              "dir": "pos",
+              "r": "replicated positive manifold",
+              "bar": 44,
+              "tier": "strong",
+              "cite": "Burkart, Schubiger & van Schaik (2017, Behavioral and Brain Sciences)",
+              "tip": "Across cognitive test batteries in primates, mice, birds, and domestic dogs, performance correlates positively across distinct problem types, confirming that domain-general flexibility (g) predates human language and formal schooling.",
+              "num": 0.35,
+              "status": "v6"
+            },
+            {
+              "label": "Cultural Intelligence Hypothesis (social tolerance drives g)",
+              "dir": "pos",
+              "r": "comparative phylogenetic link",
+              "bar": 40,
+              "tier": "moderate",
+              "cite": "Burkart, Schubiger & van Schaik (2017, BBS)",
+              "tip": "Species with protracted childhoods, high social tolerance, and dense social learning develop broader general intelligence across ontogeny, converting flexible general problem solving into specialized ecological skills.",
+              "status": "v6"
+            }
+          ]
+        },
+        {
+          "title": "Macro-Institutions & Gene-Environment Moderation",
+          "accent": "gold",
+          "rows": [
+            {
+              "label": "Scarr-Rowe Gene x SES interaction in the United States",
+              "dir": "pos",
+              "r": "strong in U.S. samples",
+              "bar": 42,
+              "tier": "strong",
+              "cite": "Tucker-Drob & Bates (2016, Psychological Science, meta-analysis)",
+              "tip": "In U.S. twin datasets, IQ heritability rises with family socioeconomic status because severe resource deprivation in lower-SES neighborhoods suppresses genetic expression.",
+              "num": 0.28,
+              "status": "v6"
+            },
+            {
+              "label": "Scarr-Rowe Gene x SES interaction in Western Europe & Australia",
+              "dir": "mix",
+              "r": "r≈.00 (institutional floor)",
+              "bar": 10,
+              "tier": "strong",
+              "cite": "Tucker-Drob & Bates (2016, Psychological Science, meta-analysis)",
+              "tip": "Striking cross-national divergence: in countries with universal healthcare and standardized public schooling, Gene x SES suppression disappears completely, proving heritability interactions depend directly on public policy.",
+              "num": 0,
+              "status": "v6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "neurodivergence",
+      "num": "47",
+      "domain": "health",
+      "title": "Neurodivergence, Psychiatric Genetics & Sensory Pleiotropy",
+      "qualifier": "Large-scale genome-wide association studies (GWAS) and national registries reveal surprising genetic paradoxes linking cognitive ability to autism, bipolar disorder, schizophrenia, cardiovascular health, and nearsightedness.",
+      "cards": [
+        {
+          "title": "Psychiatric & Neurodevelopmental Paradoxes",
+          "accent": "red",
+          "rows": [
+            {
+              "label": "Autism polygenic score <-> educational attainment & cognition",
+              "dir": "pos",
+              "r": "rg=.20 (general population)",
+              "bar": 36,
+              "tier": "strong",
+              "cite": "Grove, Børglum, Daly et al. (2019, Nature Genetics, N=46,350)",
+              "tip": "The 'autism IQ paradox': while rare de novo mutations can cause intellectual disability, common polygenic variants for Autism Spectrum Disorder correlate positively with educational attainment (rg=.199) and general cognition in the broader population.",
+              "num": 0.2,
+              "status": "v6"
+            },
+            {
+              "label": "Exceptional age-16 school achievement -> adult bipolar risk",
+              "dir": "pos",
+              "r": "HR≈3.8 (top vs. average)",
+              "bar": 42,
+              "tier": "strong",
+              "cite": "MacCabe et al. (2010, British Journal of Psychiatry, N=713,876)",
+              "tip": "Swedish national registry tracking 713,876 students found an unusual bimodal curve: males with exceptional scholastic achievement at age 16 had nearly fourfold higher odds of later bipolar hospitalization, contrasting sharply with schizophrenia's linear negative IQ slope.",
+              "num": 0.24,
+              "status": "v6"
+            }
+          ]
+        },
+        {
+          "title": "Systemic Health & Sensory Pleiotropy (GWAS + MR)",
+          "accent": "teal",
+          "rows": [
+            {
+              "label": "General cognitive function GWAS (148 loci, 709 genes)",
+              "dir": "pos",
+              "r": "4.3% variance; systemic rg",
+              "bar": 46,
+              "tier": "strong",
+              "cite": "Davies et al. (2018, Nature Communications, N=300,486)",
+              "tip": "Pooled UK Biobank, COGENT, and CHARGE analysis (ages 16-102) uncovered 148 genome-wide loci showing broad genetic overlap between higher cognition, lower hypertension, longer lifespan, and neurodevelopmental pathways.",
+              "num": 0.21,
+              "status": "v6"
+            },
+            {
+              "label": "Years of schooling causally increase myopia (nearsightedness)",
+              "dir": "pos",
+              "r": "-0.27 diopters per yr (MR)",
+              "bar": 38,
+              "tier": "causal",
+              "cite": "Mountjoy et al. (2018, BMJ, bidirectional Mendelian randomization)",
+              "tip": "Resolving a century-old puzzle of why smarter people wear glasses more often: bidirectional Mendelian randomization proves extended schooling and indoor near-work causally drive myopia, with little reverse causal effect from myopia to education.",
+              "num": 0.27,
+              "status": "v6"
             }
           ]
         }
@@ -4976,6 +5555,34 @@ window.ATLAS_DATA = {
     }
   ],
   "auditLog": [
+    {
+      "category": "Cognitive Reserve & Dementia",
+      "v4Claim": "Observational claim that years of schooling independently prevent Alzheimer's disease regardless of baseline cognitive ability",
+      "verdict": "UNTANGLED VIA MR",
+      "v5Correction": "Anderson et al. (2020, Int J Epidemiol, IGAP N=54,162) used multivariable Mendelian randomization to separate both pathways: while education raises IQ, the direct causal protection against Alzheimer's (OR=0.65 per SD) runs primarily through intelligence itself.",
+      "sectionId": "aging"
+    },
+    {
+      "category": "Sensory Psychophysics",
+      "v4Claim": "Melnick et al. (2013, Current Biology) headline claim that visual surround suppression predicts IQ at r=.71 across perceptual paradigms",
+      "verdict": "PARTIALLY REPLICATED",
+      "v5Correction": "Independent replication (PLOS ONE, 2018) reproduced the dynamic visual motion surround-suppression correlation at a more modest r=.43, while static spatial contrast surround suppression failed completely (r=-.09).",
+      "sectionId": "neuroscience"
+    },
+    {
+      "category": "Sleep Neuroscience",
+      "v4Claim": "Small-sample polysomnography studies reporting massive correlations (r=.60 to .75) between NREM sleep spindles and fluid IQ",
+      "verdict": "DEFLATED IN v6",
+      "v5Correction": "Ujma (2018, k=22 studies, N=953) demonstrated severe small-sample inflation: true meta-analytic correlations are modest for fast spindle amplitude (r=.18) and slow spindle amplitude (r=.11), with spindle density near zero.",
+      "sectionId": "neuroscience"
+    },
+    {
+      "category": "Aging & Technology",
+      "v4Claim": "Popular 'Digital Dementia' narrative warning that smartphones, computers, and internet use erode aging brains and accelerate cognitive decline",
+      "verdict": "REFUTED IN v6",
+      "v5Correction": "Benge & Scullin (2025, Nature Human Behaviour, N=411,430 adults aged 50+) found everyday digital technology use is linked to substantially lower risk of cognitive impairment (OR=0.42) and slower cognitive decline, supporting technological reserve rather than digital dementia.",
+      "sectionId": "aging"
+    },
     {
       "category": "Medical / Mental Health",
       "v4Claim": "High IQ → +213% allergies, +108% asthma, +84% autoimmune, 2× anxiety (Karpinski 2018 Mensa survey)",
@@ -5078,7 +5685,16 @@ window.ATLAS_DATA = {
         "Marek, S., et al. (2022). Reproducible brain-wide association studies require thousands of individuals. Nature, 603, 654–660.",
         "Elliott, M. L., et al. (2021). Brain-age in midlife is associated with accelerated biological aging and cognitive decline. Molecular Psychiatry, 26, 3829–3838.",
         "Stanovich, K. E., West, R. F., & Toplak, M. E. (2013, 2016). Myside bias, rational thinking, and intelligence / The Rationality Quotient. MIT Press.",
-        "Dawson, C. (2025). IQ, genes, and miscalibrated expectations. Journal of Personality and Social Psychology."
+        "Dawson, C. (2025). IQ, genes, and miscalibrated expectations. Journal of Personality and Social Psychology.",
+        "Goriounova, N. A., et al. (2018). Large and fast human pyramidal neurons associate with intelligence. eLife, 7, e41714.",
+        "Dubois, J., Galdi, P., Paul, L. K., & Adolphs, R. (2018). A distributed brain network predicts general intelligence from resting-state human neuroimaging data (HCP N=884). Philosophical Transactions of the Royal Society B, 373, 20170284.",
+        "Melnick, M. D., Harrison, B. R., Park, S., Bennetto, L., & Tadin, D. (2013). A strong interactive link between sensory discriminations and intelligence. Current Biology, 23(11), 1013-1017.",
+        "Ujma, P. P. (2018). Sleep spindles and general cognitive ability: A meta-analysis (k=22, N=953). Sleep Spindles & Cortical Up States, 2(1), 1-17.",
+        "Kovacs, K., & Conway, A. R. A. (2016). Process overlap theory: A unified account of the general factor of intelligence. Psychological Inquiry, 27(3), 151-177.",
+        "van der Maas, H. L. J., et al. (2006). A dynamical model of general intelligence: The positive manifold of intelligence by mutualism. Psychological Review, 113(4), 842-861.",
+        "Blum, D., & Holling, H. (2017). Spearman's law of diminishing returns: A meta-analysis (106 articles, 408 studies). Intelligence, 65, 60-66.",
+        "Gerwig, A., et al. (2021). The relationship between intelligence and divergent thinking: A meta-analytic update (N=34,610). Journal of Intelligence, 9(2), 23.",
+        "Karama, S., Bastin, M. E., Murray, C., Deary, I. J., et al. (2014). Childhood cognitive ability accounts for associations between cognitive ability and brain cortical thickness in old age (LBC1936 N=588). Molecular Psychiatry, 19, 555-559."
       ]
     },
     {
@@ -5091,7 +5707,17 @@ window.ATLAS_DATA = {
         "Procopio, F., et al. (2022). The genetics of specific cognitive abilities (747K twin pairs). Nature Human Behaviour.",
         "Breit, M., et al. (2024). The stability of cognitive abilities: A meta-analytic review of longitudinal studies. Psychological Bulletin, 150(4), 399–439.",
         "Gignac, G. E., & Zajenkowski, M. (2025). Humans peak in midlife: A combined cognitive and personality trait perspective. Intelligence, 113, 101961.",
-        "Ritchie, S. J., & Tucker-Drob, E. M. (2018). How much does education improve intelligence? A meta-analysis. Psychological Science, 29(8), 1358–1369."
+        "Ritchie, S. J., & Tucker-Drob, E. M. (2018). How much does education improve intelligence? A meta-analysis. Psychological Science, 29(8), 1358–1369.",
+        "Davies, G., et al. (2018). Study of 300,486 individuals identifies 148 independent genetic loci influencing general cognitive function. Nature Communications, 9, 2098.",
+        "Tucker-Drob, E. M., & Bates, T. C. (2016). Large cross-national differences in gene x socioeconomic status interaction on intelligence. Psychological Science, 27(2), 138-149.",
+        "Protzko, J. (2015). The environment in raising early intelligence: A meta-analysis of the fadeout effect (39 RCTs, N=7,584). Intelligence, 53, 202-210.",
+        "Deary, I. J., Whalley, L. J., Lemmon, H., Crawford, J. R., & Starr, J. M. (2000). The stability of individual differences in mental ability from childhood to old age (age 11 to 77). Intelligence, 28(1), 49-55.",
+        "Deary, I. J., Pattie, A., & Starr, J. M. (2013). The stability of intelligence from age 11 to age 90 years: The Lothian Birth Cohort of 1921. Psychological Science, 24(12), 2361-2368.",
+        "Rohrer, J. M., Egloff, B., & Schmukle, S. C. (2015). Examining the effects of birth order on personality and intelligence (N>20,000). PNAS, 112(46), 14224-14229.",
+        "Burkart, J. M., Schubiger, M. N., & van Schaik, C. P. (2017). The evolution of general intelligence. Behavioral and Brain Sciences, 40, e195.",
+        "Kendler, K. S., Turkheimer, E., Ohlsson, H., Sundquist, J., & Sundquist, K. (2015). Family environment and the malleability of cognitive ability: A Swedish national home-reared and adopted-away cosibling control study. PNAS, 112(15), 4612-4617.",
+        "Krapohl, E., Rimfeld, K., Shakeshaft, N. G., Plomin, R., et al. (2014). The high heritability of educational achievement reflects many genetically influenced traits, not just intelligence (TEDS N=13,306). PNAS, 111(42), 15273-15278.",
+        "Ritchie, S. J., Bates, T. C., & Plomin, R. (2015). Does learning to read improve intelligence? A longitudinal multivariate analysis in identical twins from age 7 to 16 (1,890 MZ pairs). Child Development, 86(1), 23-36."
       ]
     },
     {
@@ -5102,7 +5728,18 @@ window.ATLAS_DATA = {
         "Calvin, C. M., et al. (2017). Childhood intelligence in relation to major causes of death in 68 year follow-up. BMJ, 357, j2708.",
         "Rasmussen, L. J. H., et al. (2019). Association of neurocognitive and physical function with gait speed in midlife (Dunedin Study). JAMA Network Open, 2(10), e1913123.",
         "Reuben, A., et al. (2017). Association of childhood blood lead levels with cognitive function and socioeconomic status at age 38. JAMA, 317(12), 1244–1251.",
-        "West, R., Ma, D., et al. (2024). Sleep duration, chronotype, health and lifestyle factors affect cognition: a UK Biobank study. BMJ Public Health, 2(1), e001000."
+        "West, R., Ma, D., et al. (2024). Sleep duration, chronotype, health and lifestyle factors affect cognition: a UK Biobank study. BMJ Public Health, 2(1), e001000.",
+        "Calvin, C. M., Deary, I. J., et al. (2011). Intelligence in youth and all-cause mortality: Systematic review with meta-analysis (N=1,107,022). International Journal of Epidemiology, 40(3), 626-644.",
+        "Anglim, J., et al. (2022). Personality and intelligence: A meta-analysis (k=272, N=162,636). Psychological Bulletin, 148(5-6), 301-336.",
+        "Grove, J., et al. (2019). Identification of common genetic risk variants for autism spectrum disorder (N=46,350). Nature Genetics, 51, 431-444.",
+        "MacCabe, J. H., et al. (2010). Excellent school performance at age 16 and risk of adult bipolar disorder: National cohort study (N=713,876). British Journal of Psychiatry, 196(1), 109-115.",
+        "Anderson, E. L., et al. (2020). Education, intelligence and Alzheimer's disease: Evidence from a multivariable two-sample Mendelian randomization study. International Journal of Epidemiology, 49(4), 1163-1172.",
+        "Hampshire, A., Elliott, P., et al. (2024). Cognition and memory after Covid-19 in a large community sample (REACT N=112,964). New England Journal of Medicine, 390, 806-818.",
+        "Mountjoy, E., et al. (2018). Education and myopia: Assessing the direction of causality by Mendelian randomisation. BMJ, 361, k2022.",
+        "Benge, J. F., & Scullin, M. K. (2025). A meta-analysis of technology use and cognitive aging (N=411,430). Nature Human Behaviour.",
+        "Batty, G. D., Gale, C. R., Tynelius, P., Deary, I. J., & Rasmussen, F. (2009). IQ in early adulthood, socioeconomic position, and unintentional injury mortality by specific cause (N=1M Swedish men). American Journal of Epidemiology, 169(5), 606-615.",
+        "Freund, P. A., & Kasten, N. (2012). How smart do you think you are? A meta-analysis on the validity of self-estimates of cognitive ability (k=41 studies, 154 effect sizes). Psychological Bulletin, 138(2), 296-321.",
+        "Moutafi, J., Furnham, A., & Paltiel, L. (2004). Why is conscientiousness negatively correlated with intelligence? Personality and Individual Differences, 37(5), 1013-1022."
       ]
     },
     {
@@ -5115,7 +5752,17 @@ window.ATLAS_DATA = {
         "Sjöberg, A., & Sjöberg, S. (2025). General cognitive ability and job performance in personnel selection in Sweden. Economic and Industrial Democracy, 46(3), 830–850.",
         "Grinblatt, M., Keloharju, M., & Linnainmaa, J. (2011, 2012). IQ and stock market participation / IQ, trading behavior, and performance. Journal of Finance / JFE.",
         "Zagorsky, J. L. (2007). Do you have to be smart to be rich? The impact of IQ on wealth, income and financial distress. Intelligence, 35(5), 489–501.",
-        "Angrist, N., Djankov, S., Goldberg, P. K., & Patrinos, H. A. (2021). Measuring human capital using global learning data (164 countries). Nature, 592, 403–408."
+        "Angrist, N., Djankov, S., Goldberg, P. K., & Patrinos, H. A. (2021). Measuring human capital using global learning data (164 countries). Nature, 592, 403–408.",
+        "Strenze, T. (2007). Intelligence and socioeconomic success: A meta-analytic review of longitudinal research. Intelligence, 35(5), 401-426.",
+        "Roth, B., et al. (2015). Intelligence and school grades: A meta-analysis (k=240, N=105,185). Intelligence, 53, 118-137.",
+        "Adams, R. B., Keloharju, M., & Knüpfer, S. (2018). Are CEOs born leaders? Lessons from traits of a million individuals. Journal of Financial Economics, 130(2), 392-408.",
+        "Lilleholt, L. (2019). Cognitive ability and risk aversion: A systematic review and meta-analysis. Judgment and Decision Making, 14(3), 234-279.",
+        "Gill, D., & Prowse, V. (2016). Cognitive ability, character skills, and learning to play equilibrium: A level-k analysis. Journal of Political Economy, 124(6), 1619-1676.",
+        "Park, R. J., Goodman, J., Hurwitz, M., & Smith, J. (2020). Heat and learning (N=10M PSAT students). American Economic Journal: Economic Policy, 12(2), 306-339.",
+        "Zhang, X., Chen, X., & Zhang, X. (2018). The impact of exposure to air pollution on cognitive performance. PNAS, 115(37), 9193-9197.",
+        "Marks, G. N. (2022). Cognitive ability has powerful, widespread and robust effects on social stratification: Evidence from the 1979 and 1997 US National Longitudinal Surveys of Youth. Intelligence, 94, 101686.",
+        "Murray, C. (2002). IQ and income inequality in a sample of sibling pairs from advantaged family backgrounds. American Economic Review, 92(2), 339-343.",
+        "Wai, J. (2013). Investigating America's elite: Cognitive ability, education, and sex differences. Intelligence, 41(4), 203-211."
       ]
     },
     {
@@ -5128,7 +5775,15 @@ window.ATLAS_DATA = {
         "Edwards, T., et al. (2024). Predicting political beliefs with polygenic scores for cognitive performance and educational attainment (within-family). Intelligence.",
         "Bratsberg, B., & Rogeberg, O. (2018). Flynn effect and its reversal are both environmentally caused. PNAS, 115(26), 6674–6678.",
         "Dworak, E. M., Revelle, W., & Condon, D. M. (2023). Looking for Flynn effects in a recent online U.S. adult sample (N=394,378). Intelligence, 98, 101734.",
-        "Oberleiter, S., et al. (2024, 2025). Decreasing positive manifold of intelligence 2005–2024. Intelligence, 107, 101867 / Frontiers in Psychology."
+        "Oberleiter, S., et al. (2024, 2025). Decreasing positive manifold of intelligence 2005–2024. Intelligence, 107, 101867 / Frontiers in Psychology.",
+        "Zuckerman, M., Li, C., Lin, S., & Hall, J. A. (2020). The negative intelligence-religiosity relation: New and confirming evidence (k=83, N>110,000). Personality and Social Psychology Bulletin, 46(6), 856-868.",
+        "Mellers, B., Tetlock, P., et al. (2015). Identifying and cultivating superforecasters as a method of improving probabilistic predictions. Perspectives on Psychological Science, 10(3), 267-281.",
+        "Pennycook, G., & Rand, D. G. (2019). Lazy, not biased: Susceptibility to partisan fake news is better explained by lack of reasoning than by motivated reasoning. Cognition, 188, 39-50.",
+        "Burgoyne, A. P., et al. (2016). The relationship between cognitive ability and chess skill: A comprehensive meta-analysis. Intelligence, 59, 72-83.",
+        "Zmigrod, L., Eisenberg, I. W., Bissett, P. G., Robbins, T. W., & Poldrack, R. A. (2021). The cognitive and perceptual correlates of ideological attitudes: A data-driven approach. Philosophical Transactions of the Royal Society B, 376(1822), 20200424.",
+        "De keersmaecker, J., & Roets, A. (2017). 'Fake news': Incorrect, but hard to correct. The role of cognitive ability on the impact of false information on social impressions. Intelligence, 65, 107-110.",
+        "Frisell, T., Pawitan, Y., & Långström, N. (2012). Is the association between general cognitive ability and violent crime caused by family-level confounders? (N=700,514 Swedish men). PLOS ONE, 7(7), e41783.",
+        "te Nijenhuis, J., & van der Flier, H. (2013). Is the Flynn effect on g? A meta-analysis. Intelligence, 41(6), 802-807."
       ]
     },
     {
@@ -5145,7 +5800,233 @@ window.ATLAS_DATA = {
         "Mitchem, D. G., et al. (2015). No relationship between intelligence and facial attractiveness in a large genetically informative sample. Evolution and Human Behavior, 36(3), 240–247.",
         "Pietschnig, J., Voracek, M., & Formann, A. K. (2010). Mozart effect–Shmozart effect: A meta-analysis. Intelligence, 38(3), 314–323.",
         "Wicherts, J. M., Borsboom, D., & Dolan, C. V. (2010); Sear, R. (2022). Methodological critiques of 'National IQ' datasets. Intelligence / Human Nature.",
-        "Erceg, N., Greenberg, S., & Cobeta, B. (2024). What's really true about intelligence and IQ? Empirically testing 40 claims (N=3,691). ClearerThinking.org."
+        "Erceg, N., Greenberg, S., & Cobeta, B. (2024). What's really true about intelligence and IQ? Empirically testing 40 claims (N=3,691). ClearerThinking.org.",
+        "Burnell, R., et al. (2023). Revealing the structure of language model capabilities (29 LLMs, 27 cognitive tasks). arXiv:2306.10062."
+      ]
+    }
+  ],
+  "dossiers": [
+    {
+      "id": "nature-of-g",
+      "title": "What the general factor of intelligence is actually made of",
+      "domain": "Cognition & Psychometrics",
+      "summary": "For a century, psychometrics debated whether g represents a single biological engine inside the brain or a statistical shadow cast by interacting cognitive systems. Modern network models, process overlap theory, and century-long meta-analyses now converge on a richer structural picture.",
+      "takeaways": [
+        {
+          "label": "Positive manifold stability",
+          "value": "Universal across 62+ tasks",
+          "detail": "People who perform above average on one cognitive task reliably score above average on unrelated mental tasks (Spearman, 1904; Carroll, 1993; ClearerThinking, 2024)."
+        },
+        {
+          "label": "Mutualism across development",
+          "value": "Reciprocal growth",
+          "detail": "van der Maas et al. (2006) showed that distinct abilities like vocabulary and working memory amplify each other during childhood, generating a positive manifold without any single innate module."
+        },
+        {
+          "label": "Process Overlap Theory",
+          "value": "Executive bottleneck",
+          "detail": "Kovacs and Conway (2016) demonstrated that complex tests correlate because they jointly depend on overlapping domain-general executive attention processes."
+        },
+        {
+          "label": "High-IQ specialization (SLODR)",
+          "value": "Lower g-load at upper tail",
+          "detail": "Across 408 studies, Blum and Holling (2017) confirmed Spearman's Law of Diminishing Returns: high-ability individuals show wider gaps between verbal, mathematical, and spatial strengths."
+        }
+      ],
+      "narrative": [
+        "Early theorists treated general intelligence as a singular mental fuel analogous to clock speed in a processor. Yet two decades of network psychometrics and experimental cognitive science have shown that g behaves far more like an emergent index of interacting capacities than a lone organ in the cortex.",
+        "Under Mutualism (van der Maas et al., 2006) and Process Overlap Theory (Kovacs & Conway, 2016), g captures both developmental feedback loops and shared executive bottlenecks. Simultaneously, Blum and Holling's (2017) meta-analysis of 408 studies confirms that g explains progressively less variance at higher IQ levels, where specialized talents diverge dramatically. Even non-human primates, rodents, and dogs display a replicable positive manifold across problem-solving tasks (Burkart et al., 2017), pointing to deep evolutionary roots in social learning and cognitive flexibility."
+      ],
+      "relatedSections": [
+        "cognitive",
+        "meta",
+        "comparative"
+      ]
+    },
+    {
+      "id": "brain-to-neuron",
+      "title": "From whole-brain volume to single living human neurons",
+      "domain": "Neuroscience & Connectomics",
+      "summary": "Macroscopic brain size explains only about 6% of IQ variance. Breakthroughs in diffusion imaging, whole-brain functional connectomics, and living human neurosurgical tissue reveal that intelligence tracks neural efficiency, dendritic wiring, and distributed network integration.",
+      "takeaways": [
+        {
+          "label": "Total MRI brain volume",
+          "value": "r = .24 (N > 8,000)",
+          "detail": "Pietschnig et al. (2015, 2022) established a robust yet modest macro-structural correlation across 148 independent samples."
+        },
+        {
+          "label": "Resting-state functional connectome",
+          "value": "r = .46 on latent g",
+          "detail": "Dubois et al. (2018, HCP N=884) predicted over 20% of g variance from distributed resting connectivity, nearly double single-test matrix accuracy."
+        },
+        {
+          "label": "Living temporal pyramidal neurons",
+          "value": "Larger trees, faster spikes",
+          "detail": "Goriounova et al. (2018, eLife) recorded living human cortical neurons and found higher-IQ brains combine larger dendritic arbors with faster sustained action-potential kinetics."
+        },
+        {
+          "label": "BWAS sample-size reality check",
+          "value": "N > 2,000 needed",
+          "detail": "Marek et al. (2022, Nature, N≈50,000) proved small neuroimaging studies massively inflate univariate brain-IQ correlations; reproducible effects require thousands of scans."
+        }
+      ],
+      "narrative": [
+        "The simplistic 'bigger brain equals smarter person' narrative has given way to a multi-scale efficiency architecture. At the macro level, parieto-frontal integration hubs and white-matter myelination accelerate signal routing across distant cortical zones. At the microstructural level, diffusion MRI reveals leaner, less noisy dendritic branching in gray matter (Genç et al., 2018), while direct recordings from living human temporal cortex neurons reveal bigger pyramidal cells capable of sustaining rapid, temporally precise firing without fatigue (Goriounova et al., 2018).",
+        "Crucially, modern replication audits also curbed neuroimaging hype. Marek et al. (2022) showed that univariate brain-wide association studies below N=2,000 systematically overestimate effect sizes. Similarly, sleep-spindle correlations once touted above r=.65 shrank to r=.18 in Ujma's (2018) meta-analysis, and visual surround-suppression links replicated at r=.43 for motion while vanishing for static contrast."
+      ],
+      "relatedSections": [
+        "neuroscience",
+        "sleep"
+      ]
+    },
+    {
+      "id": "within-family-genetics",
+      "title": "The within-family revolution in behavioral genetics",
+      "domain": "Genetics & Policy",
+      "summary": "Comparing biological siblings raised inside the same household separates direct genetic transmission from passive parental environment, assortative mating, and population structure. The results rewrite how we read heritability and polygenic scores.",
+      "takeaways": [
+        {
+          "label": "Between-family vs. within-family PGS",
+          "value": "~50% attenuation",
+          "detail": "Howe et al. (2022, Nature Genetics, N=178,000 siblings) and Okbay et al. (2022, N=3M) showed half of educational polygenic prediction reflects indirect family environment and assortative mating."
+        },
+        {
+          "label": "Cross-national Scarr-Rowe contrast",
+          "value": "Strong in U.S., ~0 in Europe",
+          "detail": "Tucker-Drob and Bates (2016) proved that poverty suppresses cognitive heritability in the U.S. but not in Western Europe or Australia, where welfare and public schooling floors equalize early inputs."
+        },
+        {
+          "label": "Autism genetic paradox",
+          "value": "rg = +.20 with cognition",
+          "detail": "Grove et al. (2019, Nature Genetics) showed common polygenic variants for autism correlate positively with educational attainment and cognition, diverging from rare de novo mutations."
+        },
+        {
+          "label": "Cognitive epidemiology pleiotropy",
+          "value": "rg = .35 with longevity",
+          "detail": "Davies et al. (2018, N=300,486) and Hill & Deary (2025) mapped shared genetic architecture linking childhood IQ to lower hypertension, lower Alzheimer's risk, and longer lifespan."
+        }
+      ],
+      "narrative": [
+        "High heritability is frequently misread as biological immutability. Within-family sibling GWAS (Howe et al., 2022) and cross-national twin meta-analyses (Tucker-Drob & Bates, 2016) dismantle that fallacy from two directions at once.",
+        "First, polygenic scores measured across unrelated populations absorb massive indirect effects: parents pass down not only DNA, but books, neighborhoods, school districts, and partner sorting (assortative mating r≈.40+ for cognitive traits; Horwitz et al., 2023). Comparing full siblings cuts educational polygenic prediction roughly in half. Second, heritability itself responds to public policy. When societies guarantee universal healthcare and equitable schooling, the socioeconomic suppression of cognitive potential documented in U.S. samples disappears."
+      ],
+      "relatedSections": [
+        "genetics",
+        "comparative",
+        "neurodivergence"
+      ]
+    },
+    {
+      "id": "rationality-wealth-paradox",
+      "title": "Why high IQ neither eliminates bias nor guarantees wealth",
+      "domain": "Rationality & Economics",
+      "summary": "Intelligence strongly predicts educational credentials, job complexity, and probabilistic calibration, yet it leaves myside bias untouched and shows a near-zero independent link with accumulated net worth.",
+      "takeaways": [
+        {
+          "label": "Myside bias immunity",
+          "value": "r ≈ .00",
+          "detail": "Stanovich, West, and Toplak (2013) proved high-IQ reasoners evaluate ideologically favorable evidence with no greater fairness than average scorers."
+        },
+        {
+          "label": "Fake news discernment",
+          "value": "CRT protects across aisles",
+          "detail": "Pennycook and Rand (2019, 2021) found analytic reflection still helps readers spot outright fabrications even when aligned with their own party."
+        },
+        {
+          "label": "Income vs. net worth split",
+          "value": "Income +, Wealth ~0",
+          "detail": "Zagorsky (2007, NLSY79) found IQ boosts annual earnings (+$234 to $616 per point in mid-2000s dollars) yet shows no reliable net advantage in total wealth or insulation from credit distress."
+        },
+        {
+          "label": "Superforecasting edge",
+          "value": "IQ + habits + updating",
+          "detail": "Mellers et al. (2015) and Dawson (2025) showed cognitive ability sharply improves calibration only when paired with actively open-minded thinking and iterative updating."
+        }
+      ],
+      "narrative": [
+        "One of the most striking findings across the entire atlas is the dissociation between algorithmic computing power and real-world epistemic or financial wisdom. High cognitive ability excels at explicit probabilistic forecasting (Dawson, 2025), iterative game-theoretic reasoning (Gill & Prowse, 2016), and catching implausible fake news headlines when prompted to reflect (Pennycook & Rand, 2019).",
+        "Yet when identity or ego is threatened, high intelligence simply builds more fluent post-hoc rationalizations (myside bias r≈.00). Likewise, earning a high salary does not automatically translate into household wealth (Zagorsky, 2007), and in experimental lotteries higher IQ reduces risk aversion only weakly in gain domains while vanishing entirely for losses (Lilleholt, 2019). Executive pay and long-term flourishing depend heavily on conscientiousness, savings discipline, and relationship warmth."
+      ],
+      "relatedSections": [
+        "rationality",
+        "financial",
+        "income-wealth",
+        "cooperation"
+      ]
+    },
+    {
+      "id": "causal-levers-vs-illusions",
+      "title": "Causal levers that actually move IQ versus commercial illusions",
+      "domain": "Causal Evidence & Public Health",
+      "summary": "Separating randomized trials and natural experiments from commercial hype reveals a stark asymmetry: structural education and physical neuroprotection produce durable gains, while commercial brain-training games, music lessons, and digital-dementia scares fail rigorous tests.",
+      "takeaways": [
+        {
+          "label": "Additional year of schooling",
+          "value": "+1 to +5 IQ points (Causal)",
+          "detail": "Ritchie and Tucker-Drob (2018, N>600,000) synthesized compulsory-schooling reforms and age-cutoff discontinuities, establishing education as the largest proven positive causal lever."
+        },
+        {
+          "label": "Neurotoxins, heat & infection",
+          "value": "Preventable lifelong losses",
+          "detail": "Prenatal iodine deficiency (-12 to -15 pts), childhood lead (Reuben et al., 2017), uncooled hot classrooms (Park et al., 2020, N=10M), air pollution (Zhang et al., 2018), and severe COVID-19 (Hampshire et al., 2024, N=113K) measurably erode cognition."
+        },
+        {
+          "label": "Commercial brain training & music",
+          "value": "g ≈ .00 far transfer",
+          "detail": "Sala and Gobet (2019, 2020) and Mosing et al. (2016, 10,500 twins) confirmed zero causal far transfer to general intelligence; practice improves only the practiced task."
+        },
+        {
+          "label": "Early-intervention fadeout & digital reserve",
+          "value": "Sustained inputs matter",
+          "detail": "Protzko (2015, 39 RCTs) showed early IQ boosts fade once enrichment ends, while Benge and Scullin (2025, N=411,430) showed active digital tool use in older adults predicts 58% lower cognitive impairment odds."
+        }
+      ],
+      "narrative": [
+        "The public market for cognitive enhancement is upside down. Products marketed as shortcuts to raise fluid intelligence, including dual n-back apps, brain-training subscriptions, Mozart playlists, and childhood music classes, collapse to near-zero causal far transfer under active-control randomized trials.",
+        "Meanwhile, unglamorous public-health and institutional levers deliver massive, replicated causal returns: eliminating lead pipes, iodizing salt, air-conditioning classrooms, curbing PM2.5 air pollution, preventing severe viral neuroinflammation, and extending rigorous formal schooling. And late in life, intellectual engagement with modern digital tools builds cognitive reserve rather than causing digital dementia."
+      ],
+      "relatedSections": [
+        "environment",
+        "aging",
+        "health",
+        "debunked"
+      ]
+    },
+    {
+      "id": "ai-jagged-frontier",
+      "title": "Human intelligence inside the jagged frontier of generative AI",
+      "domain": "AI Era & Work",
+      "summary": "Randomized field experiments from 2023 to 2025 show generative AI compresses performance gaps on routine knowledge work while creating treacherous failure zones where cognitive offloading erodes critical vigilance.",
+      "takeaways": [
+        {
+          "label": "The jagged technological frontier",
+          "value": "+40% inside / -19 pp outside",
+          "detail": "Dell'Acqua et al. (2023, Organization Science) showed consultants using AI excelled on frontier-inside tasks yet blindly accepted wrong outputs outside AI's reliability boundary."
+        },
+        {
+          "label": "Skill compression across workers",
+          "value": "Largest lift for lower baseline",
+          "detail": "Noy and Zhang (2023, Science) and Brynjolfsson et al. (2025) documented that generative AI acts as a floor-raiser, narrowing gaps between novice and expert performers."
+        },
+        {
+          "label": "Cognitive offloading & crutch risk",
+          "value": "Reduced critical effort",
+          "detail": "Bastani et al. (2024, Wharton), Lee et al. (2025, Microsoft/CMU), and Gerlich (2025) warn that unguided AI assistance lowers independent problem-solving retention when tools are removed."
+        },
+        {
+          "label": "Psychometric structure of LLMs",
+          "value": "3 separable AI factors",
+          "detail": "Burnell et al. (2023) factor-analyzed 29 language models across 27 benchmarks, uncovering Reasoning, Comprehension, and Core Language factors that scale unevenly."
+        }
+      ],
+      "narrative": [
+        "Generative AI reshapes the economic return to human cognitive traits rather than rendering intelligence obsolete. Inside well-bounded drafting, coding, and support tasks, AI compresses productivity disparities by lifting lower-baseline performers fastest (Noy & Zhang, 2023). Outside the frontier, however, human judgment becomes decisive: users who treat model fluency as truth suffer a 19-percentage-point accuracy drop (Dell'Acqua et al., 2023).",
+        "At the collective level, Doshi and Hauser (2024, Science Advances) showed AI boosts individual creative ratings while shrinking the diversity of ideas across a group. Pairing psychometric evaluation of models (Burnell et al., 2023) with human metacognitive verification is emerging as the central cognitive skill of the decade."
+      ],
+      "relatedSections": [
+        "ai-cognition",
+        "occupational",
+        "rationality"
       ]
     }
   ]

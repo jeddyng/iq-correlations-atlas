@@ -1,199 +1,197 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>IQ Correlations Atlas — Audited Empirical Reference (5th Edition)</title>
-  <meta name="description" content="Audited interactive scientific atlas of 370+ verified empirical correlations, causal levers, behavioral genetics, AI-era cognitive findings, and debunked myths across 45 sections and 10 domains.">
-  <meta property="og:title" content="IQ Correlations Atlas — Audited Empirical Reference (5th Edition)">
-  <meta property="og:description" content="Explore 370+ peer-reviewed findings on general intelligence (g), an interactive Effect-Size Spectrum forest plot, and a transparent v4→v5 fact-check & myth-buster log.">
+  <title>IQ Correlations Atlas: Audited Empirical Reference (6th Edition)</title>
+  <meta name="description" content="Audited interactive scientific atlas of 411 verified empirical correlations, causal experiments, behavioral genetics, deep research dossiers, and debunked myths across 47 sections.">
+  <meta property="og:title" content="IQ Correlations Atlas: Audited Empirical Reference (6th Edition)">
+  <meta property="og:description" content="Explore 411 peer-reviewed findings on general intelligence (g), an interactive Effect-Size Spectrum forest plot, 6 deep research dossiers, and 98 verified anchor sources.">
   <meta property="og:type" content="website">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <div class="app-shell">
-    <!-- LEFT ATLAS RAIL -->
     <aside class="rail" id="rail" aria-label="Atlas navigation">
       <div class="rail-top">
         <div class="rail-brand">
           <a href="#top" class="brand-mark">
-            <span class="brand-title">IQ Correlations <em>Atlas</em></span>
-            <span class="brand-edition">Fifth Edition · Audited 2026</span>
+            <span class="brand-title">IQ Correlations Atlas</span>
+            <span class="brand-edition">Sixth edition, audited 2026</span>
           </a>
-          <button type="button" class="theme-btn" id="theme-toggle" title="Toggle light/dark theme" aria-label="Toggle theme">☀</button>
+          <button type="button" class="theme-btn" id="theme-toggle" title="Switch color theme" aria-label="Switch color theme">
+            <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+            <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+            </svg>
+          </button>
         </div>
 
         <div class="search-wrap">
-          <svg class="search-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <svg class="search-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
             <circle cx="11" cy="11" r="8"></circle>
             <path d="m21 21-4.3-4.3"></path>
           </svg>
-          <input type="search" id="search-input" class="search-input" placeholder="Search traits, studies, r-values…" autocomplete="off" aria-label="Search atlas findings">
-          <span class="search-kbd" id="search-kbd">/</span>
-          <button type="button" class="search-clear" id="search-clear" aria-label="Clear search">✕</button>
+          <input type="search" id="search-input" class="search-input" placeholder="Search traits, authors, r-values" autocomplete="off" aria-label="Search atlas findings">
+          <span class="search-kbd" id="search-kbd" aria-hidden="true">/</span>
+          <button type="button" class="search-clear" id="search-clear" aria-label="Clear search">Clear</button>
         </div>
       </div>
 
-      <nav class="rail-nav">
+      <nav class="rail-nav" aria-label="Views and domains">
         <div class="rail-group-label">Views</div>
-        <button type="button" class="rail-view-btn active" data-view="atlas">
-          <span>Atlas Monograph</span>
-          <span class="rail-count" id="cnt-atlas">370</span>
-        </button>
-        <button type="button" class="rail-view-btn" data-view="spectrum">
-          <span>Effect-Size Spectrum</span>
-          <span class="rail-count" id="cnt-spectrum">324</span>
-        </button>
-        <button type="button" class="rail-view-btn" data-view="audit">
-          <span>Fact-Check &amp; Audit Log</span>
-          <span class="rail-count" id="cnt-audit">13</span>
-        </button>
-        <button type="button" class="rail-view-btn" data-view="refs">
-          <span>Verified Bibliography</span>
-          <span class="rail-count" id="cnt-refs">49</span>
-        </button>
+        <div class="rail-views" role="tablist" aria-label="Atlas views">
+          <button type="button" class="rail-view-btn active" role="tab" aria-selected="true" data-view="atlas">
+            <span>Empirical atlas</span>
+            <span class="rail-count" id="cnt-atlas">411</span>
+          </button>
+          <button type="button" class="rail-view-btn" role="tab" aria-selected="false" data-view="spectrum">
+            <span>Effect-size spectrum</span>
+            <span class="rail-count" id="cnt-spectrum">363</span>
+          </button>
+          <button type="button" class="rail-view-btn" role="tab" aria-selected="false" data-view="dossiers">
+            <span>Deep research dossiers</span>
+            <span class="rail-count" id="cnt-dossiers">6</span>
+          </button>
+          <button type="button" class="rail-view-btn" role="tab" aria-selected="false" data-view="audit">
+            <span>Fact-check audit log</span>
+            <span class="rail-count" id="cnt-audit">17</span>
+          </button>
+          <button type="button" class="rail-view-btn" role="tab" aria-selected="false" data-view="refs">
+            <span>Verified bibliography</span>
+            <span class="rail-count" id="cnt-refs">98</span>
+          </button>
+        </div>
 
-        <div class="rail-group-label" style="margin-top:0.6rem;">Domains (§01–§45)</div>
+        <div class="rail-group-label rail-group-domains">Research domains</div>
         <div id="domain-tree"></div>
       </nav>
 
       <div class="rail-footer">
-        <span>Press <code>/</code> to search</span>
-        <a href="https://github.com/jeddyng/iq-correlations-atlas" target="_blank" rel="noopener">GitHub ↗</a>
+        <span>Press / to search</span>
+        <a href="https://github.com/jeddyng/iq-correlations-atlas" target="_blank" rel="noopener">GitHub</a>
       </div>
     </aside>
 
-    <!-- MAIN CANVAS -->
     <div class="canvas" id="top">
-      <!-- MOBILE HEADER -->
       <div class="mobile-bar">
-        <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Open navigation">☰ Index</button>
-        <span class="brand-title" style="font-size:1.05rem;">IQ Correlations <em>Atlas</em></span>
-        <button type="button" class="theme-btn" id="theme-toggle-mobile" aria-label="Toggle theme">☀</button>
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Open atlas index">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M3 6h18M3 12h18M3 18h18"></path>
+          </svg>
+          <span>Index</span>
+        </button>
+        <span class="mobile-brand">IQ Correlations Atlas</span>
+        <button type="button" class="theme-btn" id="theme-toggle-mobile" aria-label="Switch color theme">
+          <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+        </button>
       </div>
 
-      <!-- EDITORIAL MASTHEAD -->
       <header class="masthead">
-        <div class="masthead-kicker">
-          <span>Fifth Edition · Fact-Checked &amp; Expanded</span>
-          <span class="kicker-sep">/</span>
-          <span>Psychometrics · Neuroscience · Behavioral Genetics · AI Era</span>
-        </div>
-
-        <h1>What Intelligence <em>Actually</em> Predicts</h1>
-
+        <h1>What intelligence actually predicts</h1>
         <p class="masthead-lead">
-          An audited, interactive reference cataloging empirical correlations, causal natural experiments,
-          within-family genetics, and debunked myths surrounding general cognitive ability (<em>g</em>).
-          Rebuilt in v5 to eliminate hallucinated citations, fix 422 broken tooltips, retire failed replications,
-          and integrate 2022–2026 landmark research.
+          An audited scientific reference of 411 empirical correlations, causal natural experiments, within-family genetics, and refuted myths around general cognitive ability.
         </p>
 
-        <!-- ARCHIVAL LEDGER -->
-        <div class="ledger" aria-label="Atlas summary metrics">
-          <div class="ledger-item">
-            <span class="ledger-num accent" id="stat-findings">370</span>
-            <span class="ledger-label">Audited Empirical Entries</span>
-          </div>
-          <div class="ledger-item">
-            <span class="ledger-num" id="stat-sections">45 / 10</span>
-            <span class="ledger-label">Sections / Domains</span>
-          </div>
-          <div class="ledger-item">
-            <span class="ledger-num pos" id="stat-updates">+36 / 33</span>
-            <span class="ledger-label">New / Corrected in v5</span>
-          </div>
-          <div class="ledger-item">
-            <span class="ledger-num neg" id="stat-debunked">15</span>
-            <span class="ledger-label">Debunked / Failed Reps</span>
-          </div>
-        </div>
-
-        <!-- COLLAPSIBLE READING GUIDE & SCIENTIFIC DISCLAIMER -->
         <details class="guide-details">
           <summary class="guide-summary">
-            <span class="guide-legend-inline">
-              <strong style="color:var(--ink);">How to read this atlas</strong>
-              <span class="legend-chip"><span class="dot dot-pos"></span>Positive (+)</span>
-              <span class="legend-chip"><span class="dot dot-neg"></span>Negative (−)</span>
-              <span class="legend-chip"><span class="dot dot-mix"></span>Mixed / Null (~)</span>
-              <span class="legend-chip"><span class="dot dot-causal"></span>Causal Evidence</span>
-              <span class="legend-chip"><span class="dot dot-debunked"></span>Debunked</span>
+            <span class="guide-legend">
+              <span class="legend-title">Reading guide</span>
+              <span class="legend-item"><span class="dot dot-pos"></span>Positive</span>
+              <span class="legend-item"><span class="dot dot-neg"></span>Negative</span>
+              <span class="legend-item"><span class="dot dot-mix"></span>Mixed or null</span>
+              <span class="legend-item"><span class="dot dot-causal"></span>Causal design</span>
+              <span class="legend-item"><span class="dot dot-debunked"></span>Debunked</span>
             </span>
-            <span class="guide-toggle-lbl">Standards &amp; Disclaimer ▾</span>
+            <span class="guide-toggle-lbl">Standards and disclaimer</span>
           </summary>
           <div class="guide-body">
             <div>
-              <h4>Reading Diverging Bars &amp; Citations</h4>
+              <h3>Reading diverging bars and citations</h3>
               <p>
-                Bars diverge from a central zero axis: <strong>rightward (verdigris)</strong> indicates higher IQ is associated with more of a trait; <strong>leftward (terracotta)</strong> indicates less; <strong>slate cobalt</strong> denotes causal evidence (RCTs, natural experiments, within-family sibling or Mendelian randomization designs). Hover any row on desktop—or click any row on mobile/desktop—to open the full study breakdown and primary citation.
-              </p>
-              <p>
-                Neither positive nor negative direction is a moral value judgment. Within-group variance almost always exceeds between-group averages.
+                Bars extend from a central zero axis: rightward emerald marks positive associations with higher IQ, leftward vermilion marks negative associations, and cobalt marks causal evidence from randomized trials, natural experiments, sibling comparisons, or Mendelian randomization. Hover any row on desktop or click any row to inspect mechanisms and open the primary paper.
               </p>
             </div>
             <div>
-              <h4>Scientific Integrity &amp; Disclaimer</h4>
+              <h3>Scientific integrity and disclaimer</h3>
               <p>
-                Correlation does not imply causation unless explicitly marked <strong>Causal</strong>. Effect sizes are rounded syntheses across primary meta-analyses and cohort studies; verify original papers before formal academic citation.
-              </p>
-              <p>
-                This atlas does not endorse any political, racial, or eugenic interpretation of intelligence research. Discredited datasets (e.g., Lynn &amp; Vanhanen's "National IQ" tables) and failed replications (e.g., Mensa hyper-body claims, FADS2×breastfeeding, baseline pupil size) are transparently documented in the <strong>Fact-Check &amp; Audit Log</strong>.
+                Correlation never implies causation unless explicitly classified as causal. Effect sizes synthesize primary meta-analyses and cohort studies; verify original articles before formal academic citation. This atlas endorses no political, racial, or eugenic interpretation of intelligence research, and documents failed replications transparently in the Fact-check audit log.
               </p>
             </div>
           </div>
         </details>
       </header>
 
-      <!-- STICKY PRECISION FILTER TOOLBAR -->
       <div class="toolbar-sticky" id="filter-toolbar" role="region" aria-label="Filter findings">
         <div class="toolbar-inner">
-          <div class="filter-cluster">
-            <button type="button" class="pill active" data-dir="all">All</button>
-            <button type="button" class="pill" data-dir="pos">+ Pos</button>
-            <button type="button" class="pill" data-dir="neg">− Neg</button>
-            <button type="button" class="pill" data-dir="mix">~ Mixed</button>
-            <span class="filter-sep" aria-hidden="true"></span>
-            <button type="button" class="pill active" data-tier="all">All Tiers</button>
-            <button type="button" class="pill" data-tier="causal">Causal</button>
-            <button type="button" class="pill" data-tier="strong">Strong</button>
-            <button type="button" class="pill" data-tier="contested">Contested</button>
-            <button type="button" class="pill" data-tier="debunked">Debunked</button>
-            <span class="filter-sep" aria-hidden="true"></span>
-            <button type="button" class="pill" data-status="new">★ New</button>
-            <button type="button" class="pill" data-status="corrected">↻ Fixed</button>
+          <div class="filter-controls">
+            <div class="segmented" role="radiogroup" aria-label="Direction filter">
+              <button type="button" class="seg-btn active" role="radio" aria-checked="true" data-dir="all">All</button>
+              <button type="button" class="seg-btn" role="radio" aria-checked="false" data-dir="pos">Positive</button>
+              <button type="button" class="seg-btn" role="radio" aria-checked="false" data-dir="neg">Negative</button>
+              <button type="button" class="seg-btn" role="radio" aria-checked="false" data-dir="mix">Mixed</button>
+            </div>
+
+            <label class="select-field">
+              <span class="sr-only">Evidence tier</span>
+              <select id="tier-select" class="filter-select" aria-label="Filter by evidence tier">
+                <option value="all">All evidence tiers</option>
+                <option value="causal">Causal evidence</option>
+                <option value="strong">Strong replication</option>
+                <option value="moderate">Moderate evidence</option>
+                <option value="contested">Contested findings</option>
+                <option value="weak">Preliminary or qualitative</option>
+                <option value="debunked">Debunked or null</option>
+              </select>
+            </label>
+
+            <label class="select-field">
+              <span class="sr-only">Edition updates</span>
+              <select id="status-select" class="filter-select" aria-label="Filter by edition update">
+                <option value="all">All editions</option>
+                <option value="v6">New in 6th edition</option>
+                <option value="new">New in 5th edition</option>
+                <option value="corrected">Corrected from v4</option>
+              </select>
+            </label>
           </div>
+
           <div class="toolbar-status">
-            <span id="match-count">370 / 370 findings</span>
-            <button type="button" class="reset-btn" id="reset-filters">Reset</button>
+            <span id="match-count" class="tabular">411 of 411 findings</span>
+            <button type="button" class="reset-link" id="reset-filters">Reset filters</button>
           </div>
         </div>
       </div>
 
-      <!-- DYNAMIC MAIN CONTENT -->
       <main class="content-wrap" id="main-content"></main>
 
-      <!-- FOOTER -->
       <footer class="site-footer">
         <div class="footer-grid">
           <div>
+            <h3>Four actionable takeaways</h3>
             <p>
-              <strong>Four Most Actionable Findings:</strong>
-              (1) <strong>Compulsory schooling</strong> causally adds +1 to +5 IQ points per year across the lifespan (Ritchie &amp; Tucker-Drob, 2018).
-              (2) <strong>Prenatal iodine deficiency</strong> (−12 to −15 pts) and <strong>childhood lead exposure</strong> (no safe threshold; Reuben et al., 2017) remain the largest preventable neurodevelopmental insults globally.
-              (3) <strong>Myside bias</strong> is virtually independent of IQ (r≈.00; Stanovich et al., 2013)—intelligence sharpens arguments without guaranteeing fairness.
-              (4) <strong>Warm relationships, conscientiousness, and mature coping</strong> rival or exceed raw IQ for late-life health, wealth accumulation, and flourishing (Harvard Grant Study; Zagorsky, 2007; Heckman, 2006).
+              Compulsory schooling causally adds 1 to 5 IQ points per year across the lifespan (Ritchie &amp; Tucker-Drob, 2018). Prenatal iodine deficiency, childhood lead exposure (Reuben et al., 2017), uncooled hot classrooms (Park et al., 2020), and severe viral infection remain major preventable cognitive insults. Myside bias is essentially independent of IQ (r≈.00; Stanovich et al., 2013), while warm relationships, conscientiousness, and mature coping rival raw intelligence for late-life health and wealth (Harvard Grant Study; Zagorsky, 2007).
             </p>
           </div>
           <div>
+            <h3>About the Sixth Edition</h3>
             <p>
-              <strong>About This Atlas (v5):</strong> Originally compiled by Jedidiah Ng (SMU) as an open personal research reference, comprehensively fact-checked, expanded with 2022–2026 peer-reviewed studies, and redesigned as a zero-dependency interactive monograph.
+              Originally compiled by Jedidiah Ng (SMU) as an open research reference, audited in v5 to remove hallucinated citations and failed replications, and expanded in v6 with cellular neuroscience, connectomics, Mendelian randomization, comparative cognition, and 98 peer-reviewed anchor sources.
             </p>
-            <p style="margin-top:0.5rem;">
-              Spot an error or have a new replication? Reach out at <a href="mailto:jedidiahng2002@gmail.com" style="color:var(--brass);">jedidiahng2002@gmail.com</a> or open an issue on <a href="https://github.com/jeddyng/iq-correlations-atlas" target="_blank" rel="noopener" style="color:var(--brass);">GitHub</a>.
+            <p class="footer-contact">
+              Spot an error or new replication? Contact <a href="mailto:jedidiahng2002@gmail.com">jedidiahng2002@gmail.com</a> or open an issue on <a href="https://github.com/jeddyng/iq-correlations-atlas" target="_blank" rel="noopener">GitHub</a>.
             </p>
           </div>
         </div>
@@ -201,20 +199,17 @@
     </div>
   </div>
 
-  <!-- VIEWPORT-CLAMPED FLOATING EVIDENCE POPOVER (DESKTOP HOVER) -->
   <div class="popover" id="popover" role="tooltip" aria-hidden="true"></div>
 
-  <!-- CLICK-TO-PIN EVIDENCE INSPECTOR DRAWER -->
   <div class="inspector-backdrop" id="inspector-backdrop"></div>
   <aside class="inspector" id="inspector" aria-label="Evidence inspector">
     <div class="inspector-head">
-      <span class="inspector-kicker">Evidence Inspector</span>
-      <button type="button" class="inspector-close" id="inspector-close" aria-label="Close inspector">✕</button>
+      <h2 class="inspector-heading">Evidence inspector</h2>
+      <button type="button" class="inspector-close" id="inspector-close" aria-label="Close inspector">Close</button>
     </div>
     <div class="inspector-body" id="inspector-body"></div>
   </aside>
 
-  <!-- MOBILE RAIL BACKDROP -->
   <div class="inspector-backdrop" id="rail-backdrop"></div>
 
   <script src="data.js"></script>
